@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TAIL = ("Tỉ lệ 9:16 (dọc, cho Shorts)\nẢnh góc nhìn toàn cảnh, trực diện, bao quát, thực tế, ảnh chân thực không giả, không AI, "
         "như ảnh chụp thật, tự nhiên và cảm xúc, chính xác chi tiết mặt, rõ mặt nhân vật. Chừa khoảng trống phía trên cho chữ tiêu đề.")
-CPS = 6.3  # approved energetic voice: ~6.3 Japanese chars/s incl. pauses (2026-11-22..24 renders)
+CPS = 5.6  # Sadaltager documentary voice: 5.4-6.3 chars/s incl. pauses (2026-12-01 renders: 81 s for 440 chars)
 
 
 def vn(slot):

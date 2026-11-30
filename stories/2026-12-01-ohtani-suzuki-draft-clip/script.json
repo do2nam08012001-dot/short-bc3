@@ -1,7 +1,7 @@
 {
   "subject": "大谷翔平",
   "title": "「翔平、これ…まだ持ってたのか」パドレス入りの鈴木誠也に、大谷翔平から届いた“黄ばんだ新聞の切り抜き” #大谷翔平 #鈴木誠也 #shorts",
-  "description": "パドレス入りが決まった翌日、鈴木誠也に届いた1通の封筒。中には14年前の新聞の切り抜き。送り主は、同い年の大谷翔平だった。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #鈴木誠也 #パドレス #ドジャース #ドラフト #感動",
+  "description": "パドレス入りが決まった翌日、鈴木誠也に届いた1通の封筒。中には13年前の新聞の切り抜き。送り主は、同い年の大谷翔平だった。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #鈴木誠也 #パドレス #ドジャース #ドラフト #感動",
   "tags": [
     "大谷翔平",
     "鈴木誠也",
@@ -12,7 +12,7 @@
     "感動"
   ],
   "thumb_text": [
-    "14年前の新聞",
+    "13年前の新聞",
     "裏に翔平の一言"
   ],
   "cast": {
@@ -24,7 +24,7 @@
   "plan": {
     "slot": "11:00",
     "hot": "9/10",
-    "why": "Tin nóng nhất 24h: 29/11 (giờ Mỹ) Suzuki Seiya đồng ý 5 năm 110 triệu USD với Padres, cùng khu với Dodgers (Hochi, Nikkan 30/11; fan bình luận \"được đấu với Yoshinobu, Roki, Ohtani nhiều hơn\"). Sự thật nền: cùng sinh năm 1994, cùng lứa draft 2012 (Ohtani vòng 1 Nippon-Ham, Suzuki vòng 2 Carp). Khoảnh khắc riêng hư cấu: Ohtani gửi mẩu báo draft năm ấy, mặt sau viết lời nhắn. Hai người + một vật, không tạo phát ngôn công khai.",
+    "why": "Tin nóng nhất 24h: 29/11 (giờ Mỹ) Suzuki Seiya đồng ý 5 năm 110 triệu USD với Padres, cùng khu với Dodgers (Hochi, Nikkan 30/11; fan bình luận \"được đấu với Yoshinobu, Roki, Ohtani nhiều hơn\"). Sự thật nền: cùng sinh năm 1994, cùng lứa draft 2012 (Ohtani vòng 1 Nippon-Ham, Suzuki vòng 2 Carp). Khoảnh khắc riêng hư cấu: Ohtani gửi mẩu báo năm 2013 (Suzuki lần đầu lên đội 1, cùng trang có tên tân binh Ohtani; khớp ảnh AI của owner), mặt sau viết lời nhắn. Hai người + một vật, không tạo phát ngôn công khai.",
     "ai": "Cho tôi hình ảnh Seiya Suzuki (áo hoodie xám, ngồi bên bàn gỗ trong phòng khách buổi tối) đang cầm một mẩu báo cũ đã ngả vàng bằng hai tay, phong bì trắng đã mở đặt trên bàn. Anh nhìn mẩu báo với nụ cười xúc động, mắt hơi đỏ. Trên bàn có chiếc mũ Padres màu nâu. Ánh đèn bàn vàng ấm, rõ mặt."
   },
   "beats": [
@@ -82,41 +82,41 @@
       "t": "month"
     },
     {
-      "ja": "日付は、2012年10月。|ドラフト会議の翌朝の紙面だ。",
+      "ja": "日付は、2013年。|誠也が初めて、|一軍に上がった日の記事だ。",
       "emo": [
+        "n",
         "n",
         "hot"
       ],
-      "vi": "Ngày tháng 10/2012, trang báo sáng hôm sau buổi draft.",
+      "vi": "Ngày tháng năm 2013, bài báo hôm Seiya lần đầu được lên đội một.",
       "hl": [
-        "2012年"
+        "一軍"
       ],
       "q": "鈴木誠也 広島",
       "t": "year"
     },
     {
-      "ja": "1位、大谷翔平。|その少し下に、|2位、鈴木誠也。",
+      "ja": "同じ紙面の隅には、|日本ハムの新人、|大谷翔平の名前。",
       "emo": [
         "n",
         "n",
         "joy"
       ],
-      "vi": "Vòng 1: Ohtani Shohei. Ngay bên dưới, vòng 2: Suzuki Seiya.",
+      "vi": "Ở góc cùng trang báo là tên tân binh Nippon-Ham, Ohtani Shohei.",
       "hl": [
-        "大谷翔平",
-        "鈴木誠也"
+        "大谷翔平"
       ],
       "q": "大谷翔平 日本ハム 入団",
       "t": "year"
     },
     {
-      "ja": "同じ1994年生まれ。|まだ18歳の、|高校生だった2人。",
+      "ja": "同じ1994年生まれ。|まだ18歳の、|プロ1年目だった2人。",
       "emo": [
         "n",
         "n",
         "sad"
       ],
-      "vi": "Cùng sinh năm 1994. Hai cậu học sinh cấp ba mới 18 tuổi.",
+      "vi": "Cùng sinh năm 1994. Hai chàng trai 18 tuổi, năm đầu tiên làm cầu thủ chuyên nghiệp.",
       "hl": [
         "1994年生まれ"
       ],
@@ -124,14 +124,14 @@
       "t": "year"
     },
     {
-      "ja": "送り主は、大谷翔平。|なぜ今、14年も前の新聞を――",
+      "ja": "送り主は、大谷翔平。|なぜ今、13年も前の新聞を――",
       "emo": [
         "n",
         "hot"
       ],
-      "vi": "Người gửi là Ohtani Shohei. Vì sao bây giờ lại là tờ báo 14 năm trước…",
+      "vi": "Người gửi là Ohtani Shohei. Vì sao bây giờ lại là tờ báo 13 năm trước…",
       "hl": [
-        "14年"
+        "13年"
       ],
       "q": "大谷翔平 ドジャース",
       "t": "year"
