@@ -10,7 +10,7 @@
   `%LOCALAPPDATA%/short-sport-3/yt_token.json`. The code ignores YT_* (short-sport) and SS2_* (short-sport-2); env
   override uses `SS3_YT_*`. Before the first upload, check the channel name the token belongs to.
 - Channel: 大谷あったか話 (@大谷あったか話, UCYYCPVFvW2MwKhhaJCtYvpQ; token checked 2026-11-30). It already has 111 public long videos (~27 min, daily since 2026-08-19, still posting on 2026-11-30). Ask the owner before touching them.
-- No git remote yet: commit locally only until the owner gives a new repository.
+- Remote: private GitHub repo `do2nam08012001-dot/short-bc3` (branch `main`, created 2026-11-30). Images, mp4, tokens stay git-ignored.
 
 Auto-run YouTube Shorts channel: Japanese "behind-the-scenes / heartwarming" stories (partly fictional, inspired by real events) about Shohei Ohtani and the hottest MLB/NPB players of the day. Audience: Japanese.
 
@@ -19,7 +19,7 @@ Everything runs on the owner's PC (owner rule 2026-11-20: no cloud). Branch `mai
 and while building. `cloud/` is kept only as history — do not use it (cloud IPs get wrong people from image search).
 
 ## Daily loop
-1. **Report + plan (when the owner asks in chat):** report from `pipeline/yt_api.py report`, then follow `prompts/daily-plan.md`: research, **4 shorts** for tomorrow with why / hotness / keywords, script.json, AI image prompts. Commit `main` (no remote yet), show report + plan inline.
+1. **Report + plan (when the owner asks in chat):** report from `pipeline/yt_api.py report`, then follow `prompts/daily-plan.md`: research, **4 shorts** for tomorrow with why / hotness / keywords, script.json, AI image prompts. Commit and push `main`, show report + plan inline.
 2. **Approval (management chat):** the owner replies "duyệt" with the 4 AI images (image 1 → short 1 …). Save each as `stories/<slug>/ai/01.<ext>` (git-ignored; images never go to GitHub).
 3. **Build (one command per step for the whole day):**
    `powershell -File pipeline/day.ps1 fetch <date>` (all stories in parallel; skips YouTube/reaction thumbnails and never repeats a photo across beats) →
