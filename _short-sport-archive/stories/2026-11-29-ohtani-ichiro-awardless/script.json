@@ -1,0 +1,281 @@
+{
+ "subject": "大谷翔平",
+ "title": "「僕は、一度も立てなかった場所です」今季“無冠”の大谷翔平に、イチローから届いた一通のメッセージ #大谷翔平 #イチロー #shorts",
+ "description": "MLB公式サイトの「無冠のベストチーム」に選ばれた大谷翔平。その夜、イチローから届いたメッセージの最初の一行と、大谷の短い返信の話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #イチロー #無冠 #ドジャース #ワールドシリーズ #MLB",
+ "tags": [
+  "大谷翔平",
+  "イチロー",
+  "無冠",
+  "ドジャース",
+  "ワールドシリーズ",
+  "MLB"
+ ],
+ "thumb_text": [
+  "無冠の大谷に",
+  "イチローからの一通"
+ ],
+ "cast": {
+  "イチロー": {
+   "g": "m",
+   "age": 53
+  }
+ },
+ "plan": {
+  "slot": "17:00",
+  "hot": "9/10",
+  "why": "Tin 27/11 (Sanspo, THE DIGEST): trang chủ MLB đưa Ohtani và Suzuki Seiya vào 'đội hình tiêu biểu không giải thưởng' năm 2026. Ichiro đang rất được đề xuất ở Nhật (short 'Ichiro 45 tuổi, cú đánh cuối' 19 vạn view tuần này). Ghép Ichiro với Ohtani, trụ cột của kênh: Ichiro chưa từng được đứng ở World Series (chuyện thật), còn Ohtani đã vô địch hai lần. Kết bằng câu thật Ohtani nói trong họp báo trực tuyến: 'nỗi tiếc năm nay để sang năm gỡ lại'.",
+  "ai": "Cho tôi hình ảnh Shohei Ohtani (áo hoodie xám, ngồi trên ghế dài trong phòng tập buổi tối) đang cầm điện thoại đọc tin nhắn, mỉm cười xúc động, mắt hơi đỏ. Trên màn hình điện thoại là ảnh đại diện của Ichiro Suzuki (đội mũ Mariners, khoảng 52 tuổi) và một đoạn tin nhắn tiếng Nhật. Bên cạnh là chiếc gậy bóng chày và găng tay. Ánh đèn ấm, rõ mặt Ohtani."
+ },
+ "beats": [
+  {
+   "ja": "「賞なんて、|あとから付いてくるものです」",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "\"Giải thưởng gì đó, rồi sẽ tự tới sau thôi.\"",
+   "hl": [
+    "あとから"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "イチロー"
+  },
+  {
+   "ja": "MLB公式サイトが選んだ、|「無冠のベストチーム」。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Trang chủ MLB chọn ra \"đội hình xuất sắc không giải thưởng\".",
+   "hl": [
+    "無冠"
+   ],
+   "q": "大谷翔平 2026",
+   "t": "month"
+  },
+  {
+   "ja": "そこに、|大谷翔平の名前があった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Trong đó có tên Ohtani Shohei.",
+   "hl": [
+    "大谷翔平"
+   ],
+   "q": "大谷翔平",
+   "t": "month"
+  },
+  {
+   "ja": "投打で前例のない数字を残しながら、|今年は、主要タイトルに届かなかった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Dù để lại những con số chưa từng có ở cả ném lẫn đánh, năm nay anh không giành được danh hiệu lớn nào.",
+   "hl": [
+    "前例のない"
+   ],
+   "q": "大谷翔平 ホームラン",
+   "t": "month"
+  },
+  {
+   "ja": "その記事が出た夜。|大谷のスマホが、短く鳴った。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Tối bài báo được đăng, điện thoại Ohtani khẽ reo.",
+   "hl": [
+    "スマホ"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "差出人は、イチローだった。",
+   "emo": [
+    "hot"
+   ],
+   "vi": "Người gửi là Ichiro.",
+   "hl": [
+    "イチロー"
+   ],
+   "q": "イチロー",
+   "t": "month"
+  },
+  {
+   "ja": "日米で4367本のヒット。|あのイチローからの、メッセージ。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "4367 cú hit ở Nhật và Mỹ. Tin nhắn từ chính Ichiro ấy.",
+   "hl": [
+    "4367本"
+   ],
+   "q": "イチロー マリナーズ",
+   "t": "month"
+  },
+  {
+   "ja": "大谷は、すぐには|開けなかったという。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Nghe nói Ohtani không mở ngay.",
+   "hl": [
+    "すぐには"
+   ],
+   "q": "大谷翔平 会見",
+   "t": "month"
+  },
+  {
+   "ja": "深呼吸をして、|ゆっくり画面を開いた。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Anh hít một hơi sâu rồi chậm rãi mở màn hình.",
+   "hl": [
+    "深呼吸"
+   ],
+   "q": "大谷翔平 2026 会見",
+   "t": "month"
+  },
+  {
+   "ja": "最初の一行は、|意外な告白だった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Dòng đầu tiên là một lời thú nhận bất ngờ.",
+   "hl": [
+    "意外な告白"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "『僕は、ワールドシリーズに|一度も立てませんでした』",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "\"Tôi chưa từng một lần được đứng ở World Series.\"",
+   "hl": [
+    "一度も"
+   ],
+   "q": "イチロー 2026",
+   "t": "month",
+   "speaker": "イチロー"
+  },
+  {
+   "ja": "19年間のメジャー生活で、|一度も届かなかった舞台。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Sân khấu anh chưa từng chạm tới trong 19 năm ở MLB.",
+   "hl": [
+    "19年間"
+   ],
+   "q": "イチロー 引退",
+   "t": "month"
+  },
+  {
+   "ja": "大谷はそこで、|二度、世界一になっている。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Ohtani thì đã hai lần vô địch thế giới ở đó.",
+   "hl": [
+    "二度"
+   ],
+   "q": "大谷翔平 ワールドシリーズ",
+   "t": "month"
+  },
+  {
+   "ja": "『今年の悔しさは、|来年の楽しみに取っておいて』",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Nỗi tiếc năm nay, để dành làm niềm vui cho năm sau nhé.\"",
+   "hl": [
+    "来年の楽しみ"
+   ],
+   "q": "イチロー 笑顔",
+   "t": "month",
+   "speaker": "イチロー"
+  },
+  {
+   "ja": "『野球を、|楽しんでください』",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Hãy tận hưởng bóng chày.\"",
+   "hl": [
+    "楽しんで"
+   ],
+   "q": "イチロー 練習",
+   "t": "month",
+   "speaker": "イチロー"
+  },
+  {
+   "ja": "大谷は、その画面を|しばらく見つめていた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Ohtani nhìn màn hình ấy một lúc lâu.",
+   "hl": [
+    "見つめていた"
+   ],
+   "q": "大谷翔平 笑顔 2026",
+   "t": "month"
+  },
+  {
+   "ja": "返信は、たった一行。|「来年、楽しんできます」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Anh trả lời đúng một dòng: \"Năm sau, em sẽ tận hưởng.\"",
+   "hl": [
+    "楽しんできます"
+   ],
+   "q": "大谷翔平 ドジャース 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "オフの会見で、大谷は言った。|「今年の悔しさを、来年晴らしたい」",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Ở buổi họp báo mùa nghỉ, Ohtani nói: \"Nỗi tiếc năm nay, tôi muốn gỡ lại vào năm sau.\"",
+   "hl": [
+    "来年晴らしたい"
+   ],
+   "q": "大谷翔平 会見",
+   "t": "month"
+  },
+  {
+   "ja": "無冠の一年は、|来年への約束になった。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Một năm không giải thưởng đã thành lời hẹn cho năm sau.",
+   "hl": [
+    "来年への約束"
+   ],
+   "q": "大谷翔平 イチロー",
+   "t": "month"
+  }
+ ]
+}

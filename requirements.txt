@@ -1,0 +1,8 @@
+requests
+numpy
+pillow
+ddgs
+opencv-python-headless<5
+gradio_client
+edge-tts
+playwright

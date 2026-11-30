@@ -1,0 +1,287 @@
+{
+ "subject": "大谷翔平",
+ "title": "「悔しい気持ちはある」大谷翔平のトレーニング室の壁に貼られた、フリーマンからの“一枚の紙” #大谷翔平 #フリーマン #shorts",
+ "description": "大谷翔平がオンライン取材で語った「悔しさを来年晴らす」。その言葉の裏にあった、フレディ・フリーマンからの一枚の紙の話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #フリーマン #フレディフリーマン #ドジャース #二刀流 #悔しさ",
+ "tags": [
+  "大谷翔平",
+  "フリーマン",
+  "フレディ・フリーマン",
+  "ドジャース",
+  "二刀流",
+  "悔しさ"
+ ],
+ "thumb_text": [
+  "フリーマンから届いた紙",
+  "大谷が壁に貼った理由"
+ ],
+ "cast": {
+  "大谷": {
+   "g": "m",
+   "age": 32
+  }
+ },
+ "plan": {
+  "slot": "13:00",
+  "hot": "8/10",
+  "why": "Tin 26/11: Ohtani trả lời phỏng vấn online, 'tiếc vì mất cú ăn ba, sẽ trả món nợ năm sau', tiếp tục làm cầu thủ hai vai (Asahi, Mainichi, Sankei, NTV, Iwate Nippo đều đưa trong 6–13 giờ). Câu chuyện đồng đội tặng quà có tỉ lệ like cao nhất kênh (Kelly 2.2%, NB 1.5%). Hai người + một tờ giấy.",
+  "ai": "Cho tôi hình ảnh Shohei Ohtani (áo thun tập màu đen) trong phòng tập tạ tại nhà, đang dán một tờ giấy line-up của Dodgers lên tường, nhìn tờ giấy với ánh mắt quyết tâm và hơi mỉm cười. Trên tờ giấy có dòng chữ viết tay 'Next year. Same lineup.' Bên cạnh là giá tạ, ánh đèn trắng ấm, góc chụp từ phía sau chếch sang thấy rõ mặt Ohtani."
+ },
+ "beats": [
+  {
+   "ja": "「悔しい気持ちは、|あります」",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "\"Tôi vẫn thấy tiếc.\"",
+   "hl": [
+    "悔しい"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "そう語った大谷翔平の|トレーニング室の壁に、|一枚の紙が貼ってある。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Trên tường phòng tập của Ohtani, người nói câu ấy, có dán một tờ giấy.",
+   "hl": [
+    "大谷翔平",
+    "一枚の紙"
+   ],
+   "q": "大谷翔平 取材",
+   "t": "month"
+  },
+  {
+   "ja": "11月25日のオンライン取材。|ドジャースは今季、3連覇を逃した。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Mùa này Dodgers lỡ cú vô địch ba lần liên tiếp.",
+   "hl": [
+    "3連覇"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "「この悔しさは、|来年晴らす」",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "\"Nỗi tiếc này, năm sau tôi sẽ đòi lại.\"",
+   "hl": [
+    "来年晴らす"
+   ],
+   "q": "大谷翔平 会見",
+   "t": "month",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "その紙は、|ある夜から始まった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Tờ giấy ấy bắt đầu từ một đêm.",
+   "hl": [
+    "ある夜"
+   ],
+   "q": "大谷翔平 真剣",
+   "t": "month"
+  },
+  {
+   "ja": "シーズン最後の試合の夜。|フリーマンはベンチの壁から|何かをはがした。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Đêm trận cuối mùa, Freeman bóc một thứ trên tường dugout.",
+   "hl": [
+    "フリーマン"
+   ],
+   "q": "フリーマン",
+   "t": "month"
+  },
+  {
+   "ja": "その日の、|ラインナップカードだった。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Đó là tờ đội hình ra sân của hôm ấy.",
+   "hl": [
+    "ラインナップカード"
+   ],
+   "q": "フリーマン ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "1番、大谷。|3番、フリーマン。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Số 1, Ohtani. Số 3, Freeman.",
+   "hl": [
+    "1番",
+    "3番"
+   ],
+   "q": "大谷翔平 フリーマン",
+   "t": "month"
+  },
+  {
+   "ja": "数日後、その紙が|大谷の家に届いた。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Vài ngày sau, tờ giấy được gửi tới nhà Ohtani.",
+   "hl": [
+    "届いた"
+   ],
+   "q": "大谷翔平 自宅",
+   "t": "month"
+  },
+  {
+   "ja": "ただ、試合の時とは|少しだけ違っていた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Nhưng nó hơi khác so với lúc trận đấu.",
+   "hl": [
+    "違っていた"
+   ],
+   "q": "フリーマン 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "一番下の空いたところに、|フリーマンの字があった。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Ở khoảng trống dưới cùng có nét chữ của Freeman.",
+   "hl": [
+    "フリーマンの字"
+   ],
+   "q": "フリーマン 2026",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "『Next year.|Same lineup.』",
+   "emo": [
+    "hot",
+    "hot"
+   ],
+   "vi": "\"Năm sau. Cùng đội hình.\"",
+   "hl": [
+    "Same lineup"
+   ],
+   "q": "フリーマン ホームラン",
+   "t": "month"
+  },
+  {
+   "ja": "来年も、同じ打順で。|書いてあったのは、それだけ。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Năm sau, vẫn thứ tự đánh này. Chỉ có vậy.",
+   "hl": [
+    "同じ打順"
+   ],
+   "q": "大谷翔平 フリーマン ハグ",
+   "t": "month"
+  },
+  {
+   "ja": "大谷は、その紙を|トレーニング室の壁に貼った。|あの壁だ。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Ohtani dán tờ giấy lên tường phòng tập. Chính bức tường ấy.",
+   "hl": [
+    "トレーニング室"
+   ],
+   "q": "大谷翔平 トレーニング",
+   "t": "month"
+  },
+  {
+   "ja": "ウエイトを持ち上げる時、|ちょうど目に入る高さに。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Ở độ cao vừa tầm mắt khi nâng tạ.",
+   "hl": [
+    "目に入る高さ"
+   ],
+   "q": "大谷翔平 筋トレ",
+   "t": "month"
+  },
+  {
+   "ja": "二刀流を続けると決めた、|このオフ。|つらい日も、きっとある。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Mùa nghỉ này, khi đã quyết tiếp tục hai vai, chắc chắn sẽ có ngày vất vả.",
+   "hl": [
+    "二刀流"
+   ],
+   "q": "大谷翔平 投球",
+   "t": "month"
+  },
+  {
+   "ja": "そのたびに、大谷は|あの一行を見るのだろう。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Mỗi lần như thế, Ohtani sẽ nhìn dòng chữ ấy.",
+   "hl": [
+    "あの一行"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "来年の開幕戦。|1番・大谷、3番・フリーマン。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Trận khai mạc năm sau. Số 1 Ohtani, số 3 Freeman.",
+   "hl": [
+    "開幕戦"
+   ],
+   "q": "大谷翔平 フリーマン ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "その日まで、紙は壁にある。|「悔しい気持ちは、あります」",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Tới ngày đó, tờ giấy vẫn ở trên tường. \"Tôi vẫn thấy tiếc.\"",
+   "hl": [
+    "その日まで"
+   ],
+   "q": "大谷翔平 2026",
+   "t": "month",
+   "speaker": "大谷"
+  }
+ ]
+}

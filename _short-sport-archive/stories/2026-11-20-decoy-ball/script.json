@@ -1,0 +1,20 @@
+{
+  "subject": "大谷翔平",
+  "title": "6年ぶり“無冠”の夜…泥だらけのデコピンが大谷のもとに運んできた“思い出のボール” #大谷翔平 #デコピン #shorts",
+  "description": "MVP2位、シルバースラッガー落選。6年ぶりの無冠が決まった夜、大谷のもとに駆けてきたのは…\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #デコピン #ドジャース #MLB #感動",
+  "tags": ["大谷翔平", "デコピン", "無冠", "MVP", "ドジャース", "感動"],
+  "thumb_text": ["無冠の夜に", "デコピンが運んだもの"],
+  "cast": {"大谷": {"g": "m", "age": 32}},
+  "beats": [
+    {"ja": "無冠が決まった夜。|大谷を励ましたのは、|泥だらけのデコピンだった――", "emo": ["whisper", "n", "joy"], "vi": "Đêm biết mình trắng tay, người an ủi Ohtani là Decoy lấm lem bùn…", "hl": ["泥だらけのデコピン"], "img": "ai/01.jpg"},
+    {"ja": "MVP投票は2位。|シルバースラッガーにも|届かなかった。", "emo": ["n", "n", "sad"], "vi": "MVP xếp thứ 2, Silver Slugger cũng không với tới.", "q": "大谷翔平 MVP", "t": "month", "hl": ["2位"]},
+    {"ja": "6年ぶりの無冠。|それでも大谷は、|誰のせいにもしなかった。", "emo": ["n", "n", "hot"], "vi": "Lần đầu trắng tay sau 6 năm, nhưng Ohtani không đổ lỗi cho ai.", "q": "大谷翔平 表情", "t": "month", "hl": ["6年ぶりの無冠"]},
+    {"ja": "その夜、庭に出ると、|デコピンが泥んこで|駆け寄ってきた。", "emo": ["n", "n", "joy"], "vi": "Tối đó ra vườn, Decoy lấm bùn chạy ùa tới.", "q": "デコピン 大谷翔平", "t": "month", "hl": ["泥んこ"]},
+    {"ja": "口にくわえていたのは、|一つのボール。", "emo": ["n", "whisper"], "vi": "Trong miệng nó là một quả bóng.", "q": "デコピン", "t": "year", "hl": ["一つのボール"]},
+    {"ja": "あの始球式で、|デコピンが運んだ|思い出のボールだった。", "emo": ["n", "n", "joy"], "vi": "Chính quả bóng Decoy từng ngậm trong màn ném bóng khai mạc.", "q": "デコピン 始球式", "t": "year", "hl": ["思い出のボール"]},
+    {"ja": "大谷は笑って、|泥だらけの頭を|そっと撫でた。", "emo": ["n", "n", "joy"], "vi": "Ohtani bật cười, xoa nhẹ cái đầu đầy bùn.", "q": "大谷翔平 笑顔", "t": "month", "hl": []},
+    {"ja": "「賞なんて、|なくてもいいか。|お前がいるなら」", "emo": ["whisper", "n", "sad"], "vi": "\"Không có giải cũng được. Miễn là có mày.\"", "q": "大谷翔平", "t": "month", "hl": [], "speaker": "大谷", "sfx": "reveal"},
+    {"ja": "翌朝、その写真は|世界中のファンの|心を温めた。", "emo": ["n", "n", "joy"], "vi": "Sáng hôm sau, tấm ảnh ấy sưởi ấm trái tim fan khắp thế giới.", "q": "大谷翔平 デコピン", "t": "month", "hl": ["世界中のファン"]},
+    {"ja": "結果よりも、|大切なものがある。|大谷は、それを知っている。", "emo": ["n", "n", "hot"], "vi": "Có những thứ quý hơn kết quả, và Ohtani biết điều đó.", "q": "大谷翔平", "t": "month", "hl": ["大切なもの"]}
+  ]
+}

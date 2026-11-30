@@ -1,0 +1,14 @@
+{
+  "subject": "大谷翔平",
+  "title": "<hook title> #大谷翔平 #shorts",
+  "description": "<1–2 lines>\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #MLB #感動",
+  "tags": ["大谷翔平", "MLB", "感動"],
+  "thumb_text": ["<line 1, yellow>", "<line 2, red>"],
+  "cast": {"大谷": {"g": "m", "age": 32}},
+  "plan": {"slot": "09:00", "hot": "9/10", "why": "<news + evidence, Vietnamese>", "ai": "Cho tôi hình ảnh <...> (Vietnamese AI image prompt, without the fixed 9:16 tail)"},
+  "beats": [
+    {"ja": "<hook line 1>|<line 2>|<line 3>", "emo": ["whisper", "n", "sad"], "vi": "<Vietnamese>", "hl": ["<keyword>"], "img": "ai/01.jpg"},
+    {"ja": "<line>|<line>", "emo": "n", "vi": "<Vietnamese>", "q": "大谷翔平 笑顔", "t": "month", "hl": []},
+    {"ja": "「<quote>|<quote>」", "emo": ["whisper", "hot"], "vi": "<Vietnamese>", "q": "大谷翔平", "t": "month", "hl": [], "sfx": "reveal", "speaker": "大谷"}
+  ]
+}

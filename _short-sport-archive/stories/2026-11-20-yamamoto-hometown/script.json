@@ -1,0 +1,163 @@
+{
+  "subject": "山本由伸",
+  "title": "世界一の右腕・山本由伸が岡山の少年野球場に現れた…ボール拾いの少年に渡した“一球”に監督が涙 #山本由伸 #大谷翔平 #shorts",
+  "description": "ワールドシリーズMVPの山本由伸が、オフに向かったのは子どもの頃のグラウンドだった…\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #大谷翔平 #ドジャース #MLB #感動",
+  "tags": [
+    "山本由伸",
+    "大谷翔平",
+    "ドジャース",
+    "岡山",
+    "少年野球",
+    "感動"
+  ],
+  "thumb_text": [
+    "山本由伸が地元に",
+    "少年に渡した“一球”"
+  ],
+  "cast": {
+    "山本": {
+      "g": "m",
+      "age": 28
+    }
+  },
+  "beats": [
+    {
+      "ja": "「本物の、山本由伸だ！」|岡山のグラウンドが、|一瞬で静まり返った――",
+      "emo": [
+        "hot",
+        "n",
+        "whisper"
+      ],
+      "vi": "\"Yamamoto Yoshinobu thật kìa!\" Cả sân bóng ở Okayama bỗng lặng phắc...",
+      "hl": [
+        "山本由伸"
+      ],
+      "img": "ai/01.jpg"
+    },
+    {
+      "ja": "ワールドシリーズMVP。|世界一の右腕が、|オフに帰ってきた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "MVP World Series, cánh tay phải số 1 thế giới đã về quê mùa nghỉ.",
+      "q": "山本由伸 MVP",
+      "t": "year",
+      "hl": [
+        "ワールドシリーズMVP"
+      ]
+    },
+    {
+      "ja": "向かった先は、|子どもの頃に通った|少年野球のグラウンド。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Nơi anh tìm đến là sân bóng chày thiếu niên anh từng tập hồi nhỏ.",
+      "q": "山本由伸 笑顔",
+      "t": "month",
+      "hl": [
+        "少年野球"
+      ]
+    },
+    {
+      "ja": "連絡は、なかった。|ただ一人で、|ベンチの端に座っていた。",
+      "emo": [
+        "whisper",
+        "n",
+        "n"
+      ],
+      "vi": "Không báo trước. Anh chỉ lặng lẽ ngồi một mình ở cuối ghế băng.",
+      "q": "山本由伸 表情",
+      "t": "month",
+      "hl": [
+        "一人で"
+      ]
+    },
+    {
+      "ja": "ボールを拾っていた|小学生の手が、|震えていた。",
+      "emo": [
+        "n",
+        "n",
+        "whisper"
+      ],
+      "vi": "Bàn tay cậu học sinh tiểu học đang nhặt bóng run lên.",
+      "q": "山本由伸 子ども",
+      "t": "year",
+      "hl": [
+        "震えていた"
+      ]
+    },
+    {
+      "ja": "山本は立ち上がり、|ポケットから|一つのボールを出した。",
+      "emo": [
+        "n",
+        "n",
+        "whisper"
+      ],
+      "vi": "Yamamoto đứng dậy, lấy từ túi ra một quả bóng.",
+      "q": "山本由伸 ドジャース",
+      "t": "month",
+      "hl": [
+        "一つのボール"
+      ]
+    },
+    {
+      "ja": "「僕も、ここで|ボール拾いから|始めたんだよ」",
+      "emo": [
+        "whisper",
+        "n",
+        "joy"
+      ],
+      "vi": "\"Anh cũng bắt đầu từ việc nhặt bóng ở chính sân này đấy.\"",
+      "q": "山本由伸",
+      "t": "month",
+      "hl": [],
+      "speaker": "山本",
+      "sfx": "reveal",
+      "img": "out/cand/b4_5.jpg"
+    },
+    {
+      "ja": "少年は、|ボールを両手で抱えて|動けなくなった。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Cậu bé ôm quả bóng bằng cả hai tay, đứng chết lặng.",
+      "q": "山本由伸 ファン",
+      "t": "year",
+      "hl": [
+        "両手で抱えて"
+      ]
+    },
+    {
+      "ja": "見守っていた監督は、|帽子を深く|かぶり直した。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Huấn luyện viên đứng nhìn, kéo sụp vành mũ xuống.",
+      "q": "山本由伸 オリックス",
+      "t": "year",
+      "hl": []
+    },
+    {
+      "ja": "世界一になっても、|帰る場所は|ここだった。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Dù đã đứng trên đỉnh thế giới, nơi để trở về vẫn là chốn này.",
+      "q": "山本由伸 優勝",
+      "t": "year",
+      "hl": [
+        "帰る場所"
+      ]
+    }
+  ]
+}

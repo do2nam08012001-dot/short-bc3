@@ -1,0 +1,278 @@
+{
+ "subject": "大谷翔平",
+ "title": "「お客さん、もう払ってありますよ」ドジャース入りのロイス・ルイスが、ドライブスルーで知った“前の車”の正体 #大谷翔平 #ロイスルイス #shorts",
+ "description": "トレードでドジャースに加入したロイス・ルイス。大好きなイン・アンド・アウトのドライブスルーで、前の車の人が代金を払っていた。袋の中のメモの話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #ロイスルイス #ドジャース #インアンドアウト #トレード #背番号17",
+ "tags": [
+  "大谷翔平",
+  "ロイス・ルイス",
+  "ドジャース",
+  "イン・アンド・アウト",
+  "トレード",
+  "背番号17"
+ ],
+ "thumb_text": [
+  "前の車の正体は…",
+  "袋の中のメモ"
+ ],
+ "cast": {
+  "店員": {
+   "g": "f",
+   "age": 22
+  }
+ },
+ "plan": {
+  "slot": "17:00",
+  "hot": "8/10",
+  "why": "Tin 27/11 (Full-Count, 17:02 JST): Royce Lewis, 27 tuổi, vừa được trao đổi sang Dodgers. Trên MLB Network anh kể hậu trường lúc nhận tin trao đổi là 'một chuyện điên rồ', và anh cũng mê In-N-Out y như Ohtani. Đây là người mới trong đội nên tò mò còn cao; cặp Ohtani với đồng đội mới nối tiếp kiểu chuyện đã thắng của kênh (NB gift 43K). Chưa có ảnh Lewis mặc áo Dodgers (ảnh Twins là đội cũ) nên các beat về Lewis dùng ảnh Ohtani theo luật.",
+  "ai": "Cho tôi hình ảnh một cầu thủ bóng chày người Mỹ khoảng 27 tuổi (Royce Lewis, đội mũ Dodgers, áo hoodie trắng) đang ngồi trong ô tô ở làn drive-thru của một cửa hàng burger kiểu California với mái ngói đỏ và cây cọ, tay cầm túi giấy đựng burger và một mẩu giấy nhỏ viết tay, mặt ngạc nhiên rồi bật cười. Nhân viên trẻ ở cửa sổ đang mỉm cười. Phía trước, một chiếc ô tô màu trắng vừa rẽ đi. Ánh hoàng hôn Los Angeles."
+ },
+ "beats": [
+  {
+   "ja": "「お客さん、|もう払ってありますよ」",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "\"Anh ơi, đã có người trả tiền rồi ạ.\"",
+   "hl": [
+    "もう払って"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "店員"
+  },
+  {
+   "ja": "ドジャースに来たばかりの、ロイス・ルイス。|ドライブスルーの窓口で、固まった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Royce Lewis, vừa tới Dodgers, đứng hình ở cửa sổ drive-thru.",
+   "hl": [
+    "ロイス・ルイス"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "払ったのは、前の車の人。|袋の中に、小さなメモが入っていた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Người trả là xe phía trước. Trong túi có một mẩu giấy nhỏ.",
+   "hl": [
+    "小さなメモ"
+   ],
+   "q": "大谷翔平",
+   "t": "month"
+  },
+  {
+   "ja": "注文したのは、子どもの頃から|大好きなイン・アンド・アウトのバーガー。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Anh gọi món burger In-N-Out mà anh mê từ bé.",
+   "hl": [
+    "イン・アンド・アウト"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "トレードを告げられたのは、|ほんの数日前。|「クレイジーな話なんだ」と本人も笑う。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Mới vài ngày trước anh nhận tin bị trao đổi. \"Chuyện điên rồ lắm\", chính anh cười kể.",
+   "hl": [
+    "クレイジー"
+   ],
+   "q": "大谷翔平 ドジャース 2026",
+   "t": "month"
+  },
+  {
+   "ja": "店員は、それ以上何も言わない。|ただ、ニコッと笑った。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Nhân viên không nói thêm gì, chỉ mỉm cười.",
+   "hl": [
+    "ニコッと"
+   ],
+   "q": "大谷翔平 ファン",
+   "t": "month"
+  },
+  {
+   "ja": "前の白い車は、|もう角を曲がって見えなかった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Chiếc xe trắng phía trước đã rẽ khuất.",
+   "hl": [
+    "白い車"
+   ],
+   "q": "大谷翔平 2026",
+   "t": "month"
+  },
+  {
+   "ja": "ルイスは駐車場に車を止めて、|メモを開いた。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Lewis đỗ xe vào bãi rồi mở mẩu giấy.",
+   "hl": [
+    "メモを開いた"
+   ],
+   "q": "大谷翔平 笑顔 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "『Welcome to LA.』|その下に、もう一行。",
+   "emo": [
+    "joy",
+    "hot"
+   ],
+   "vi": "\"Chào mừng tới LA.\" Bên dưới còn một dòng.",
+   "hl": [
+    "Welcome to LA"
+   ],
+   "q": "大谷翔平 インタビュー",
+   "t": "month"
+  },
+  {
+   "ja": "『次は、ダブルダブルを。|僕のおすすめです』",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Lần sau thử Double-Double nhé. Món tôi khuyên đấy.\"",
+   "hl": [
+    "ダブルダブル"
+   ],
+   "q": "大谷翔平 食事",
+   "t": "month"
+  },
+  {
+   "ja": "名前は、なかった。|サインの代わりに、数字が二つ。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Không có tên. Thay cho chữ ký là hai con số.",
+   "hl": [
+    "数字が二つ"
+   ],
+   "q": "大谷翔平 背番号17",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "「17」。",
+   "emo": [
+    "hot"
+   ],
+   "vi": "\"17\".",
+   "hl": [
+    "17"
+   ],
+   "q": "大谷翔平 17",
+   "t": "month"
+  },
+  {
+   "ja": "ドジャースで、その番号をつけているのは、|一人しかいない。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Ở Dodgers, chỉ có một người mang số áo đó.",
+   "hl": [
+    "一人しかいない"
+   ],
+   "q": "大谷翔平 ドジャース 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "ルイスが「LAに着いたら、まずあの店へ」と|話していたのを、|チームの誰かから聞いたらしい。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Hình như anh nghe ai đó trong đội kể Lewis nói \"tới LA việc đầu tiên là ghé quán đó\".",
+   "hl": [
+    "まずあの店へ"
+   ],
+   "q": "大谷翔平 チームメイト",
+   "t": "month"
+  },
+  {
+   "ja": "名前は書かなかった。|でも、隠すつもりもなかったのだろう。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Anh không ký tên, nhưng chắc cũng chẳng định giấu.",
+   "hl": [
+    "隠すつもり"
+   ],
+   "q": "大谷翔平 笑顔 2026",
+   "t": "month"
+  },
+  {
+   "ja": "ルイスは、メモの写真を撮って、|家族にこう送った。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Lewis chụp ảnh mẩu giấy gửi cho gia đình.",
+   "hl": [
+    "家族"
+   ],
+   "q": "大谷翔平 ハイタッチ",
+   "t": "month"
+  },
+  {
+   "ja": "「LAで、最初の友達ができた」",
+   "emo": [
+    "joy"
+   ],
+   "vi": "\"Ở LA, con có người bạn đầu tiên rồi.\"",
+   "hl": [
+    "最初の友達"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "春のキャンプで会ったら、|最初に言う言葉は、もう決めている。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Gặp nhau ở kỳ tập huấn mùa xuân, câu đầu tiên anh đã định sẵn.",
+   "hl": [
+    "もう決めている"
+   ],
+   "q": "大谷翔平 キャンプ",
+   "t": "month"
+  },
+  {
+   "ja": "「次は、僕が払う番です」",
+   "emo": [
+    "joy"
+   ],
+   "vi": "\"Lần sau tới lượt tôi trả.\"",
+   "hl": [
+    "僕が払う番"
+   ],
+   "q": "大谷翔平 2026 ドジャース",
+   "t": "month"
+  }
+ ]
+}

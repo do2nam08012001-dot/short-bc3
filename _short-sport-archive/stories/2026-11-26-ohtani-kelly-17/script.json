@@ -1,0 +1,272 @@
+{
+ "subject": "大谷翔平",
+ "title": "「17番、返そうか？」背番号を譲ってくれたケリー家の息子に、大谷翔平がした“3年越しの約束” #大谷翔平 #背番号17 #shorts",
+ "description": "ドジャース入団の時、背番号17を譲ってくれたケリー家。あの日、泣いていた息子と大谷が交わした約束の続き。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #背番号17 #ジョーケリー #ドジャース #ポルシェ #感動",
+ "tags": [
+  "大谷翔平",
+  "背番号17",
+  "ジョー・ケリー",
+  "ドジャース",
+  "ポルシェ",
+  "感動"
+ ],
+ "thumb_text": [
+  "17番をくれた家族へ",
+  "大谷の約束"
+ ],
+ "cast": {
+  "大谷": {
+   "g": "m",
+   "age": 32
+  }
+ },
+ "plan": {
+  "slot": "13:00",
+  "hot": "8/10",
+  "why": "Tin 25/11 (JoongAng/Infoseek): chuyện Ohtani tặng Porsche để nhận số 17 lại được nhắc. Kiểu hai người + một món đồ (giữ 77–97%).",
+  "ai": "Cho tôi hình ảnh Shohei Ohtani (áo Dodgers trắng số 17) ngồi xổm trên sân Dodger Stadium, trao một quả bóng chày có chữ ký cho một cậu bé khoảng 8 tuổi mặc áo Dodgers cũ có số 17, bên cạnh là người mẹ tóc vàng mỉm cười xúc động. Khán đài xanh và nắng chiều California phía sau."
+ },
+ "beats": [
+  {
+   "ja": "「17番、|返そうか？」",
+   "emo": [
+    "whisper",
+    "hot"
+   ],
+   "vi": "\"Số 17, anh trả lại em nhé?\"",
+   "hl": [
+    "17番"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "ドジャースに入団した、あの冬。|背番号17をつけていたのは、|ジョー・ケリーだった。",
+   "emo": [
+    "n",
+    "n",
+    "n"
+   ],
+   "vi": "Mùa đông Ohtani gia nhập Dodgers, người mang số 17 là Joe Kelly.",
+   "hl": [
+    "17"
+   ],
+   "q": "大谷翔平 背番号17",
+   "t": "month"
+  },
+  {
+   "ja": "妻のアシュリーさんが、|ネットで呼びかけた。|『17番は、大谷に』",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Vợ anh, chị Ashley, kêu gọi trên mạng: \"Số 17 hãy để cho Ohtani\".",
+   "hl": [
+    "17番は、大谷に"
+   ],
+   "q": "ジョー・ケリー",
+   "t": "month"
+  },
+  {
+   "ja": "お礼に、大谷が贈ったのは、|一台のポルシェ。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Để cảm ơn, Ohtani tặng một chiếc Porsche.",
+   "hl": [
+    "ポルシェ"
+   ],
+   "q": "大谷翔平 ポルシェ",
+   "t": "month"
+  },
+  {
+   "ja": "世界中が、その粋な|やりとりに笑った。",
+   "emo": [
+    "joy",
+    "joy"
+   ],
+   "vi": "Cả thế giới bật cười vì màn trao đổi thú vị ấy.",
+   "hl": [
+    "粋な"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "でも、一人だけ、|泣いていた子がいた。",
+   "emo": [
+    "whisper",
+    "sad"
+   ],
+   "vi": "Nhưng có một đứa trẻ đã khóc.",
+   "hl": [
+    "泣いていた"
+   ],
+   "q": "ジョー・ケリー 家族",
+   "t": "month"
+  },
+  {
+   "ja": "ケリー家の息子だった。|パパの17番が、|大好きだったから。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Là con trai nhà Kelly — vì cậu rất thích số 17 của bố.",
+   "hl": [
+    "パパの17番"
+   ],
+   "q": "ジョー・ケリー ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "その話を聞いた大谷は、|少年に会いに行った。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Nghe chuyện, Ohtani đến gặp cậu bé.",
+   "hl": [
+    "会いに行った"
+   ],
+   "q": "大谷翔平 子ども",
+   "t": "month"
+  },
+  {
+   "ja": "そして、しゃがんで、|こう聞いたという。",
+   "emo": [
+    "n",
+    "whisper"
+   ],
+   "vi": "Rồi anh ngồi xuống và hỏi thế này.",
+   "hl": [
+    "しゃがんで"
+   ],
+   "q": "大谷翔平 優しい",
+   "t": "month"
+  },
+  {
+   "ja": "「17番、返そうか？」",
+   "emo": [
+    "whisper"
+   ],
+   "vi": "\"Số 17, anh trả lại em nhé?\"",
+   "hl": [
+    "返そうか"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "少年は、首を横に振った。|『ううん。そのかわり、|ホームラン打って』",
+   "emo": [
+    "n",
+    "joy",
+    "hot"
+   ],
+   "vi": "Cậu bé lắc đầu: \"Không ạ. Thay vào đó, anh hãy đánh home run.\"",
+   "hl": [
+    "ホームラン"
+   ],
+   "q": "大谷翔平 ホームラン",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "その年、大谷は、|17番で、何本も打った。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Năm ấy, Ohtani mang số 17 và đánh hết cú này đến cú khác.",
+   "hl": [
+    "何本も"
+   ],
+   "q": "大谷翔平 ホームラン 2024",
+   "t": "month"
+  },
+  {
+   "ja": "そして、ワールドシリーズの後。|ケリー家に、|一つのボールが届いた。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Rồi sau World Series, nhà Kelly nhận được một quả bóng.",
+   "hl": [
+    "一つのボール"
+   ],
+   "q": "大谷翔平 ワールドシリーズ",
+   "t": "month"
+  },
+  {
+   "ja": "ボールには、サインと、|小さな文字で一言。",
+   "emo": [
+    "n",
+    "whisper"
+   ],
+   "vi": "Trên bóng có chữ ký và một dòng chữ nhỏ.",
+   "hl": [
+    "一言"
+   ],
+   "q": "大谷翔平 サインボール",
+   "t": "month"
+  },
+  {
+   "ja": "『17番を、|ありがとう』",
+   "emo": [
+    "joy",
+    "joy"
+   ],
+   "vi": "\"Cảm ơn em vì số 17.\"",
+   "hl": [
+    "ありがとう"
+   ],
+   "q": "大谷翔平 背番号",
+   "t": "month"
+  },
+  {
+   "ja": "少年は、そのボールを抱いたまま、|眠ってしまったという。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Cậu bé ôm quả bóng ấy mà ngủ thiếp đi.",
+   "hl": [
+    "眠ってしまった"
+   ],
+   "q": "ジョー・ケリー 息子",
+   "t": "month"
+  },
+  {
+   "ja": "あの日から、大谷の17番には、|ケリー家の思いも乗っている。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Từ hôm ấy, số 17 của Ohtani mang theo cả tình cảm của nhà Kelly.",
+   "hl": [
+    "ケリー家の思い"
+   ],
+   "q": "大谷翔平 背中 17",
+   "t": "month"
+  },
+  {
+   "ja": "だから大谷は、今も|あの日の言葉を覚えている。|「17番、返そうか？」",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Vì thế Ohtani đến giờ vẫn nhớ câu nói hôm ấy: \"Số 17, anh trả lại em nhé?\"",
+   "hl": [
+    "覚えている"
+   ],
+   "q": "大谷翔平 ドジャース 笑顔",
+   "t": "month"
+  }
+ ]
+}

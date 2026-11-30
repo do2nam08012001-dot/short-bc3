@@ -1,0 +1,294 @@
+{
+ "subject": "松井秀喜",
+ "title": "「55番は、君に背負ってほしい」松井秀喜監督が織田翔希に手渡した“33年前の一枚の写真” #松井秀喜 #織田翔希 #shorts",
+ "description": "巨人と織田翔希の初面談。松井秀喜監督が現役時代の背番号55を提示した日、ユニフォームと一緒に置かれていた一枚の古い写真の話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#松井秀喜 #織田翔希 #巨人 #背番号55 #長嶋茂雄 #横浜高校",
+ "tags": [
+  "松井秀喜",
+  "織田翔希",
+  "巨人",
+  "背番号55",
+  "長嶋茂雄",
+  "横浜高校"
+ ],
+ "thumb_text": [
+  "松井監督が渡した物",
+  "33年前の一枚"
+ ],
+ "cast": {
+  "松井": {
+   "g": "m",
+   "age": 52
+  }
+ },
+ "plan": {
+  "slot": "11:00",
+  "hot": "9/10",
+  "why": "THỬ NGHIỆM 1 (tin hot Nhật + video viral): Giants gặp Oda Shoki lần đầu (26–27/11), HLV Matsui Hideki đề nghị trao số áo 55 của chính mình. Short đối thủ 「松井監督が織田翔希に55番を提示」 đạt 22 vạn view trong tuần. Góc của mình: kết nối 3 thế hệ, Nagashima rút thăm chọn Matsui 18 tuổi ở Draft 1992 (chuyện có thật), Matsui trao lại số 55 cho cậu bé 18 tuổi. Khán giả nam 65+ rất yêu Nagashima và Matsui.",
+  "ai": "Cho tôi hình ảnh Hideki Matsui (khoảng 52 tuổi, áo khoác đồng phục huấn luyện viên Yomiuri Giants màu đen cam) đang ngồi đối diện chàng trai 18 tuổi Shoki Oda (đồng phục học sinh gakuran đen) trong một phòng khách sạn họp mặt, trên bàn là chiếc áo đấu Giants trắng in số 55 được gấp gọn và một tấm ảnh đen trắng cũ. Matsui mỉm cười hiền, đẩy nhẹ tấm ảnh về phía Oda; Oda cúi nhìn tấm ảnh, xúc động. Ánh đèn ấm, rõ mặt hai người."
+ },
+ "beats": [
+  {
+   "ja": "「55番は、|君に背負ってほしい」",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "\"Số 55, tôi muốn em mang nó.\"",
+   "hl": [
+    "55番"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "松井"
+  },
+  {
+   "ja": "巨人との初めての面談。|織田翔希の前に、|一枚のユニフォームが置かれた。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Buổi gặp đầu tiên với Giants. Trước mặt Oda Shoki là một chiếc áo đấu.",
+   "hl": [
+    "織田翔希"
+   ],
+   "q": "織田翔希 巨人 面談",
+   "t": "month"
+  },
+  {
+   "ja": "背番号は、55。|松井秀喜監督が、現役時代につけた番号だ。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Số áo 55. Số áo của HLV Matsui Hideki thời còn thi đấu.",
+   "hl": [
+    "松井秀喜"
+   ],
+   "q": "松井秀喜 監督",
+   "t": "month"
+  },
+  {
+   "ja": "横浜高校の18歳。|メジャー挑戦を口にしている右腕だ。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Tay ném phải 18 tuổi của trường Yokohama, người nói muốn thử sức ở MLB.",
+   "hl": [
+    "メジャー挑戦"
+   ],
+   "q": "織田翔希 横浜高",
+   "t": "month"
+  },
+  {
+   "ja": "報道陣は、50人以上。|テレビカメラは、8台。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Hơn 50 phóng viên. 8 máy quay truyền hình.",
+   "hl": [
+    "50人以上"
+   ],
+   "q": "織田翔希",
+   "t": "month"
+  },
+  {
+   "ja": "でも、松井監督が用意していたのは、|ユニフォームだけではなかった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Nhưng HLV Matsui không chỉ chuẩn bị chiếc áo.",
+   "hl": [
+    "だけではなかった"
+   ],
+   "q": "松井秀喜 巨人",
+   "t": "month"
+  },
+  {
+   "ja": "一枚の、古い写真。",
+   "emo": [
+    "hot"
+   ],
+   "vi": "Một tấm ảnh cũ.",
+   "hl": [
+    "古い写真"
+   ],
+   "q": "松井秀喜 笑顔",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "1992年のドラフト会議。|抽選箱に手を入れる、長嶋茂雄監督。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Kỳ Draft 1992. HLV Nagashima Shigeo cho tay vào hộp rút thăm.",
+   "hl": [
+    "長嶋茂雄"
+   ],
+   "q": "長嶋茂雄 松井秀喜",
+   "t": "month"
+  },
+  {
+   "ja": "長嶋さんが引き当てたのは、|星稜高校の、18歳の松井だった。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Người ông rút trúng là Matsui 18 tuổi của trường Seiryo.",
+   "hl": [
+    "18歳の松井"
+   ],
+   "q": "松井秀喜 長嶋茂雄",
+   "t": "month"
+  },
+  {
+   "ja": "「あの日、|僕も18歳でした」",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "\"Ngày ấy, tôi cũng 18 tuổi.\"",
+   "hl": [
+    "18歳"
+   ],
+   "q": "松井秀喜 監督 会見",
+   "t": "month",
+   "speaker": "松井"
+  },
+  {
+   "ja": "写真の裏に、|小さな字で、何か書いてあった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Mặt sau tấm ảnh có mấy chữ nhỏ.",
+   "hl": [
+    "写真の裏"
+   ],
+   "q": "松井秀喜 2026",
+   "t": "month"
+  },
+  {
+   "ja": "『どこで投げても、|君の55番だ』",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "\"Dù ném ở đâu, đó vẫn là số 55 của em.\"",
+   "hl": [
+    "どこで投げても"
+   ],
+   "q": "松井秀喜 監督 巨人",
+   "t": "month"
+  },
+  {
+   "ja": "巨人でも、メジャーでも。|その生き方を、応援するという意味だった。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Ở Giants hay ở MLB, thầy đều ủng hộ con đường ấy.",
+   "hl": [
+    "応援する"
+   ],
+   "q": "松井秀喜 笑顔 巨人",
+   "t": "month"
+  },
+  {
+   "ja": "松井監督自身も、|巨人から海を渡った人だ。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Chính HLV Matsui cũng từng rời Giants vượt biển sang Mỹ.",
+   "hl": [
+    "海を渡った"
+   ],
+   "q": "松井秀喜",
+   "t": "month"
+  },
+  {
+   "ja": "だからこそ、|夢を止める言葉は、言わなかった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Vì thế, ông không nói một lời nào ngăn giấc mơ.",
+   "hl": [
+    "夢を止める"
+   ],
+   "q": "松井秀喜 監督 2026",
+   "t": "month"
+  },
+  {
+   "ja": "同席した家族は、|黙ってその写真を見つめていた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Gia đình ngồi cùng lặng lẽ nhìn tấm ảnh.",
+   "hl": [
+    "家族"
+   ],
+   "q": "織田翔希 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "織田は写真を受け取り、|深く、頭を下げた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Oda nhận tấm ảnh và cúi đầu thật sâu.",
+   "hl": [
+    "頭を下げた"
+   ],
+   "q": "織田翔希 会見",
+   "t": "month"
+  },
+  {
+   "ja": "答えは、まだ出ていない。|でも、一つだけ決めたという。",
+   "emo": [
+    "hot",
+    "n"
+   ],
+   "vi": "Câu trả lời vẫn chưa có. Nhưng cậu đã quyết một điều.",
+   "hl": [
+    "一つだけ"
+   ],
+   "q": "織田翔希 横浜",
+   "t": "month"
+  },
+  {
+   "ja": "「この写真は、|ずっと持っていきます」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Tấm ảnh này, em sẽ mang theo mãi.\"",
+   "hl": [
+    "ずっと"
+   ],
+   "q": "織田翔希 投球",
+   "t": "month"
+  },
+  {
+   "ja": "長嶋さんから、松井へ。|そして、次の18歳へ。|55番が、つながっていく。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Từ Nagashima tới Matsui, rồi tới chàng trai 18 tuổi tiếp theo. Số 55 được truyền tiếp.",
+   "hl": [
+    "つながっていく"
+   ],
+   "q": "松井秀喜 長嶋茂雄 巨人",
+   "t": "month"
+  }
+ ]
+}

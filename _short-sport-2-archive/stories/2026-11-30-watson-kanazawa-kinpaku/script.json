@@ -1,0 +1,294 @@
+{
+ "subject": "山本由伸",
+ "title": "「由伸、アイスが金色！」金沢で鼻に金箔をつけたワトソン記者…山本由伸がこっそり撮った“一枚の写真” #山本由伸 #ワトソン #shorts",
+ "description": "約束の日本旅行で金沢を訪れた山本由伸とワトソン記者。金箔ソフトクリームをひと口食べた瞬間、思わぬことが起きた。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #ワトソン #金沢 #金箔ソフト #兼六園 #日本旅行",
+ "tags": [
+  "山本由伸",
+  "ワトソン",
+  "金沢",
+  "金箔ソフト",
+  "兼六園",
+  "日本旅行"
+ ],
+ "thumb_text": [
+  "鼻に金箔のワトソン",
+  "由伸の写真の一言"
+ ],
+ "cast": {
+  "ワトソン": {
+   "g": "f",
+   "age": 35
+  }
+ },
+ "plan": {
+  "slot": "17:00",
+  "hot": "9/10",
+  "why": "Watson × Yamamoto (chuyến đi Nhật) là chủ đề hot hằng ngày ở kênh 1 (Kurashiki 23K sau 9 giờ, Lễ Tạ ơn 73K). Kênh mới đi điểm đến khác: Kanazawa, đúng mùa căng dây chống tuyết (yukitsuri) ở Kenrokuen và kem phủ lá vàng ở phố trà Higashi Chaya. Tình cảm nhẹ: lá vàng dính lên mũi Watson, Yamamoto lén chụp một tấm ảnh rồi gửi kèm câu \"cảnh đẹp nhất Kanazawa\". Không có gia đình.",
+  "ai": "Cho tôi hình ảnh Yoshinobu Yamamoto (áo khoác đen, khăn len xám) và nữ phóng viên Kirsten Watson (tóc vàng, áo khoác be, khăn len đỏ) đứng cạnh nhau trên con phố gỗ cổ Higashi Chaya ở Kanazawa lúc chiều muộn. Watson cầm cây kem ốc quế phủ nguyên một lá vàng lấp lánh, trên chóp mũi dính một mẩu lá vàng nhỏ, cô cười rạng rỡ. Yamamoto cười nhịn không nổi, cầm điện thoại như sắp chụp ảnh. Nắng chiều vàng ấm, rõ mặt hai người."
+ },
+ "beats": [
+  {
+   "ja": "「由伸、|アイスが金色！」",
+   "emo": [
+    "joy",
+    "joy"
+   ],
+   "vi": "\"Yoshinobu, kem màu vàng kìa!\"",
+   "hl": [
+    "金色"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "ワトソン"
+  },
+  {
+   "ja": "金沢・ひがし茶屋街。|山本由伸の隣で、|ワトソン記者が目を輝かせた。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Phố trà Higashi ở Kanazawa. Bên cạnh Yamamoto Yoshinobu, phóng viên Watson sáng rỡ mắt.",
+   "hl": [
+    "ワトソン記者"
+   ],
+   "q": "Yoshinobu Yamamoto smile",
+   "t": "year"
+  },
+  {
+   "ja": "手には、金箔を一枚まるごと|貼ったソフトクリーム。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Trên tay cô là cây kem phủ nguyên một lá vàng.",
+   "hl": [
+    "金箔"
+   ],
+   "q": "山本由伸 笑顔 2025",
+   "t": "year"
+  },
+  {
+   "ja": "日本を案内すると約束した、|オフの小さな旅。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Chuyến đi nhỏ mùa nghỉ, như anh đã hứa sẽ dẫn cô đi Nhật.",
+   "hl": [
+    "小さな旅"
+   ],
+   "q": "Yoshinobu Yamamoto Japan",
+   "t": "year"
+  },
+  {
+   "ja": "朝は兼六園で、|雪吊りの準備を見た。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Buổi sáng, hai người xem người ta chuẩn bị căng dây chống tuyết ở Kenrokuen.",
+   "hl": [
+    "雪吊り"
+   ],
+   "q": "山本由伸 帰国 空港",
+   "t": "year"
+  },
+  {
+   "ja": "松の木に張られていく、|何百本もの縄。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Hàng trăm sợi dây được căng lên những cây thông.",
+   "hl": [
+    "何百本"
+   ],
+   "q": "Yoshinobu Yamamoto World Series",
+   "t": "year"
+  },
+  {
+   "ja": "雪の重みから枝を守るためだと、|由伸が教えると、|ワトソンは何度もうなずいた。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Yoshinobu giải thích là để bảo vệ cành khỏi sức nặng của tuyết, Watson gật đầu lia lịa.",
+   "hl": [
+    "枝を守る"
+   ],
+   "q": "Kirsten Watson Dodgers",
+   "t": "year"
+  },
+  {
+   "ja": "ところが、|ひと口食べた瞬間――",
+   "emo": [
+    "whisper",
+    "hot"
+   ],
+   "vi": "Thế nhưng, ngay khi cắn miếng đầu tiên...",
+   "hl": [
+    "ひと口"
+   ],
+   "q": "山本由伸 ワールドシリーズ MVP",
+   "t": "year"
+  },
+  {
+   "ja": "金箔が、|ワトソンの鼻の先に貼りついた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Lá vàng dính ngay lên chóp mũi Watson.",
+   "hl": [
+    "鼻の先"
+   ],
+   "q": "Kirsten Watson SportsNet LA",
+   "t": "year"
+  },
+  {
+   "ja": "由伸は、|笑いをこらえきれなかった。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Yoshinobu không nhịn được cười.",
+   "hl": [
+    "笑い"
+   ],
+   "q": "Yoshinobu Yamamoto laughing",
+   "t": "year"
+  },
+  {
+   "ja": "もう、笑わないで、と|ワトソンは顔を赤くした。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Đừng cười nữa mà\", Watson đỏ mặt.",
+   "hl": [
+    "顔を赤くした"
+   ],
+   "q": "Kirsten Watson reporter",
+   "t": "year"
+  },
+  {
+   "ja": "取ってあげようとして、|ふと手が止まった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Định gỡ giúp, tay anh chợt dừng lại.",
+   "hl": [
+    "手が止まった"
+   ],
+   "q": "山本由伸 優勝パレード",
+   "t": "year"
+  },
+  {
+   "ja": "夕日に照らされて、|金色の鼻が、きらきら光っていた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Dưới nắng chiều, chiếc mũi vàng lấp lánh.",
+   "hl": [
+    "きらきら"
+   ],
+   "q": "Yoshinobu Yamamoto parade",
+   "t": "year"
+  },
+  {
+   "ja": "由伸はスマホを出して、|一枚だけ写真を撮った。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Yoshinobu rút điện thoại, chụp đúng một tấm.",
+   "hl": [
+    "一枚だけ"
+   ],
+   "q": "Yoshinobu Yamamoto dugout",
+   "t": "year"
+  },
+  {
+   "ja": "その夜、写真は|彼女のスマホに届いた。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Tối hôm đó, tấm ảnh được gửi tới điện thoại cô.",
+   "hl": [
+    "彼女のスマホ"
+   ],
+   "q": "Kirsten Watson",
+   "t": "year"
+  },
+  {
+   "ja": "添えられていたのは、|短い一言。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Kèm theo là một câu ngắn.",
+   "hl": [
+    "短い一言"
+   ],
+   "q": "山本由伸 インタビュー 2025",
+   "t": "year"
+  },
+  {
+   "ja": "『金沢で一番、|きれいな景色』",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "\"Cảnh đẹp nhất Kanazawa.\"",
+   "hl": [
+    "一番"
+   ],
+   "q": "Yoshinobu Yamamoto celebration",
+   "t": "year",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "ワトソンは画面を見たまま、|しばらく返事を打てなかった。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Watson nhìn màn hình, mãi không gõ được câu trả lời.",
+   "hl": [
+    "返事を打てなかった"
+   ],
+   "q": "Kirsten Watson Dodgers interview",
+   "t": "year"
+  },
+  {
+   "ja": "旅は、あと二日。|次の行き先は、雪の白川郷だ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Chuyến đi còn hai ngày. Điểm đến tiếp theo là làng Shirakawa-go phủ tuyết.",
+   "hl": [
+    "白川郷"
+   ],
+   "q": "山本由伸 シーズン 2025",
+   "t": "year"
+  },
+  {
+   "ja": "鼻に金箔をつけたまま、|ワトソンは笑っていた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Watson vẫn cười, chóp mũi còn dính lá vàng.",
+   "hl": [
+    "笑っていた"
+   ],
+   "q": "Yoshinobu Yamamoto Kirsten Watson",
+   "t": "year"
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "subject": "山本由伸",
+ "title": "「ぼっけぇ…？」山本由伸の母に届いた、ワトソン記者の“ひらがなの手紙”の最後の一行 #山本由伸 #ワトソン #shorts",
+ "description": "山本由伸の岡山の実家に、ワトソン記者から感謝祭のお礼の手紙が届いた。すべてひらがなで書かれた便せんの、最後の一行の話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #ワトソン #キルステンワトソン #岡山 #岡山弁 #ドジャース",
+ "tags": [
+  "山本由伸",
+  "ワトソン",
+  "キルステン・ワトソン",
+  "岡山",
+  "岡山弁",
+  "ドジャース"
+ ],
+ "thumb_text": [
+  "岡山に届いた手紙",
+  "最後の一行に母が涙"
+ ],
+ "cast": {
+  "母": {
+   "g": "f",
+   "age": 58
+  }
+ },
+ "plan": {
+  "slot": "09:00",
+  "hot": "9/10",
+  "why": "Watson×Yamamoto là chủ đề số 1 của kênh: 25/11 = 65.5K view, 26/11 = 22K sau 15 giờ. Hôm qua là Watson nhận công thức từ mẹ Yamamoto; hôm nay là chiều ngược lại: Watson gửi thư cảm ơn về Okayama, kết bằng một câu tiếng địa phương Okayama.",
+  "ai": "Cho tôi hình ảnh một người phụ nữ Nhật khoảng 58 tuổi (mẹ của Yoshinobu Yamamoto) đang ngồi bên bàn bếp kiểu Nhật ấm cúng ở Okayama, hai tay cầm một lá thư viết tay bằng chữ hiragana, một tay che miệng, mắt rưng rưng nhưng đang cười. Trên bàn có một tấm ảnh in gia đình người Mỹ đang cười bên con gà tây và một đĩa barazushi đã ăn hết, cạnh đó là phong bì in logo Dodgers. Ánh nắng chiều qua cửa sổ."
+ },
+ "beats": [
+  {
+   "ja": "「ぼっけぇ、|おいしかった…？」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Bokkee, ngon lắm...?\"",
+   "hl": [
+    "ぼっけぇ"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "母"
+  },
+  {
+   "ja": "岡山の山本由伸の実家に、|一通の手紙が届いた。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Một lá thư gửi tới nhà Yamamoto ở Okayama.",
+   "hl": [
+    "一通の手紙"
+   ],
+   "q": "山本由伸 岡山",
+   "t": "month"
+  },
+  {
+   "ja": "差出人は、ドジャースの|キルステン・ワトソン記者。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Người gửi là phóng viên Kirsten Watson của Dodgers.",
+   "hl": [
+    "ワトソン"
+   ],
+   "q": "キルステン・ワトソン",
+   "t": "month"
+  },
+  {
+   "ja": "感謝祭の食卓に、|岡山のばら寿司を並べた人だ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Người đã bày barazushi Okayama lên bàn Lễ Tạ ơn.",
+   "hl": [
+    "ばら寿司"
+   ],
+   "q": "ワトソン 記者 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "封筒の中には、|写真が一枚と、手書きの便せん。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Trong phong bì có một tấm ảnh và lá thư viết tay.",
+   "hl": [
+    "写真",
+    "便せん"
+   ],
+   "q": "山本由伸 家族",
+   "t": "month"
+  },
+  {
+   "ja": "写真の中で、ワトソンの家族が|空になった大皿を囲んで|笑っていた。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Trong ảnh, gia đình Watson cười quanh chiếc đĩa lớn đã sạch trơn.",
+   "hl": [
+    "空になった大皿"
+   ],
+   "q": "ワトソン ドジャース 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "便せんの文字は、|全部ひらがなだった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Chữ trong thư toàn bộ là hiragana.",
+   "hl": [
+    "ひらがな"
+   ],
+   "q": "山本由伸 母",
+   "t": "month"
+  },
+  {
+   "ja": "「おかあさん、レシピを|ありがとうございました」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Mẹ ơi, cảm ơn mẹ vì công thức.\"",
+   "hl": [
+    "ありがとう"
+   ],
+   "q": "山本由伸 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "一文字ずつ、ゆっくり|書いたのが分かる字だった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Nét chữ cho thấy từng chữ được viết chậm rãi.",
+   "hl": [
+    "一文字ずつ"
+   ],
+   "q": "ワトソン 記者",
+   "t": "month"
+  },
+  {
+   "ja": "母が手を止めたのは、|最後の一行だった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Bà mẹ dừng tay ở dòng cuối cùng.",
+   "hl": [
+    "最後の一行"
+   ],
+   "q": "山本由伸 オリックス",
+   "t": "month"
+  },
+  {
+   "ja": "教科書には載っていない言葉が、|そこにあった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Ở đó có một từ không có trong sách giáo khoa.",
+   "hl": [
+    "教科書"
+   ],
+   "q": "山本由伸 ドジャース",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "『ぼっけぇ、|おいしかった』",
+   "emo": [
+    "hot",
+    "joy"
+   ],
+   "vi": "\"Bokkee, ngon lắm.\"",
+   "hl": [
+    "ぼっけぇ"
+   ],
+   "q": "ワトソン 山本由伸",
+   "t": "month"
+  },
+  {
+   "ja": "「ぼっけぇ」は岡山の言葉で、|「とても」という意味だ。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "\"Bokkee\" là tiếng Okayama, nghĩa là \"rất\".",
+   "hl": [
+    "岡山の言葉"
+   ],
+   "q": "山本由伸 地元",
+   "t": "month"
+  },
+  {
+   "ja": "ワトソンは、由伸に|こっそり聞いていた。|岡山の人は、何て言って喜ぶの？",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Watson đã lén hỏi Yoshinobu: người Okayama khen ngon thì nói thế nào?",
+   "hl": [
+    "こっそり"
+   ],
+   "q": "山本由伸 インタビュー",
+   "t": "month"
+  },
+  {
+   "ja": "母は、声を出して笑った。|それから、少しだけ泣いた。",
+   "emo": [
+    "joy",
+    "sad"
+   ],
+   "vi": "Bà bật cười thành tiếng, rồi khóc một chút.",
+   "hl": [
+    "笑った",
+    "泣いた"
+   ],
+   "q": "山本由伸 母 岡山",
+   "t": "month"
+  },
+  {
+   "ja": "その夜、母は由伸に|電話をかけた。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Tối đó, bà gọi điện cho Yoshinobu.",
+   "hl": [
+    "電話"
+   ],
+   "q": "山本由伸 帰国",
+   "t": "month"
+  },
+  {
+   "ja": "「あんた、|何を教えたん？」",
+   "emo": [
+    "joy",
+    "joy"
+   ],
+   "vi": "\"Con dạy người ta cái gì thế hả?\"",
+   "hl": [
+    "何を教えた"
+   ],
+   "q": "山本由伸 照れ笑い",
+   "t": "month",
+   "speaker": "母"
+  },
+  {
+   "ja": "由伸は、照れくさそうに|笑うだけだったという。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Yoshinobu chỉ cười ngượng nghịu.",
+   "hl": [
+    "照れくさそう"
+   ],
+   "q": "山本由伸 笑顔 2026",
+   "t": "month"
+  },
+  {
+   "ja": "手紙は今、台所の冷蔵庫に|貼ってある。|「ぼっけぇ、おいしかった」",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Lá thư giờ dán trên tủ lạnh trong bếp. \"Bokkee, ngon lắm.\"",
+   "hl": [
+    "冷蔵庫"
+   ],
+   "q": "山本由伸 岡山 実家",
+   "t": "month"
+  }
+ ]
+}

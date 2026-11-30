@@ -1,0 +1,290 @@
+{
+ "subject": "大谷翔平",
+ "title": "「新人王、獲ってくれたら…」大谷翔平が村上宗隆に送った“8年前の一枚”に書かれた言葉 #大谷翔平 #村上宗隆 #shorts",
+ "description": "オンライン会見で村上宗隆、岡本和真への思いを語った大谷翔平。その夜、村上のスマホに届いた、大谷のメジャー1年目の一枚の写真の話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #村上宗隆 #ホワイトソックス #岡本和真 #新人王 #ドジャース",
+ "tags": [
+  "大谷翔平",
+  "村上宗隆",
+  "ホワイトソックス",
+  "岡本和真",
+  "新人王",
+  "ドジャース"
+ ],
+ "thumb_text": [
+  "大谷から村上へ",
+  "8年前の一枚"
+ ],
+ "cast": {
+  "大谷": {
+   "g": "m",
+   "age": 32
+  }
+ },
+ "plan": {
+  "slot": "15:00",
+  "hot": "8/10",
+  "why": "Tin 26–27/11: trong buổi họp báo trực tuyến tổng kết mùa giải, Ohtani nói 'nếu (Murakami, Okamoto) giành được Tân binh xuất sắc thì tôi đã rất vui', và xác nhận sẽ tiếp tục chơi hai vai (TV Asahi, Jiji, Nikkan đều đưa tin). Là chuyện giữa hai người có tên (Ohtani và Murakami) kèm một món đồ: tấm ảnh năm 2018, khi Ohtani chỉ đánh trúng .125 ở các trận giao hữu mùa xuân (chuyện có thật) rồi vẫn giành Tân binh xuất sắc. Chủ đề Murakami đứng một mình từng yếu, nhưng ở đây anh đi cặp với Ohtani.",
+  "ai": "Cho tôi hình ảnh Munetaka Murakami (áo hoodie đen White Sox) đang ngồi trên ghế dài trong phòng thay đồ, hai tay cầm điện thoại, màn hình hiện một tấm ảnh bảng tỉ số cũ, anh cười xúc động, mắt đỏ hoe. Bên cạnh là hình ảnh Shohei Ohtani (áo Dodgers) trong một khung ảnh nhỏ đặt trên tủ. Ánh đèn ấm, buổi tối, rõ mặt Murakami."
+ },
+ "beats": [
+  {
+   "ja": "「新人王、獲ってくれたら|すごくうれしかった」",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "\"Nếu cậu ấy giành Tân binh xuất sắc thì tôi đã rất vui.\"",
+   "hl": [
+    "新人王"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "オンライン会見で、大谷翔平は|後輩たちの名前を口にした。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Trong buổi họp báo trực tuyến, Ohtani nhắc tên những đàn em.",
+   "hl": [
+    "後輩たち"
+   ],
+   "q": "大谷翔平 会見",
+   "t": "month"
+  },
+  {
+   "ja": "その夜、村上宗隆のスマホに|一枚の写真が届いた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Tối hôm đó, điện thoại của Murakami Munetaka nhận được một tấm ảnh.",
+   "hl": [
+    "一枚の写真"
+   ],
+   "q": "村上宗隆 ホワイトソックス",
+   "t": "month"
+  },
+  {
+   "ja": "ホワイトソックスで、|メジャー1年目を終えたばかりの26歳。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Chàng trai 26 tuổi vừa xong năm đầu ở White Sox.",
+   "hl": [
+    "1年目"
+   ],
+   "q": "村上宗隆",
+   "t": "month"
+  },
+  {
+   "ja": "送り主は、大谷だった。",
+   "emo": [
+    "hot"
+   ],
+   "vi": "Người gửi là Ohtani.",
+   "hl": [
+    "送り主"
+   ],
+   "q": "大谷翔平",
+   "t": "month"
+  },
+  {
+   "ja": "写っていたのは、|古いスコアボードの数字。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Trong ảnh là những con số trên một bảng tỉ số cũ.",
+   "hl": [
+    "スコアボード"
+   ],
+   "q": "大谷翔平 2026",
+   "t": "month"
+  },
+  {
+   "ja": "2018年の春。|大谷のメジャー1年目の、キャンプだ。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Mùa xuân 2018, kỳ tập huấn năm đầu ở MLB của Ohtani.",
+   "hl": [
+    "2018年"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "オープン戦の打率は、|1割2分5厘。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Tỉ lệ đánh trúng ở các trận giao hữu: .125.",
+   "hl": [
+    "1割2分5厘"
+   ],
+   "q": "大谷翔平 打撃",
+   "t": "month"
+  },
+  {
+   "ja": "「メジャーでは通用しない」|アメリカの記事は、そう書いた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "\"Không trụ nổi ở MLB đâu\", báo Mỹ đã viết thế.",
+   "hl": [
+    "通用しない"
+   ],
+   "q": "大谷翔平 バッティング",
+   "t": "month"
+  },
+  {
+   "ja": "写真の下に、|短いメッセージがあった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Dưới tấm ảnh có một tin nhắn ngắn.",
+   "hl": [
+    "メッセージ"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "『僕も、ここからでした』",
+   "emo": [
+    "sad"
+   ],
+   "vi": "\"Anh cũng bắt đầu từ đây.\"",
+   "hl": [
+    "ここから"
+   ],
+   "q": "大谷翔平 2026 会見",
+   "t": "month"
+  },
+  {
+   "ja": "その年、大谷は|新人王を獲った。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Năm đó, Ohtani giành Tân binh xuất sắc.",
+   "hl": [
+    "新人王"
+   ],
+   "q": "大谷翔平 ホームラン",
+   "t": "month"
+  },
+  {
+   "ja": "でも、メッセージは|そこで終わらなかった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Nhưng tin nhắn chưa dừng ở đó.",
+   "hl": [
+    "終わらなかった"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "『1年目で、全部|分からなくていい』",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "\"Năm đầu, không cần hiểu hết mọi thứ đâu.\"",
+   "hl": [
+    "分からなくていい"
+   ],
+   "q": "大谷翔平 ベンチ",
+   "t": "month"
+  },
+  {
+   "ja": "『2年目の村上くんを、|楽しみにしてます』",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Anh mong chờ Murakami của năm thứ hai.\"",
+   "hl": [
+    "2年目"
+   ],
+   "q": "村上宗隆 ホワイトソックス 2026",
+   "t": "month"
+  },
+  {
+   "ja": "村上は、その写真を|スマホの待ち受けにした。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Murakami đặt tấm ảnh làm hình nền điện thoại.",
+   "hl": [
+    "待ち受け"
+   ],
+   "q": "村上宗隆 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "打てなかった日に、|必ず目に入る場所に。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Ở chỗ ngày nào đánh hỏng cũng sẽ nhìn thấy.",
+   "hl": [
+    "打てなかった日"
+   ],
+   "q": "村上宗隆 打撃",
+   "t": "month"
+  },
+  {
+   "ja": "返信は、一言だけ。|「来年、見ててください」",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Anh trả lời đúng một câu: \"Năm sau, anh xem em nhé.\"",
+   "hl": [
+    "見ててください"
+   ],
+   "q": "村上宗隆 ホームラン",
+   "t": "month"
+  },
+  {
+   "ja": "同じ夜、岡本和真のスマホにも、|同じ写真が届いていたという。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Cùng tối đó, điện thoại của Okamoto Kazuma cũng nhận được đúng tấm ảnh ấy.",
+   "hl": [
+    "岡本和真"
+   ],
+   "q": "岡本和真 ブルージェイズ",
+   "t": "month"
+  },
+  {
+   "ja": "8年前の、1割2分5厘。|次は、村上の番だ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": ".125 của 8 năm trước. Giờ tới lượt Murakami.",
+   "hl": [
+    "村上の番"
+   ],
+   "q": "大谷翔平 村上宗隆",
+   "t": "month"
+  }
+ ]
+}

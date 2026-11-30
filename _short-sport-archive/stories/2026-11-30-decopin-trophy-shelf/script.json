@@ -1,0 +1,292 @@
+{
+ "subject": "デコピン",
+ "title": "「デコピン、それはトロフィーじゃないよ」無冠の年、大谷翔平の空いたトロフィー棚に愛犬デコピンが置いた“ある物” #デコピン #大谷翔平 #shorts",
+ "description": "今季は主要タイトルに届かなかった大谷翔平。毎年トロフィーが並ぶ棚に一つだけ空いた場所ができた。ある朝、そこに愛犬デコピンが置いていった物の話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#デコピン #大谷翔平 #ドジャース #無冠 #トロフィー #犬",
+ "tags": [
+  "デコピン",
+  "大谷翔平",
+  "ドジャース",
+  "無冠",
+  "トロフィー",
+  "犬"
+ ],
+ "thumb_text": [
+  "空いたトロフィー棚",
+  "デコピンが置いた物"
+ ],
+ "cast": {
+  "大谷": {
+   "g": "m",
+   "age": 32
+  }
+ },
+ "plan": {
+  "slot": "13:00",
+  "hot": "10/10",
+  "why": "Decopin, chú chó của Ohtani, là chủ đề mạnh nhất kênh (trông chó hộ 286K, dây dắt 129K, hai chiếc mũ 101K, happi 31K sau 7 giờ). Lần này chỉ có Ohtani và chú chó của anh. Gắn với tin thật 27/11: Ohtani vào 'đội hình không giải thưởng' của MLB năm nay. Trên kệ cúp có một chỗ trống, và Decopin đặt món đồ chơi yêu thích của nó vào đó.",
+  "ai": "Cho tôi hình ảnh Shohei Ohtani (áo hoodie xám) đứng trước kệ gỗ trưng bày cúp trong phòng khách nhà mình, nhiều chiếc cúp MVP và cúp vàng xếp hàng, nhưng có một ô trống ở giữa. Trong ô trống ấy là một quả bóng chày đồ chơi đã bị gặm tơi tả. Chú chó Decopin (giống Kooikerhondje, lông trắng pha nâu đỏ) ngồi ngay ngắn dưới chân kệ, ngẩng đầu nhìn Ohtani đầy tự hào, đuôi vẫy. Ohtani cúi nhìn Decopin, bật cười, mắt hơi đỏ. Ánh nắng sáng, rõ mặt Ohtani và Decopin."
+ },
+ "beats": [
+  {
+   "ja": "「デコピン、それは|トロフィーじゃないよ」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Decopin ơi, cái đó đâu phải cúp.\"",
+   "hl": [
+    "トロフィー"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "大谷翔平の家のリビングには、|トロフィーが並ぶ棚がある。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Phòng khách nhà Ohtani Shohei có một chiếc kệ xếp đầy cúp.",
+   "hl": [
+    "大谷翔平"
+   ],
+   "q": "大谷翔平 デコピン",
+   "t": "month"
+  },
+  {
+   "ja": "MVP、本塁打王、世界一。|毎年、一つずつ増えてきた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "MVP, vua home run, vô địch thế giới. Năm nào cũng thêm một chiếc.",
+   "hl": [
+    "MVP"
+   ],
+   "q": "大谷翔平 MVP",
+   "t": "month"
+  },
+  {
+   "ja": "でも今年は、|主要なタイトルに届かなかった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Nhưng năm nay, anh không với tới danh hiệu lớn nào.",
+   "hl": [
+    "届かなかった"
+   ],
+   "q": "大谷翔平 2026",
+   "t": "month"
+  },
+  {
+   "ja": "MLB公式サイトは、|「無冠のベストチーム」に大谷を選んだ。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Trang chủ MLB xếp Ohtani vào \"đội hình xuất sắc không giải thưởng\".",
+   "hl": [
+    "無冠"
+   ],
+   "q": "大谷翔平 会見",
+   "t": "month"
+  },
+  {
+   "ja": "棚の真ん中に、|一つだけ、空いた場所ができた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Giữa kệ có đúng một chỗ trống.",
+   "hl": [
+    "空いた場所"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "ある朝、大谷は|その場所を見て、足を止めた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Một buổi sáng, Ohtani nhìn chỗ đó và khựng lại.",
+   "hl": [
+    "足を止めた"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "空いていたはずの場所に、|何かが置いてある。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Chỗ lẽ ra trống trơn lại có thứ gì đó.",
+   "hl": [
+    "何か"
+   ],
+   "q": "大谷翔平 インタビュー",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "よだれで、少し湿った|野球ボールのおもちゃ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Một quả bóng chày đồ chơi hơi ướt nước dãi.",
+   "hl": [
+    "おもちゃ"
+   ],
+   "q": "デコピン かわいい",
+   "t": "month"
+  },
+  {
+   "ja": "愛犬デコピンが、|一番大切にしているボールだった。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Quả bóng Decopin, chú chó cưng của anh, quý nhất.",
+   "hl": [
+    "愛犬デコピン"
+   ],
+   "q": "デコピン",
+   "t": "month"
+  },
+  {
+   "ja": "棚の下を見ると、|デコピンがきちんと座っていた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Nhìn xuống chân kệ, Decopin đang ngồi ngay ngắn.",
+   "hl": [
+    "きちんと座って"
+   ],
+   "q": "デコピン 大谷",
+   "t": "month"
+  },
+  {
+   "ja": "しっぽを振りながら、|大谷の顔を、じっと見上げている。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Vừa vẫy đuôi vừa ngước nhìn Ohtani chăm chú.",
+   "hl": [
+    "見上げて"
+   ],
+   "q": "大谷翔平 デコピン 抱っこ",
+   "t": "month"
+  },
+  {
+   "ja": "いつも、大谷にボールを持ってくると、|ほめてもらえる。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Mỗi lần mang bóng tới cho Ohtani, nó lại được khen.",
+   "hl": [
+    "ほめてもらえる"
+   ],
+   "q": "デコピン 始球式",
+   "t": "month"
+  },
+  {
+   "ja": "だから、一番いいボールを、|一番いい場所に置いたのだろう。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Nên chắc nó đặt quả bóng đẹp nhất vào chỗ đẹp nhất.",
+   "hl": [
+    "一番いい場所"
+   ],
+   "q": "大谷翔平 デコピン",
+   "t": "month"
+  },
+  {
+   "ja": "大谷は、しばらく何も言えなかった。",
+   "emo": [
+    "sad"
+   ],
+   "vi": "Ohtani lặng người một lúc.",
+   "hl": [
+    "何も言えなかった"
+   ],
+   "q": "大谷翔平 2026 会見",
+   "t": "month"
+  },
+  {
+   "ja": "それから、しゃがんで、|デコピンの頭をなでた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Rồi anh ngồi xuống xoa đầu Decopin.",
+   "hl": [
+    "頭をなでた"
+   ],
+   "q": "大谷翔平 デコピン 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "「ありがとう。|今年は、これが一番だね」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Cảm ơn nhé. Năm nay, đây là chiếc cúp tuyệt nhất.\"",
+   "hl": [
+    "これが一番"
+   ],
+   "q": "大谷翔平 笑顔 ドジャース",
+   "t": "month",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "ボールは、今も|その棚に置いてある。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Quả bóng tới giờ vẫn nằm trên kệ.",
+   "hl": [
+    "今も"
+   ],
+   "q": "デコピン かわいい 2026",
+   "t": "month"
+  },
+  {
+   "ja": "来年、新しいトロフィーが来たら、|隣に並べるつもりだという。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Năm sau, nếu có cúp mới, anh định đặt nó ngay bên cạnh.",
+   "hl": [
+    "隣に並べる"
+   ],
+   "q": "大谷翔平 MVP 2026",
+   "t": "month"
+  },
+  {
+   "ja": "無冠の一年で、|一番うれしかった贈り物。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Món quà khiến anh vui nhất trong một năm không danh hiệu.",
+   "hl": [
+    "一番うれしかった"
+   ],
+   "q": "デコピン 大谷翔平 ドジャース",
+   "t": "month"
+  }
+ ]
+}

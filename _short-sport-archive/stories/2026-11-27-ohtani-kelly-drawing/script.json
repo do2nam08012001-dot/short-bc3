@@ -1,0 +1,286 @@
+{
+ "subject": "大谷翔平",
+ "title": "「17番、元気にしてる？」感謝祭にケリー家から大谷翔平に届いた“クレヨンの絵”の隅に書かれた一言 #大谷翔平 #ジョーケリー #shorts",
+ "description": "背番号17を譲ってくれたジョー・ケリーの家族から、感謝祭に大谷翔平へ届いた一枚の絵。クレヨンで描かれた絵の隅にあった一言の話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #ジョーケリー #背番号17 #ドジャース #感謝祭 #家族",
+ "tags": [
+  "大谷翔平",
+  "ジョー・ケリー",
+  "背番号17",
+  "ドジャース",
+  "感謝祭",
+  "家族"
+ ],
+ "thumb_text": [
+  "ケリー家から届いた絵",
+  "隅に書かれた一言"
+ ],
+ "cast": {
+  "ケリー": {
+   "g": "m",
+   "age": 38
+  }
+ },
+ "plan": {
+  "slot": "17:00",
+  "hot": "8/10",
+  "why": "Kelly là chủ đề đang lên: short Kelly 26/11 có tỉ lệ like cao nhất kênh (145 like / 7.4K = 2%), +14 sub, 70% ở lại xem. Theo luật 'like ≥1% → làm tiếp 1 short/ngày'. Câu chuyện mới gắn với Lễ Tạ ơn (26/11 ở Mỹ): bức tranh vẽ bằng bút sáp của nhà Kelly. Thay cho Snell×Skubal vì chủ đề Skubal hôm qua yếu (1.2K).",
+  "ai": "Cho tôi hình ảnh Shohei Ohtani (áo len màu kem) ngồi trên sofa trong phòng khách ấm áp, hai tay cầm một bức tranh vẽ bằng bút sáp của trẻ con: vẽ một cầu thủ mặc áo Dodgers số 17 đứng cạnh một chiếc xe hơi màu đỏ và gia đình bốn người đang vẫy tay. Ohtani cười rạng rỡ, mắt hơi đỏ. Bên cạnh là phong bì có dòng chữ 'Happy Thanksgiving'. Ánh đèn vàng ấm, rõ mặt."
+ },
+ "beats": [
+  {
+   "ja": "「17番、|元気にしてる？」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Số 17 vẫn khỏe chứ?\"",
+   "hl": [
+    "17番"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "ケリー"
+  },
+  {
+   "ja": "感謝祭の朝。|大谷翔平の家に、大きな封筒が届いた。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Sáng Lễ Tạ ơn, nhà Ohtani nhận được một phong bì lớn.",
+   "hl": [
+    "大きな封筒"
+   ],
+   "q": "大谷翔平",
+   "t": "month"
+  },
+  {
+   "ja": "差出人は、ジョー・ケリーの家族。",
+   "emo": [
+    "hot"
+   ],
+   "vi": "Người gửi là gia đình Joe Kelly.",
+   "hl": [
+    "ジョー・ケリー"
+   ],
+   "q": "ジョー・ケリー",
+   "t": "month"
+  },
+  {
+   "ja": "ドジャース入団の時、|背番号17を譲ってくれた|あの一家だ。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Gia đình đã nhường số áo 17 khi Ohtani vào Dodgers.",
+   "hl": [
+    "背番号17"
+   ],
+   "q": "ジョー・ケリー ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "お礼に大谷が贈ったポルシェは、|今もケリー家の車庫にある。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Chiếc Porsche Ohtani tặng để cảm ơn vẫn nằm trong gara nhà Kelly.",
+   "hl": [
+    "ポルシェ"
+   ],
+   "q": "大谷翔平 ポルシェ",
+   "t": "month"
+  },
+  {
+   "ja": "封筒の中には、|カードが一枚と、|画用紙が一枚。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Trong phong bì có một tấm thiệp và một tờ giấy vẽ.",
+   "hl": [
+    "画用紙"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "カードには、|ケリーの大きな字。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Tấm thiệp là nét chữ to của Kelly.",
+   "hl": [
+    "大きな字"
+   ],
+   "q": "ジョー・ケリー 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "『17番、元気にしてる？|うちの子たちが、|どうしても送りたいって』",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "\"Số 17 vẫn khỏe chứ? Bọn trẻ nhà tôi nhất định đòi gửi cái này.\"",
+   "hl": [
+    "うちの子たち"
+   ],
+   "q": "ジョー・ケリー 家族",
+   "t": "month",
+   "speaker": "ケリー"
+  },
+  {
+   "ja": "画用紙には、|クレヨンの絵が描いてあった。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Trên giấy là một bức tranh bút sáp.",
+   "hl": [
+    "クレヨン"
+   ],
+   "q": "大谷翔平 子ども",
+   "t": "month"
+  },
+  {
+   "ja": "17番のユニフォームの選手と、|赤い車と、|手を振る家族。",
+   "emo": [
+    "n",
+    "joy",
+    "joy"
+   ],
+   "vi": "Một cầu thủ mặc áo số 17, một chiếc xe màu đỏ, và cả nhà đang vẫy tay.",
+   "hl": [
+    "赤い車"
+   ],
+   "q": "大谷翔平 ドジャース 17",
+   "t": "month"
+  },
+  {
+   "ja": "大谷は、しばらく|その絵を見ていた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Ohtani nhìn bức tranh một lúc lâu.",
+   "hl": [
+    "その絵"
+   ],
+   "q": "大谷翔平 真剣",
+   "t": "month"
+  },
+  {
+   "ja": "だが、本当に見てほしかったのは、|絵の隅だった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Nhưng điều họ thật sự muốn anh thấy nằm ở góc tranh.",
+   "hl": [
+    "絵の隅"
+   ],
+   "q": "大谷翔平 驚き",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "小さな字で、|こう書いてあった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Chữ nhỏ viết thế này.",
+   "hl": [
+    "小さな字"
+   ],
+   "q": "ジョー・ケリー 息子",
+   "t": "month"
+  },
+  {
+   "ja": "『Shohei is|our family, too.』",
+   "emo": [
+    "hot",
+    "joy"
+   ],
+   "vi": "\"Shohei cũng là người nhà của chúng con.\"",
+   "hl": [
+    "family"
+   ],
+   "q": "大谷翔平 背番号17",
+   "t": "month"
+  },
+  {
+   "ja": "もう一度、絵を数えると、|家族は五人いた。|一番端に、17番の大谷。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Đếm lại, gia đình trong tranh có năm người. Ở rìa là Ohtani số 17.",
+   "hl": [
+    "五人"
+   ],
+   "q": "大谷翔平 ファン 子ども",
+   "t": "month"
+  },
+  {
+   "ja": "大谷は、その絵を|額に入れて、|トロフィーの横に飾った。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Ohtani đóng khung bức tranh, treo cạnh những chiếc cúp.",
+   "hl": [
+    "トロフィーの横"
+   ],
+   "q": "大谷翔平 MVP トロフィー",
+   "t": "month"
+  },
+  {
+   "ja": "MVPの盾よりも、|少しだけ高い場所に。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Ở vị trí cao hơn tấm bảng MVP một chút.",
+   "hl": [
+    "少しだけ高い"
+   ],
+   "q": "大谷翔平 MVP",
+   "t": "month"
+  },
+  {
+   "ja": "返事のカードには、|一行だけ書いた。|『17番は、元気です』",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Thiệp trả lời chỉ có một dòng: \"Số 17 vẫn khỏe.\"",
+   "hl": [
+    "元気です"
+   ],
+   "q": "大谷翔平 ジョー・ケリー",
+   "t": "month"
+  },
+  {
+   "ja": "来年も、同じ質問が届くだろう。|「17番、元気にしてる？」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Năm sau chắc lại có câu hỏi ấy: \"Số 17 vẫn khỏe chứ?\"",
+   "hl": [
+    "来年も"
+   ],
+   "q": "大谷翔平 ドジャース 2026",
+   "t": "month"
+  }
+ ]
+}

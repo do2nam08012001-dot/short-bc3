@@ -1,0 +1,291 @@
+{
+ "subject": "大谷翔平",
+ "title": "「アレックス、これ持ってって」メッツへ移るベシアに、大谷翔平が渡した“赤い小さな袋”の中身 #大谷翔平 #ベシア #shorts",
+ "description": "ドジャースを離れ、メッツへ移ることになったアレックス・ベシア。最後にロッカーを訪れた日、大谷翔平が呼び止めた。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #アレックスベシア #ドジャース #メッツ #お守り #感動",
+ "tags": [
+  "大谷翔平",
+  "アレックス・ベシア",
+  "ベシア",
+  "ドジャース",
+  "メッツ",
+  "お守り"
+ ],
+ "thumb_text": [
+  "ベシアへの赤い袋",
+  "裏に貼られた一言"
+ ],
+ "cast": {
+  "大谷": {
+   "g": "m",
+   "age": 32
+  }
+ },
+ "plan": {
+  "slot": "11:00",
+  "hot": "9/10",
+  "why": "Tin mới 29/11: Alex Vesia, tay ném cứu viện thuận tay trái ra sân nhiều nhất của Dodgers, đồng ý hợp đồng 3 năm 39 triệu USD với Mets. Fan Nhật tiếc nuối (the-ans.jp: \"マジで不安\", nhiều lời than). Truyện chia tay ấm áp: Ohtani tặng bùa hộ mệnh Nhật kèm lời nhắn \"dù ở đâu cũng là đồng đội\". Chia tay + đồ vật + câu nhắn, hợp khán giả 50+.",
+  "ai": "Cho tôi hình ảnh Shohei Ohtani (áo tập Dodgers màu xanh) và Alex Vesia (30 tuổi, râu quai nón, áo hoodie xám) đứng trước một tủ đồ đã trống trơn trong phòng thay đồ Dodger Stadium. Ohtani mỉm cười, đưa cho Vesia một túi vải nhỏ màu đỏ kiểu bùa hộ mệnh omamori Nhật Bản. Vesia cầm túi bằng hai tay, mắt đỏ hoe nhưng đang cười. Ánh đèn ấm, rõ mặt hai người."
+ },
+ "beats": [
+  {
+   "ja": "「アレックス、|これ持ってって」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Alex, cầm cái này đi.\"",
+   "hl": [
+    "持ってって"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "空っぽになったロッカーの前で、|大谷翔平がベシアを呼び止めた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Trước chiếc tủ đồ đã trống, Shohei Ohtani gọi Vesia lại.",
+   "hl": [
+    "ベシア"
+   ],
+   "q": "大谷翔平 ベシア",
+   "t": "month"
+  },
+  {
+   "ja": "差し出したのは、|赤い小さな袋。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Thứ anh đưa ra là một túi nhỏ màu đỏ.",
+   "hl": [
+    "赤い小さな袋"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "ベシアはこの冬、|メッツへ移ることが決まった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Mùa đông này, Vesia đã quyết định chuyển sang Mets.",
+   "hl": [
+    "メッツ"
+   ],
+   "q": "アレックス・ベシア",
+   "t": "month"
+  },
+  {
+   "ja": "ドジャースで6年。|ブルペンの声出し役だった男だ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Sáu năm ở Dodgers, anh là người cổ vũ to nhất khu ném bóng dự bị.",
+   "hl": [
+    "声出し役"
+   ],
+   "q": "アレックス・ベシア ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "大谷が打った夜も、|打てなかった夜も、|一番に駆け寄ってきた。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Đêm Ohtani đánh trúng hay đánh trượt, anh luôn là người chạy tới đầu tiên.",
+   "hl": [
+    "一番に"
+   ],
+   "q": "大谷翔平 ベシア ハイタッチ",
+   "t": "month"
+  },
+  {
+   "ja": "ベシアは首をかしげて、|袋をのぞきこんだ。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Vesia nghiêng đầu, nhìn vào trong túi.",
+   "hl": [
+    "のぞきこんだ"
+   ],
+   "q": "アレックス・ベシア 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "中には、|日本の神社のお守り。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Bên trong là một lá bùa hộ mệnh của đền thờ Nhật.",
+   "hl": [
+    "お守り"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "刺繍の文字は、|「健康祈願」。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Chữ thêu trên đó là \"cầu sức khỏe\".",
+   "hl": [
+    "健康祈願"
+   ],
+   "q": "大谷翔平 2026",
+   "t": "month"
+  },
+  {
+   "ja": "でも、それだけではなかった。",
+   "emo": "whisper",
+   "vi": "Nhưng không chỉ có vậy.",
+   "hl": [],
+   "q": "大谷翔平 ドジャース 2026",
+   "t": "month"
+  },
+  {
+   "ja": "袋の裏に、|小さな紙が貼ってあった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Mặt sau túi có dán một mẩu giấy nhỏ.",
+   "hl": [
+    "小さな紙"
+   ],
+   "q": "アレックス・ベシア",
+   "t": "month"
+  },
+  {
+   "ja": "英語と、日本語で。|『どこにいても、|僕たちの仲間です』",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Bằng tiếng Anh và tiếng Nhật: \"Dù ở đâu, anh vẫn là đồng đội của chúng tôi.\"",
+   "hl": [
+    "僕たちの仲間"
+   ],
+   "q": "大谷翔平 ベシア",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "ベシアは、しばらく|紙から目を離せなかった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Vesia không rời mắt khỏi mẩu giấy hồi lâu.",
+   "hl": [
+    "目を離せなかった"
+   ],
+   "q": "アレックス・ベシア ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "ブルペンで何度も、|大谷の名前を叫んできた男が、|声を出せなかった。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Người từng bao lần gào tên Ohtani ở khu dự bị, giờ không thốt nên lời.",
+   "hl": [
+    "声を出せなかった"
+   ],
+   "q": "アレックス・ベシア ブルペン",
+   "t": "month"
+  },
+  {
+   "ja": "そして大谷を、|力いっぱい抱きしめた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Rồi anh ôm chặt Ohtani.",
+   "hl": [
+    "抱きしめた"
+   ],
+   "q": "大谷翔平 ベシア ハグ",
+   "t": "month"
+  },
+  {
+   "ja": "「次は、|対戦相手だね」",
+   "emo": [
+    "joy",
+    "joy"
+   ],
+   "vi": "\"Lần tới là đối thủ rồi nhé.\"",
+   "hl": [
+    "対戦相手"
+   ],
+   "q": "大谷翔平 笑顔 ドジャース",
+   "t": "month",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "ベシアは泣きながら、|大きく笑った。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Vesia vừa khóc vừa cười thật tươi.",
+   "hl": [
+    "泣きながら"
+   ],
+   "q": "アレックス・ベシア 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "お守りは今、|ベシアのグラブケースの中にある。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Lá bùa giờ nằm trong hộp găng của Vesia.",
+   "hl": [
+    "グラブケース"
+   ],
+   "q": "アレックス・ベシア グラブ",
+   "t": "month"
+  },
+  {
+   "ja": "来年、ドジャースと戦う日も、|きっとマウンドへ持っていく。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Năm sau, cả ngày đấu với Dodgers, chắc anh vẫn mang nó lên gò ném.",
+   "hl": [
+    "マウンド"
+   ],
+   "q": "アレックス・ベシア マウンド",
+   "t": "month"
+  },
+  {
+   "ja": "「アレックス、これ持ってって」|あの日の声と一緒に。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Cùng với giọng nói hôm ấy: \"Alex, cầm cái này đi.\"",
+   "hl": [
+    "あの日の声"
+   ],
+   "q": "大谷翔平 ベシア ドジャース",
+   "t": "month"
+  }
+ ]
+}

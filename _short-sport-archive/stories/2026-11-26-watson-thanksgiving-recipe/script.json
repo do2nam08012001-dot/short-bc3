@@ -1,0 +1,283 @@
+{
+ "subject": "山本由伸",
+ "title": "「これ、岡山の味だ…」感謝祭の食卓でワトソン記者が泣いた、山本由伸の母からの“レシピカード” #山本由伸 #ワトソン #shorts",
+ "description": "アメリカの感謝祭。ワトソン記者の家の食卓に並んだのは、七面鳥と、岡山のばら寿司。山本由伸の母が送ったレシピカードの物語。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #ワトソン #キルステンワトソン #感謝祭 #岡山 #ばら寿司",
+ "tags": [
+  "山本由伸",
+  "ワトソン",
+  "キルステン・ワトソン",
+  "感謝祭",
+  "岡山",
+  "ばら寿司"
+ ],
+ "thumb_text": [
+  "感謝祭に岡山の味",
+  "山本の母のレシピ"
+ ],
+ "cast": {
+  "ワトソン": {
+   "g": "f",
+   "age": 32
+  }
+ },
+ "plan": {
+  "slot": "09:00",
+  "hot": "10/10",
+  "why": "Chủ đề số 1: Watson×Yamamoto 21/11 = 24.3K view (giữ 84%, +21 sub), Okayama 22/11 9K (giữ 97%), bưu kiện 25/11 8.3K. Lễ Tạ ơn Mỹ đúng ngày 26/11 → câu chuyện mới, hợp thời.",
+  "ai": "Cho tôi hình ảnh phóng viên Kirsten Watson (Dodgers, tóc nâu dài gợn sóng, áo len màu kem) ngồi bên bàn ăn Lễ Tạ ơn ấm cúng của gia đình ở Florida, giơ máy tính bảng gọi video; trên màn hình là bố mẹ Yoshinobu Yamamoto (người Nhật khoảng 60 tuổi) đang vẫy tay cười. Trên bàn cạnh gà tây nướng là một mâm barazushi Okayama nhiều màu và một tấm thiệp công thức viết tay tiếng Nhật. Mẹ của Watson đứng cạnh cười rạng rỡ. Ánh đèn vàng ấm buổi tối."
+ },
+ "beats": [
+  {
+   "ja": "「これ…|岡山の味だ…」",
+   "emo": [
+    "whisper",
+    "sad"
+   ],
+   "vi": "\"Đây là... vị Okayama...\"",
+   "hl": [
+    "岡山の味"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "ワトソン"
+  },
+  {
+   "ja": "アメリカの感謝祭。|ワトソン記者は、|フロリダの実家に帰っていた。",
+   "emo": [
+    "n",
+    "n",
+    "n"
+   ],
+   "vi": "Lễ Tạ ơn ở Mỹ. Watson về nhà bố mẹ ở Florida.",
+   "hl": [
+    "感謝祭"
+   ],
+   "q": "キルステン・ワトソン",
+   "t": "month"
+  },
+  {
+   "ja": "食卓の真ん中には、|大きな七面鳥。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Giữa bàn là con gà tây thật lớn.",
+   "hl": [
+    "七面鳥"
+   ],
+   "q": "キルステン・ワトソン 家族",
+   "t": "month"
+  },
+  {
+   "ja": "でも、その隣に、|見慣れない料理が並んでいた。",
+   "emo": [
+    "n",
+    "whisper"
+   ],
+   "vi": "Nhưng bên cạnh là một món lạ mắt.",
+   "hl": [
+    "見慣れない料理"
+   ],
+   "q": "キルステン・ワトソン ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "錦糸卵に、海老に、れんこん。|岡山の、ばら寿司だった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Trứng thái sợi, tôm, củ sen — barazushi Okayama.",
+   "hl": [
+    "ばら寿司"
+   ],
+   "q": "山本由伸 岡山",
+   "t": "month"
+  },
+  {
+   "ja": "作ったのは、|ワトソンの母。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Người làm là mẹ của Watson.",
+   "hl": [
+    "ワトソンの母"
+   ],
+   "q": "キルステン・ワトソン 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "でも、なぜ作り方を|知っていたのか。",
+   "emo": [
+    "whisper",
+    "hot"
+   ],
+   "vi": "Nhưng sao bà lại biết cách làm?",
+   "hl": [
+    "なぜ"
+   ],
+   "q": "山本由伸",
+   "t": "month"
+  },
+  {
+   "ja": "一週間前、岡山から、|一枚のカードが届いていた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Một tuần trước, một tấm thiệp được gửi từ Okayama.",
+   "hl": [
+    "一枚のカード"
+   ],
+   "q": "山本由伸 実家",
+   "t": "month"
+  },
+  {
+   "ja": "山本由伸の母が書いた、|手書きのレシピカード。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Tấm thiệp công thức viết tay của mẹ Yamamoto.",
+   "hl": [
+    "レシピカード"
+   ],
+   "q": "山本由伸 家族",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "ひらがなの横には、|辞書で調べたような英語。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Bên cạnh chữ hiragana là tiếng Anh như tra từ điển.",
+   "hl": [
+    "英語"
+   ],
+   "q": "山本由伸 母",
+   "t": "month"
+  },
+  {
+   "ja": "『酢飯は、少し甘めに。|家族の好きな味です』",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Cơm trộn giấm hơi ngọt một chút. Đó là vị cả nhà tôi thích.\"",
+   "hl": [
+    "家族の好きな味"
+   ],
+   "q": "山本由伸 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "ワトソンの母は、|三回も作り直したという。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Mẹ Watson đã làm lại tới ba lần.",
+   "hl": [
+    "三回"
+   ],
+   "q": "感謝祭 料理",
+   "t": "month"
+  },
+  {
+   "ja": "ひと口食べた瞬間、|ワトソンの目に、|涙がたまった。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Vừa ăn miếng đầu, mắt Watson rưng rưng.",
+   "hl": [
+    "涙"
+   ],
+   "q": "キルステン・ワトソン 涙",
+   "t": "month"
+  },
+  {
+   "ja": "その夜、食卓から、|岡山へビデオ通話をつないだ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Tối đó, từ bàn ăn, họ gọi video về Okayama.",
+   "hl": [
+    "ビデオ通話"
+   ],
+   "q": "山本由伸 岡山 帰省",
+   "t": "month"
+  },
+  {
+   "ja": "画面の向こうで、|由伸の両親が、手を振っていた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Bên kia màn hình, bố mẹ Yoshinobu đang vẫy tay.",
+   "hl": [
+    "手を振っていた"
+   ],
+   "q": "山本由伸 両親",
+   "t": "month"
+  },
+  {
+   "ja": "言葉は、半分も通じない。|でも、みんな笑っていた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Lời nói chẳng hiểu được một nửa, nhưng ai cũng cười.",
+   "hl": [
+    "笑っていた"
+   ],
+   "q": "山本由伸 ドジャース 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "ワトソンの母は、画面に向かって|何度も「ありがとう」と言った。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Mẹ Watson nói \"cảm ơn\" với màn hình hết lần này đến lần khác.",
+   "hl": [
+    "ありがとう"
+   ],
+   "q": "感謝祭 アメリカ",
+   "t": "month"
+  },
+  {
+   "ja": "その日、二つの家族は、|海を越えて、同じ料理を囲んだ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Hôm ấy, hai gia đình vượt biển cùng quây quần bên một món ăn.",
+   "hl": [
+    "同じ料理"
+   ],
+   "q": "山本由伸 ワールドシリーズ",
+   "t": "month"
+  },
+  {
+   "ja": "ワトソンは、カードを胸に当てて、|もう一度つぶやいた。|「これ…岡山の味だ」",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Watson áp tấm thiệp vào ngực, thì thầm lần nữa: \"Đây là... vị Okayama.\"",
+   "hl": [
+    "岡山の味"
+   ],
+   "q": "キルステン・ワトソン 感謝",
+   "t": "month",
+   "speaker": "ワトソン"
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "subject": "山本由伸",
+ "title": "「由伸…私たちの約束は？」帰国する山本由伸を空港で見送ったワトソン記者…手渡した“小さな紙袋”の中身 #山本由伸 #ドジャース #shorts",
+ "description": "オフに日本へ帰る山本由伸を、空港で待っていたドジャースの番記者ワトソン。2年前の約束と、小さな贈り物。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #ドジャース #ワトソン #岡山 #MLB #感動",
+ "tags": [
+  "山本由伸",
+  "ドジャース",
+  "キルステン・ワトソン",
+  "ワトソン",
+  "岡山",
+  "MLB",
+  "感動"
+ ],
+ "thumb_text": [
+  "由伸…約束は？",
+  "空港での贈り物"
+ ],
+ "comment": "あなたなら、帰国する山本に何を渡す？",
+ "cast": {
+  "ワトソン": {
+   "g": "f",
+   "age": 32
+  }
+ },
+ "beats": [
+  {
+   "ja": "「由伸…|私たちの約束は？」",
+   "emo": [
+    "whisper",
+    "n"
+   ],
+   "vi": "\"Yoshinobu... còn lời hứa của chúng ta thì sao?\"",
+   "hl": [
+    "約束"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "ワトソン"
+  },
+  {
+   "ja": "LAの空港。|日本へ帰る山本由伸を、|一人の記者が待っていた。",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Sân bay LA. Một phóng viên đang đợi Yamamoto trước khi anh về Nhật.",
+   "hl": [
+    "一人の記者"
+   ],
+   "q": "山本由伸 空港",
+   "t": "month",
+   "img": "out/cand/b1_1.jpg"
+  },
+  {
+   "ja": "ドジャースの番記者、|キルステン・ワトソン。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Phóng viên chuyên trách Dodgers, Kirsten Watson.",
+   "hl": [
+    "ワトソン"
+   ],
+   "q": "キルステン・ワトソン ドジャース",
+   "t": "year",
+   "img": "out/cand/b2_5.jpg"
+  },
+  {
+   "ja": "この2年、彼女は|山本の登板を、|すべて現地で見てきた。",
+   "emo": [
+    "n",
+    "n",
+    "n"
+   ],
+   "vi": "Suốt hai năm, cô có mặt ở mọi trận Yamamoto ra sân.",
+   "hl": [
+    "すべて"
+   ],
+   "q": "山本由伸 投球",
+   "t": "year",
+   "img": "out/cand/b3_5.jpg"
+  },
+  {
+   "ja": "ノーヒットノーランの夜も、|雨で中止の夜も、|彼女はスタンドにいた。",
+   "emo": [
+    "hot",
+    "n",
+    "n"
+   ],
+   "vi": "Đêm no-hitter hay đêm hoãn vì mưa, cô đều có mặt trên khán đài.",
+   "hl": [
+    "スタンド"
+   ],
+   "img": "out/cand/b3_4.jpg"
+  },
+  {
+   "ja": "初めての取材の日。|緊張で言葉が出ない山本に、|彼女は笑って言った。",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Ngày phỏng vấn đầu tiên, Yamamoto căng thẳng không nói nên lời. Cô mỉm cười.",
+   "hl": [
+    "緊張"
+   ],
+   "q": "山本由伸 インタビュー",
+   "t": "year",
+   "img": "out/cand/b4_3.jpg"
+  },
+  {
+   "ja": "「ゆっくりでいい。|あなたの言葉で話して」",
+   "emo": [
+    "whisper",
+    "joy"
+   ],
+   "vi": "\"Cứ từ từ thôi. Hãy nói bằng lời của anh.\"",
+   "hl": [
+    "あなたの言葉"
+   ],
+   "q": "山本由伸 笑顔",
+   "t": "month",
+   "speaker": "ワトソン",
+   "img": "out/cand/b5_3.jpg"
+  },
+  {
+   "ja": "その日から、取材のたびに|二人は少しずつ|話すようになった。",
+   "emo": [
+    "n",
+    "n",
+    "n"
+   ],
+   "vi": "Từ đó, sau mỗi buổi phỏng vấn, hai người dần trò chuyện nhiều hơn.",
+   "hl": [
+    "少しずつ"
+   ],
+   "q": "山本由伸 ドジャース",
+   "t": "month",
+   "img": "out/cand/b6_0.jpg"
+  },
+  {
+   "ja": "岡山の家族のこと。|子どもの頃に通った|グラウンドのこと。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Về gia đình ở Okayama. Về sân bóng anh tập hồi nhỏ.",
+   "hl": [
+    "岡山"
+   ],
+   "q": "山本由伸 岡山",
+   "t": "year",
+   "img": "out/cand/b7_1.jpg"
+  },
+  {
+   "ja": "通訳なしで話したいと、|山本は、毎晩|英語の練習を続けた。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Muốn tự nói chuyện không cần phiên dịch, Yamamoto luyện tiếng Anh mỗi tối.",
+   "hl": [
+    "英語"
+   ],
+   "img": "out/cand/b7_2.jpg"
+  },
+  {
+   "ja": "そしてある日、|取材の最後に、|小さな約束を交わした。",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Rồi một ngày, cuối buổi phỏng vấn, họ hứa với nhau một điều nhỏ.",
+   "hl": [
+    "約束"
+   ],
+   "q": "山本由伸 インタビュー",
+   "t": "year",
+   "img": "out/cand/b8_1.jpg"
+  },
+  {
+   "ja": "「いつか、あなたの故郷|岡山を取材させて」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Một ngày nào đó, hãy cho tôi đến Okayama làm phóng sự về quê anh.\"",
+   "hl": [
+    "岡山"
+   ],
+   "q": "山本由伸 笑顔",
+   "t": "year",
+   "speaker": "ワトソン",
+   "img": "out/cand/b9_1.jpg"
+  },
+  {
+   "ja": "ところが――|ワールドシリーズ、そしてオフ。|約束は、果たされないままだった。",
+   "emo": [
+    "hot",
+    "n",
+    "sad"
+   ],
+   "vi": "Thế nhưng... World Series, rồi mùa nghỉ. Lời hứa vẫn chưa thực hiện được.",
+   "hl": [
+    "果たされない"
+   ],
+   "q": "山本由伸 ワールドシリーズ",
+   "t": "year",
+   "img": "out/cand/b10_3.jpg"
+  },
+  {
+   "ja": "でも、本当の話は、|ここからだった。",
+   "emo": [
+    "whisper",
+    "hot"
+   ],
+   "vi": "Nhưng câu chuyện thật sự chỉ mới bắt đầu.",
+   "hl": [
+    "ここから"
+   ],
+   "img": "out/cand/b10_4.jpg"
+  },
+  {
+   "ja": "そして今日。|彼女が差し出したのは、|小さな紙袋。",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Và hôm nay, cô đưa cho anh một chiếc túi giấy nhỏ.",
+   "hl": [
+    "小さな紙袋"
+   ],
+   "q": "山本由伸 ドジャース",
+   "t": "month",
+   "img": "out/cand/b11_1.jpg"
+  },
+  {
+   "ja": "中には、岡山行きの|航空券と、一枚のメモ。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Bên trong là vé máy bay đi Okayama và một mẩu giấy nhắn.",
+   "hl": [
+    "航空券"
+   ],
+   "q": "山本由伸",
+   "t": "month",
+   "sfx": "reveal",
+   "img": "out/cand/b12_9.jpg"
+  },
+  {
+   "ja": "「春に、|約束を果たしに行くね」",
+   "emo": [
+    "whisper",
+    "joy"
+   ],
+   "vi": "\"Mùa xuân này, tôi sẽ đến để giữ lời hứa.\"",
+   "hl": [
+    "約束"
+   ],
+   "q": "山本由伸 笑顔",
+   "t": "year",
+   "speaker": "ワトソン",
+   "img": "out/cand/b13_2.jpg"
+  },
+  {
+   "ja": "山本は、紙袋を|両手で受け取り、|深く頭を下げた。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Yamamoto đón chiếc túi bằng hai tay và cúi đầu thật sâu.",
+   "hl": [
+    "頭を下げた"
+   ],
+   "q": "山本由伸 お辞儀",
+   "t": "year",
+   "img": "out/cand/b14_4.jpg"
+  },
+  {
+   "ja": "メモの最後には、もう一行。|『あなたの言葉、|ちゃんと届いてたよ』",
+   "emo": [
+    "n",
+    "whisper",
+    "joy"
+   ],
+   "vi": "Cuối mẩu giấy còn một dòng: \"Lời của anh, tôi đã nghe rõ.\"",
+   "hl": [
+    "届いてた"
+   ],
+   "img": "out/cand/b14_0.jpg"
+  },
+  {
+   "ja": "しばらく、|言葉が出なかった。|約束は、まだ続いている。",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Anh lặng đi một lúc. Lời hứa ấy vẫn còn tiếp diễn.",
+   "hl": [
+    "約束"
+   ],
+   "q": "山本由伸 優勝",
+   "t": "year",
+   "img": "out/cand/b15_3.jpg"
+  }
+ ]
+}

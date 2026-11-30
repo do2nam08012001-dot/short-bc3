@@ -1,0 +1,305 @@
+{
+ "subject": "山本由伸",
+ "title": "「やりが、届いたんです」オリックスの新人・角田楓斗のもとに、山本由伸から届いた“細長い箱” #山本由伸 #角田楓斗 #shorts",
+ "description": "入団会見で「山本由伸投手のように」と語ったオリックスの新人・角田楓斗。数日後、寮に細長い箱が届いた。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #角田楓斗 #オリックス #ドジャース #やり投げ #感動",
+ "tags": [
+  "山本由伸",
+  "角田楓斗",
+  "オリックス",
+  "ドジャース",
+  "やり投げ",
+  "新人"
+ ],
+ "thumb_text": [
+  "由伸から届いた箱",
+  "やりに書かれた一言"
+ ],
+ "cast": {
+  "角田": {
+   "g": "m",
+   "age": 20
+  }
+ },
+ "plan": {
+  "slot": "15:00",
+  "hot": "8/10",
+  "why": "Tin NHK 29/11: buổi ra mắt tân binh Orix, Tsunoda Futo nói \"muốn giống Yamamoto Yoshinobu\". Yamamoto là cái tên được tìm nhiều nhất kênh 1. Truyện: Yamamoto gửi tới ký túc xá cây lao tập (bài tập ném lao nổi tiếng của anh), trên cán viết \"Đừng giống anh, hãy ném xa hơn anh\". Ảnh: chỉ dùng ảnh Yamamoto mặc áo Dodgers (không dùng ảnh Orix cũ), thiếu ảnh Tsunoda thì dùng ảnh Yamamoto.",
+  "ai": "Cho tôi hình ảnh một cầu thủ tân binh trẻ (áo tập thể thao, tóc ngắn) ngồi trên sàn phòng ký túc xá đơn giản, trước một chiếc hộp các-tông dài vừa mở. Cậu cầm một cây lao tập (javelin) màu trắng, cán quấn băng dính đen đã cũ, nhìn dòng chữ viết tay bằng bút dạ trên cán với vẻ xúc động. Trên tường dán một tấm ảnh Yoshinobu Yamamoto mặc đồng phục Dodgers đang ném bóng. Ánh đèn ấm buổi tối."
+ },
+ "beats": [
+  {
+   "ja": "「やりが、|届いたんです」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Cây lao đã tới rồi ạ.\"",
+   "hl": [
+    "やり"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "角田"
+  },
+  {
+   "ja": "オリックスの新人寮に、|角田楓斗あての、|細長い箱が届いた。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Tới ký túc xá tân binh Orix là một chiếc hộp dài gửi cho Tsunoda Futo.",
+   "hl": [
+    "細長い箱"
+   ],
+   "q": "角田楓斗 オリックス",
+   "t": "month"
+  },
+  {
+   "ja": "入団会見で、彼は言った。|「山本由伸投手のように」",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Ở buổi ra mắt, cậu đã nói: \"Muốn giống anh Yamamoto Yoshinobu.\"",
+   "hl": [
+    "山本由伸投手のように"
+   ],
+   "q": "角田楓斗 入団会見",
+   "t": "month"
+  },
+  {
+   "ja": "箱の送り主は、|その山本由伸だった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Người gửi chiếc hộp chính là Yamamoto Yoshinobu.",
+   "hl": [
+    "山本由伸"
+   ],
+   "q": "Yoshinobu Yamamoto Dodgers",
+   "t": "year"
+  },
+  {
+   "ja": "中から出てきたのは、|一本の練習用のやり。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Bên trong là một cây lao tập.",
+   "hl": [
+    "練習用のやり"
+   ],
+   "q": "山本由伸 ドジャース 投球 2025",
+   "t": "year"
+  },
+  {
+   "ja": "由伸が毎日、|欠かさず投げてきたものだ。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Thứ mà Yoshinobu ngày nào cũng ném, không bỏ buổi nào.",
+   "hl": [
+    "欠かさず"
+   ],
+   "q": "Yoshinobu Yamamoto pitching",
+   "t": "year"
+  },
+  {
+   "ja": "持ち手のテープは、|何度も巻き直されていた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Băng dính ở tay cầm đã được quấn lại nhiều lần.",
+   "hl": [
+    "巻き直されていた"
+   ],
+   "q": "山本由伸 トレーニング やり投げ",
+   "t": "year"
+  },
+  {
+   "ja": "冬の朝も、雨の日も、|由伸と一緒にいたやりだ。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Cây lao đã ở bên Yoshinobu cả những sáng mùa đông lẫn ngày mưa.",
+   "hl": [
+    "一緒にいた"
+   ],
+   "q": "Yoshinobu Yamamoto training",
+   "t": "year"
+  },
+  {
+   "ja": "でも、本当の贈り物は、|そこではなかった。",
+   "emo": [
+    "whisper",
+    "hot"
+   ],
+   "vi": "Nhưng món quà thật sự không nằm ở đó.",
+   "hl": [
+    "本当の贈り物"
+   ],
+   "q": "山本由伸 笑顔 2025",
+   "t": "year"
+  },
+  {
+   "ja": "やりの柄に、|マジックで書かれた一行。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Trên cán lao có một dòng viết bằng bút dạ.",
+   "hl": [
+    "一行"
+   ],
+   "q": "山本由伸 キャンプ",
+   "t": "year"
+  },
+  {
+   "ja": "『最後まで、|前を向いて。』",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "\"Đến cuối cùng, hãy nhìn về phía trước.\"",
+   "hl": [
+    "前を向いて"
+   ],
+   "q": "Yoshinobu Yamamoto World Series",
+   "t": "year"
+  },
+  {
+   "ja": "裏返すと、|もう一行あった。|『僕のようにじゃなくて』",
+   "emo": [
+    "whisper",
+    "hot",
+    "hot"
+   ],
+   "vi": "Lật lại, còn một dòng nữa: \"Đừng giống anh.\"",
+   "hl": [
+    "もう一行"
+   ],
+   "q": "山本由伸 ワールドシリーズ",
+   "t": "year"
+  },
+  {
+   "ja": "『僕より、遠くへ』",
+   "emo": "hot",
+   "vi": "\"Hãy ném xa hơn anh.\"",
+   "hl": [
+    "僕より、遠くへ"
+   ],
+   "q": "Yoshinobu Yamamoto mound",
+   "t": "year",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "角田は、しばらく|その文字を指でなぞった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Tsunoda lấy ngón tay dò theo dòng chữ hồi lâu.",
+   "hl": [
+    "指でなぞった"
+   ],
+   "q": "角田楓斗",
+   "t": "month"
+  },
+  {
+   "ja": "会見の一言を、|由伸はアメリカで読んでいたのだ。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Yoshinobu đã đọc câu nói ở buổi ra mắt ấy từ tận nước Mỹ.",
+   "hl": [
+    "アメリカで読んでいた"
+   ],
+   "q": "山本由伸 インタビュー 2025",
+   "t": "year"
+  },
+  {
+   "ja": "由伸も昔、このチームで、|同じように夢を見ていた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Ngày trước, Yoshinobu cũng từng mơ như thế ở chính đội này.",
+   "hl": [
+    "夢を見ていた"
+   ],
+   "q": "Yoshinobu Yamamoto smile",
+   "t": "year"
+  },
+  {
+   "ja": "世界一のマウンドに立った今も、|あの頃を忘れていない。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Dù giờ đã đứng trên gò ném vô địch thế giới, anh vẫn không quên thuở ấy.",
+   "hl": [
+    "忘れていない"
+   ],
+   "q": "山本由伸 優勝 2025",
+   "t": "year"
+  },
+  {
+   "ja": "次の日の朝、|寮の裏のグラウンド。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Sáng hôm sau, trên sân sau ký túc xá.",
+   "hl": [
+    "グラウンド"
+   ],
+   "q": "角田楓斗 練習",
+   "t": "month"
+  },
+  {
+   "ja": "角田は、慣れない手つきで、|やりを投げた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Tsunoda ném cây lao bằng đôi tay còn vụng.",
+   "hl": [
+    "やりを投げた"
+   ],
+   "q": "角田楓斗 オリックス",
+   "t": "month"
+  },
+  {
+   "ja": "遠くまで飛んでいくやりを見て、|彼は小さく笑った。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Nhìn cây lao bay xa, cậu khẽ mỉm cười.",
+   "hl": [
+    "小さく笑った"
+   ],
+   "q": "Yoshinobu Yamamoto celebration",
+   "t": "year"
+  },
+  {
+   "ja": "先輩に見せながら、|何度も同じことを言った。|「やりが、届いたんです」",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Vừa khoe với các đàn anh, cậu vừa nói đi nói lại: \"Cây lao đã tới rồi ạ.\"",
+   "hl": [
+    "何度も"
+   ],
+   "q": "山本由伸 パレード",
+   "t": "year"
+  }
+ ]
+}

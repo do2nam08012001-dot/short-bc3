@@ -1,0 +1,314 @@
+{
+ "subject": "大谷翔平",
+ "title": "MVP発表の翌朝、大谷翔平が“勝者”に送った一通のメッセージ #大谷翔平 #MVP #shorts",
+ "description": "今季30本塁打、防御率1.79。それでも2位だった秋。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #MVP #クロウ=アームストロング #ドジャース",
+ "tags": [
+  "大谷翔平",
+  "MVP",
+  "クロウ=アームストロング",
+  "ドジャース",
+  "デコピン",
+  "感動"
+ ],
+ "thumb_text": [
+  "MVP発表の翌朝",
+  "大谷が送った一通"
+ ],
+ "cast": {
+  "大谷": {
+   "g": "m",
+   "age": 32
+  }
+ },
+ "beats": [
+  {
+   "ja": "大谷が送った。|MVP翌朝の|たった一通――",
+   "emo": [
+    "hot",
+    "n",
+    "whisper"
+   ],
+   "vi": "Ohtani đã gửi đi. Chỉ một tin nhắn vào sáng hôm sau ngày công bố MVP.",
+   "hl": [
+    "一通"
+   ],
+   "img": "ai/01.jpg"
+  },
+  {
+   "ja": "相手は、MVPを手にした|カブスの外野手、|クロウ=アームストロング。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Người nhận là Crow-Armstrong, tiền vệ của Cubs vừa đoạt MVP.",
+   "hl": [
+    "クロウ=アームストロング"
+   ],
+   "q": "クロウ アームストロング",
+   "t": "month",
+   "img": "out/cand/b1_1.jpg"
+  },
+  {
+   "ja": "24歳。|大谷にとっては、|ずっと年下のライバルだ。",
+   "emo": [
+    "n",
+    "n",
+    "n"
+   ],
+   "vi": "24 tuổi, kém Ohtani nhiều tuổi, nhưng là đối thủ thực sự.",
+   "hl": [
+    "ライバル"
+   ],
+   "q": "大谷翔平 MVP 2026",
+   "t": "month",
+   "img": "out/cand/b2_1.jpg"
+  },
+  {
+   "ja": "ナ・リーグMVPの投票。|最後まで、|二人の争いだった。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Cuộc bầu MVP National League là cuộc đua của hai người đến phút chót.",
+   "hl": [
+    "二人の争い"
+   ],
+   "img": "out/cand/b11_3.jpg"
+  },
+  {
+   "ja": "今季の大谷は|30本塁打、|防御率1.79。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Mùa này Ohtani đánh 30 HR, ERA 1.79.",
+   "hl": [
+    "30本塁打",
+    "1.79"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month",
+   "img": "out/cand/b3_0.jpg"
+  },
+  {
+   "ja": "それでも結果は2位。|6年ぶりの無冠だった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Vậy mà chỉ đứng thứ 2. Lần đầu trắng tay sau 6 năm.",
+   "hl": [
+    "2位",
+    "無冠"
+   ],
+   "q": "大谷翔平 悔しい",
+   "t": "month",
+   "img": "out/cand/b4_9.jpg"
+  },
+  {
+   "ja": "発表の夜、|デコピンを抱いて|中継に出た大谷。",
+   "emo": [
+    "n",
+    "n",
+    "n"
+   ],
+   "vi": "Đêm công bố, Ohtani ôm Decoy lên sóng truyền hình.",
+   "hl": [
+    "デコピン"
+   ],
+   "q": "大谷翔平 デコピン",
+   "t": "month",
+   "img": "out/cand/b5_1.jpg"
+  },
+  {
+   "ja": "笑顔のまま、|ひと言だけ|「悔しい」と言った。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Vẫn mỉm cười, anh chỉ nói một câu: \"Tiếc thật\".",
+   "hl": [
+    "悔しい"
+   ],
+   "q": "大谷翔平 会見",
+   "t": "month",
+   "img": "out/cand/b11_1.jpg"
+  },
+  {
+   "ja": "ネットには、|『大谷も人間なんだ』|という声があふれた。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Trên mạng tràn ngập câu \"Ohtani cũng là con người\".",
+   "hl": [
+    "人間"
+   ],
+   "img": "out/cand/b11_4.jpg"
+  },
+  {
+   "ja": "だが、本当の答えは、|翌朝に出た。",
+   "emo": [
+    "hot",
+    "whisper"
+   ],
+   "vi": "Nhưng câu trả lời thật sự đến vào sáng hôm sau.",
+   "hl": [
+    "翌朝"
+   ],
+   "q": "大谷翔平 表情",
+   "t": "month",
+   "img": "out/cand/b7_2.jpg"
+  },
+  {
+   "ja": "まだ暗いキッチンで、|大谷はスマホを手に取り、|短く打ち込んだ。",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Trong căn bếp còn tối, Ohtani cầm điện thoại, gõ vài chữ ngắn.",
+   "hl": [
+    "短く"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month",
+   "img": "out/cand/b8_1.jpg"
+  },
+  {
+   "ja": "送信ボタンを押す指が、|一瞬だけ、止まった。",
+   "emo": [
+    "n",
+    "whisper"
+   ],
+   "vi": "Ngón tay bấm nút gửi khựng lại trong khoảnh khắc.",
+   "hl": [
+    "一瞬"
+   ],
+   "q": "大谷翔平 表情",
+   "t": "month",
+   "img": "out/cand/b9_1.jpg"
+  },
+  {
+   "ja": "何を書くか、大谷は|ひと晩じゅう、|考え続けていたのだ。",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Ohtani đã nghĩ suốt đêm xem nên viết gì.",
+   "hl": [
+    "ひと晩じゅう"
+   ],
+   "img": "out/cand/b11_5.jpg"
+  },
+  {
+   "ja": "「おめでとう。|来年は|負けないよ」",
+   "emo": [
+    "whisper",
+    "n",
+    "hot"
+   ],
+   "vi": "\"Chúc mừng. Năm sau tôi sẽ không thua đâu.\"",
+   "hl": [
+    "負けない"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month",
+   "sfx": "reveal",
+   "speaker": "大谷",
+   "img": "out/cand/b10_2.jpg"
+  },
+  {
+   "ja": "数分後、返信が届いた。|「あなたと戦えたことが、|僕の誇りです」",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Vài phút sau, có tin nhắn trả lời: \"Được đấu với anh là niềm tự hào của tôi.\"",
+   "hl": [
+    "誇り"
+   ],
+   "q": "大谷翔平 MVP",
+   "t": "month",
+   "img": "out/cand/b11_0.jpg"
+  },
+  {
+   "ja": "24歳が、まっすぐに返した言葉。|大谷は、何度も読み返した。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Lời đáp thẳng thắn của chàng trai 24 tuổi. Ohtani đọc đi đọc lại.",
+   "hl": [
+    "何度も"
+   ],
+   "img": "out/cand/b14_1.jpg"
+  },
+  {
+   "ja": "大谷は小さく笑い、|足元のデコピンの頭を|そっと撫でた。",
+   "emo": [
+    "joy",
+    "n",
+    "n"
+   ],
+   "vi": "Ohtani khẽ cười, xoa nhẹ đầu Decoy dưới chân.",
+   "hl": [
+    "デコピン"
+   ],
+   "q": "大谷翔平 デコピン",
+   "t": "year",
+   "img": "out/cand/b12_1.jpg"
+  },
+  {
+   "ja": "来季は、|二刀流の完全復活へ。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Mùa tới, hướng đến sự trở lại trọn vẹn của 'nhị đao'.",
+   "hl": [
+    "完全復活"
+   ],
+   "q": "大谷翔平 投球",
+   "t": "month",
+   "img": "out/cand/b13_0.jpg"
+  },
+  {
+   "ja": "勝者をたたえ、|自分を奮い立たせる。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Tôn vinh người thắng, cũng là tự thúc giục chính mình.",
+   "hl": [
+    "奮い立たせる"
+   ],
+   "q": "大谷翔平 打撃",
+   "t": "month",
+   "img": "out/cand/b14_0.jpg"
+  },
+  {
+   "ja": "それが、|大谷翔平が送った|一通だった。",
+   "emo": [
+    "n",
+    "n",
+    "whisper"
+   ],
+   "vi": "Đó chính là tin nhắn duy nhất Ohtani đã gửi.",
+   "hl": [
+    "一通"
+   ],
+   "q": "大谷翔平 ドジャース",
+   "t": "month",
+   "img": "out/cand/b15_1.jpg"
+  }
+ ],
+ "comment": "大谷に返信するなら何て書く？"
+}

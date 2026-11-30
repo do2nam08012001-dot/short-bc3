@@ -1,0 +1,305 @@
+{
+ "subject": "デコピン",
+ "title": "「デコピン、由伸の声だよ」画面の向こうの声を聞いたデコピンが、玄関へ走っていった理由 #デコピン #大谷翔平 #shorts",
+ "description": "大谷翔平の愛犬デコピンを、以前預かってくれた山本由伸。日本にいる由伸と、大谷の家のビデオ通話。スマホから由伸の声が聞こえた瞬間、デコピンは画面ではなく玄関へ走った。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#デコピン #大谷翔平 #山本由伸 #ドジャース #ビデオ通話 #犬",
+ "tags": [
+  "デコピン",
+  "大谷翔平",
+  "山本由伸",
+  "ドジャース",
+  "ビデオ通話",
+  "犬"
+ ],
+ "thumb_text": [
+  "由伸の声を聞いた",
+  "デコピンが走った先"
+ ],
+ "cast": {
+  "大谷": {
+   "g": "m",
+   "age": 32
+  }
+ },
+ "plan": {
+  "slot": "17:00",
+  "hot": "10/10",
+  "why": "Decopin (chó của Ohtani, Yamamoto từng trông hộ) là chủ đề mạnh nhất kênh: trông chó hộ 286K, dây dắt đỏ (28/11) 129K chỉ sau 1 ngày, hai chiếc mũ 101K, áo happi (29/11) 31K sau 7 giờ. Câu chuyện mới: gọi video với Yamamoto đang ở Nhật. Nghe giọng anh, Decopin không chạy tới màn hình mà chạy ra cửa đợi. Đây là cảm xúc 'chú chó nhớ người' mà khán giả lớn tuổi rất thích.",
+  "ai": "Cho tôi hình ảnh Shohei Ohtani (áo len kem) ngồi bệt ở cửa ra vào nhà mình, cầm điện thoại đang gọi video, màn hình hiện gương mặt Yoshinobu Yamamoto đang cười vẫy tay. Chú chó Decopin (giống Kooikerhondje, lông trắng pha nâu đỏ) không nhìn điện thoại mà đứng sát cửa ra vào, mũi dí vào khe cửa, đuôi vẫy, tai dựng lên chờ đợi. Ohtani nhìn Decopin cười hiền, hơi xúc động. Ánh nắng sáng sớm, rõ mặt Ohtani và Decopin."
+ },
+ "beats": [
+  {
+   "ja": "「デコピン、|由伸の声だよ」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Decopin ơi, giọng Yoshinobu đây này.\"",
+   "hl": [
+    "由伸の声"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "大谷"
+  },
+  {
+   "ja": "大谷翔平の家で、日本にいる|山本由伸とのビデオ通話。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Cuộc gọi video giữa Yamamoto ở Nhật và nhà Ohtani.",
+   "hl": [
+    "山本由伸",
+    "ビデオ通話"
+   ],
+   "q": "山本由伸 大谷翔平",
+   "t": "month"
+  },
+  {
+   "ja": "「デコピン、元気？」|スマホから、由伸の声がした。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Decopin khỏe không?\" Giọng Yoshinobu vang lên từ điện thoại.",
+   "hl": [
+    "元気？"
+   ],
+   "q": "山本由伸 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "その瞬間、大谷の愛犬デコピンの耳が、|ぴんと立った。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Ngay lúc đó, tai Decopin dựng đứng.",
+   "hl": [
+    "耳"
+   ],
+   "q": "デコピン かわいい",
+   "t": "month"
+  },
+  {
+   "ja": "でも、デコピンが走ったのは、|画面の方ではなかった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Nhưng Decopin không chạy tới màn hình.",
+   "hl": [
+    "画面の方ではなかった"
+   ],
+   "q": "デコピン",
+   "t": "month"
+  },
+  {
+   "ja": "向かったのは、玄関。",
+   "emo": [
+    "hot"
+   ],
+   "vi": "Nó chạy ra cửa.",
+   "hl": [
+    "玄関"
+   ],
+   "q": "大谷翔平 デコピン",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "ドアの前に座って、|しっぽを振りながら、|じっと待っている。",
+   "emo": [
+    "n",
+    "n",
+    "sad"
+   ],
+   "vi": "Ngồi trước cửa, vẫy đuôi, im lặng chờ.",
+   "hl": [
+    "じっと待って"
+   ],
+   "q": "デコピン 散歩",
+   "t": "month"
+  },
+  {
+   "ja": "由伸が来る時、|いつもあのドアが開いたからだ。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Vì mỗi lần Yoshinobu tới, cánh cửa ấy lại mở ra.",
+   "hl": [
+    "あのドア"
+   ],
+   "q": "山本由伸 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "画面の向こうで、|由伸の声が止まった。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Ở đầu bên kia, giọng Yoshinobu lặng đi.",
+   "hl": [
+    "声が止まった"
+   ],
+   "q": "山本由伸 2026",
+   "t": "month"
+  },
+  {
+   "ja": "しばらくして、|小さく笑ったという。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Một lúc sau, anh khẽ cười.",
+   "hl": [
+    "小さく笑った"
+   ],
+   "q": "山本由伸 笑顔 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "「デコピン、そっちじゃないよ。|でも…ありがとう」",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "\"Decopin ơi, không phải chỗ đó đâu. Nhưng... cảm ơn nhé.\"",
+   "hl": [
+    "ありがとう"
+   ],
+   "q": "山本由伸 インタビュー",
+   "t": "month"
+  },
+  {
+   "ja": "大谷は、スマホを持って、|デコピンの隣に座った。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Ohtani cầm điện thoại ngồi xuống cạnh Decopin.",
+   "hl": [
+    "隣に座った"
+   ],
+   "q": "大谷翔平 デコピン 抱っこ",
+   "t": "month"
+  },
+  {
+   "ja": "画面を、ドアの高さに合わせて。",
+   "emo": [
+    "joy"
+   ],
+   "vi": "Đặt màn hình ngang tầm cánh cửa.",
+   "hl": [
+    "ドアの高さ"
+   ],
+   "q": "大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "デコピンは、画面の中を|不思議そうにのぞきこんだ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Decopin tò mò ngó vào màn hình.",
+   "hl": [
+    "のぞきこんだ"
+   ],
+   "q": "デコピン 大谷翔平 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "やっと由伸の顔を見つけたデコピンは、|画面をぺろっとなめた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Tìm thấy mặt Yoshinobu, Decopin liếm màn hình một cái.",
+   "hl": [
+    "ぺろっと"
+   ],
+   "q": "デコピン 大谷",
+   "t": "month"
+  },
+  {
+   "ja": "「うわ、画面が…」|由伸は、声を出して笑った。",
+   "emo": [
+    "joy",
+    "joy"
+   ],
+   "vi": "\"Ôi, màn hình...\" Yoshinobu bật cười thành tiếng.",
+   "hl": [
+    "声を出して笑った"
+   ],
+   "q": "山本由伸 笑顔 2026",
+   "t": "month"
+  },
+  {
+   "ja": "それから、二人と一匹の|小さな約束ができた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Từ đó, hai người và một chú chó có một lời hẹn nhỏ.",
+   "hl": [
+    "小さな約束"
+   ],
+   "q": "大谷翔平 山本由伸",
+   "t": "month"
+  },
+  {
+   "ja": "毎朝7時、|玄関でビデオ通話。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "7 giờ sáng mỗi ngày, gọi video ở cửa ra vào.",
+   "hl": [
+    "毎朝7時"
+   ],
+   "q": "デコピン 大谷翔平",
+   "t": "month"
+  },
+  {
+   "ja": "デコピンは今日も、|7時になるとドアの前に座る。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Hôm nay Decopin lại ngồi trước cửa khi đồng hồ chỉ 7 giờ.",
+   "hl": [
+    "ドアの前"
+   ],
+   "q": "デコピン かわいい 2026",
+   "t": "month"
+  },
+  {
+   "ja": "通話が終わると、デコピンは|ドアの前で丸くなって眠る。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Cuộc gọi kết thúc, Decopin cuộn tròn ngủ trước cửa.",
+   "hl": [
+    "丸くなって"
+   ],
+   "q": "デコピン 寝顔",
+   "t": "month"
+  },
+  {
+   "ja": "本物のドアが開く、|春の日を待ちながら。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Vừa chờ tới ngày xuân, khi cánh cửa thật mở ra.",
+   "hl": [
+    "春の日"
+   ],
+   "q": "山本由伸 デコピン ドジャース",
+   "t": "month"
+  }
+ ]
+}

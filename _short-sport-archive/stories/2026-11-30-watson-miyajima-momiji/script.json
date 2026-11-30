@@ -1,0 +1,308 @@
+{
+ "subject": "山本由伸",
+ "title": "「由伸、海の中に鳥居が…！」宮島の夕暮れで言葉を失ったワトソン記者…最後の“もみじ饅頭”を半分こした理由 #山本由伸 #ワトソン #shorts",
+ "description": "山本由伸との日本旅行、3日目は広島・宮島へ。焼きガキと紅葉谷、夕日に浮かぶ大鳥居、そして最後に一つだけ残ったもみじ饅頭の話。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #ワトソン #キルステンワトソン #宮島 #もみじ饅頭 #日本旅行",
+ "tags": [
+  "山本由伸",
+  "ワトソン",
+  "キルステン・ワトソン",
+  "宮島",
+  "もみじ饅頭",
+  "日本旅行"
+ ],
+ "thumb_text": [
+  "海に浮かぶ鳥居",
+  "最後の一個を半分こ"
+ ],
+ "cast": {
+  "ワトソン": {
+   "g": "f",
+   "age": 35
+  }
+ },
+ "plan": {
+  "slot": "09:00",
+  "hot": "9/10",
+  "why": "Chuyến du lịch Nhật của Watson và Yamamoto đang lên: Kurashiki (29/11) 23K view sau 9 giờ, mùa thu Okayama (28/11) 16K; chủ đề Watson×Yamamoto có Lễ Tạ ơn 73K. Ngày 3: Miyajima, Hiroshima, đúng mùa hàu nướng và lá đỏ ở Momijidani, cổng torii nổi trên biển lúc hoàng hôn. Gợi ý tình cảm: chiếc bánh momiji manju cuối cùng được bẻ đôi. Không nhắc tới gia đình.",
+  "ai": "Cho tôi hình ảnh Yoshinobu Yamamoto (áo khoác đen) và nữ phóng viên Kirsten Watson (tóc vàng, áo khoác be, quàng khăn len xanh navy) đứng cạnh nhau trên bờ biển đảo Miyajima lúc hoàng hôn, phía sau là cổng torii đỏ khổng lồ của đền Itsukushima nổi trên mặt biển, trời cam tím. Watson cầm một nửa chiếc bánh momiji manju hình lá phong, há miệng ngạc nhiên nhìn cổng torii; Yamamoto cầm nửa còn lại, khẽ nhìn sang cô, mỉm cười. Một chú nai nhỏ đứng gần đó. Rõ mặt hai người."
+ },
+ "beats": [
+  {
+   "ja": "「由伸、海の中に|鳥居が…！」",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "\"Yoshinobu, có cổng torii giữa biển kìa...!\"",
+   "hl": [
+    "鳥居"
+   ],
+   "img": "ai/01.jpg",
+   "speaker": "ワトソン"
+  },
+  {
+   "ja": "広島・宮島の海辺。|山本由伸の隣で、|ワトソン記者が立ち尽くした。",
+   "emo": [
+    "n",
+    "n",
+    "hot"
+   ],
+   "vi": "Bờ biển Miyajima, Hiroshima. Bên cạnh Yamamoto, Watson đứng sững.",
+   "hl": [
+    "山本由伸"
+   ],
+   "q": "山本由伸 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "夕日の中に浮かぶ、|朱色の大鳥居。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Cổng torii lớn màu son nổi giữa ánh hoàng hôn.",
+   "hl": [
+    "大鳥居"
+   ],
+   "q": "山本由伸 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "約束の日本旅行は、|三日目を迎えていた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Chuyến du lịch theo lời hứa đã sang ngày thứ ba.",
+   "hl": [
+    "三日目"
+   ],
+   "q": "山本由伸 ワトソン",
+   "t": "month"
+  },
+  {
+   "ja": "昼は、桟橋の屋台で|焼きガキを食べた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Buổi trưa, họ ăn hàu nướng ở quầy ven cầu tàu.",
+   "hl": [
+    "焼きガキ"
+   ],
+   "q": "山本由伸 2026",
+   "t": "month"
+  },
+  {
+   "ja": "熱々のカキに、|ワトソンは目を丸くした。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Hàu nóng hổi làm Watson tròn mắt.",
+   "hl": [
+    "目を丸く"
+   ],
+   "q": "ワトソン 記者",
+   "t": "month"
+  },
+  {
+   "ja": "「由伸、日本は|ずるい国ね」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Yoshinobu, Nhật Bản đúng là gian lận mà.\"",
+   "hl": [
+    "ずるい国"
+   ],
+   "q": "ワトソン ドジャース 笑顔",
+   "t": "month",
+   "speaker": "ワトソン"
+  },
+  {
+   "ja": "殻ごと焼いたカキに、|レモンを少しだけ。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Hàu nướng nguyên vỏ, vắt chút chanh.",
+   "hl": [
+    "レモン"
+   ],
+   "q": "山本由伸 オフ 2026",
+   "t": "month"
+  },
+  {
+   "ja": "紅葉谷の坂道では、|真っ赤なもみじが|頭の上を覆っていた。",
+   "emo": [
+    "n",
+    "n",
+    "joy"
+   ],
+   "vi": "Trên con dốc Momijidani, lá phong đỏ rực phủ kín trên đầu.",
+   "hl": [
+    "紅葉谷"
+   ],
+   "q": "山本由伸 インタビュー",
+   "t": "month"
+  },
+  {
+   "ja": "足元には、|人なつこい鹿が一頭。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Dưới chân là một chú nai rất dạn người.",
+   "hl": [
+    "鹿"
+   ],
+   "q": "山本由伸 笑顔 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "鹿に追いかけられて、|ワトソンは由伸の後ろに隠れた。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Bị nai đuổi, Watson nấp sau lưng Yoshinobu.",
+   "hl": [
+    "後ろに隠れた"
+   ],
+   "q": "ワトソン 記者 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "夕方、二人は|もみじ饅頭を一箱買った。",
+   "emo": [
+    "n",
+    "n"
+   ],
+   "vi": "Chiều tối, hai người mua một hộp bánh momiji manju.",
+   "hl": [
+    "もみじ饅頭"
+   ],
+   "q": "山本由伸 オフ",
+   "t": "month"
+  },
+  {
+   "ja": "海を見ながら食べていると、|残りは、一個だけになった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Vừa ngắm biển vừa ăn, chỉ còn đúng một chiếc.",
+   "hl": [
+    "一個だけ"
+   ],
+   "q": "山本由伸 2026 ドジャース",
+   "t": "month",
+   "sfx": "reveal"
+  },
+  {
+   "ja": "由伸は、何も言わずに、|それを二つに割った。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Yoshinobu không nói gì, bẻ nó làm đôi.",
+   "hl": [
+    "二つに割った"
+   ],
+   "q": "山本由伸 笑顔 2026",
+   "t": "month"
+  },
+  {
+   "ja": "大きい方を、|ワトソンに渡して。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Đưa nửa to hơn cho Watson.",
+   "hl": [
+    "大きい方"
+   ],
+   "q": "山本由伸 ドジャース 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "その時、満ち潮で、|鳥居の足元が海に沈んでいった。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Đúng lúc đó, triều lên, chân cổng torii chìm dần vào biển.",
+   "hl": [
+    "満ち潮"
+   ],
+   "q": "山本由伸 投球",
+   "t": "month"
+  },
+  {
+   "ja": "「来年も、また来たい」|ワトソンは、小さな声で言った。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "\"Năm sau, chị muốn lại tới đây\", Watson nói khẽ.",
+   "hl": [
+    "来年も"
+   ],
+   "q": "ワトソン 山本由伸",
+   "t": "month"
+  },
+  {
+   "ja": "由伸は、少しだけ考えてから、|答えた。",
+   "emo": [
+    "n",
+    "hot"
+   ],
+   "vi": "Yoshinobu nghĩ một chút rồi trả lời.",
+   "hl": [
+    "答えた"
+   ],
+   "q": "山本由伸 2026 笑顔",
+   "t": "month"
+  },
+  {
+   "ja": "「じゃあ来年は、満ち潮の時間も|ちゃんと調べておきます」",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "\"Vậy năm sau, em sẽ xem kỹ cả giờ triều lên.\"",
+   "hl": [
+    "満ち潮の時間"
+   ],
+   "q": "山本由伸 ワトソン ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "帰りのフェリーで、ワトソンは|ずっと鳥居の方を見ていた。",
+   "emo": [
+    "n",
+    "sad"
+   ],
+   "vi": "Trên phà về, Watson cứ nhìn mãi về phía cổng torii.",
+   "hl": [
+    "フェリー"
+   ],
+   "q": "ワトソン 記者 ドジャース",
+   "t": "month"
+  },
+  {
+   "ja": "旅は、まだ続く。|次は、どこへ行くのだろう。",
+   "emo": [
+    "n",
+    "joy"
+   ],
+   "vi": "Chuyến đi vẫn tiếp tục. Lần tới sẽ là đâu nhỉ?",
+   "hl": [
+    "次は"
+   ],
+   "q": "山本由伸 ドジャース 笑顔",
+   "t": "month"
+  }
+ ]
+}

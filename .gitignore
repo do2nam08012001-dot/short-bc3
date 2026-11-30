@@ -1,0 +1,13 @@
+stories/*/out/
+voice-test/
+client_secret*.json
+stories/*/ai/
+stories/thumbs-*.jpg
+*.jpg
+*.png
+*.webp
+*.mp4
+*.wav
+yt_token.json
+__pycache__/
+*.pyc
