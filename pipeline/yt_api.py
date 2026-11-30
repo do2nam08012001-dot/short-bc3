@@ -85,7 +85,7 @@ EN = {"大谷翔平": ["Shohei Ohtani", "Ohtani", "大谷"], "山本由伸": ["Y
       "ベッツ": ["Mookie Betts"], "デコピン": ["Decoy", "大谷 犬"], "村上宗隆": ["Munetaka Murakami"], "鈴木誠也": ["Seiya Suzuki"],
       "今永昇太": ["Shota Imanaga"], "ダルビッシュ有": ["Yu Darvish"], "菊池雄星": ["Yusei Kikuchi"], "吉田正尚": ["Masataka Yoshida"],
       "ワトソン": ["Kirsten Watson"], "ロハス": ["Miguel Rojas"], "ジョー・ケリー": ["Joe Kelly"], "アイアトン": ["Will Ireton"], "フリーマン": ["Freddie Freeman"], "カーショウ": ["Clayton Kershaw"]}
-BASE_TAGS = ["MLB", "メジャーリーグ", "野球", "感動", "感動する話", "いい話", "エピソード"]  # add this channel's name once the owner names it
+BASE_TAGS = ["MLB", "メジャーリーグ", "野球", "感動", "感動する話", "いい話", "エピソード", "大谷あったか話"]
 BASE_HASH = ["#MLB", "#メジャーリーグ", "#野球", "#感動", "#shorts"]
 
 
