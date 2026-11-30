@@ -1,0 +1,298 @@
+{
+  "subject": "村上宗隆",
+  "title": "「ムネ、また来るけん」熊本でブルック記者が最後に言った一言…村上宗隆が見つけた“小さなノート” #村上宗隆 #ブルック #shorts",
+  "description": "シーズンを終え、故郷・熊本を案内した村上宗隆。ホワイトソックスのブルック記者がこっそり持ち歩いていた1冊のノートには、何が書かれていたのか。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#村上宗隆 #ブルック #ホワイトソックス #熊本 #熊本城 #日本旅行",
+  "tags": [
+    "村上宗隆",
+    "ブルック",
+    "ブルック・フレッチャー",
+    "ホワイトソックス",
+    "熊本",
+    "熊本城",
+    "日本旅行"
+  ],
+  "thumb_text": [
+    "ブルックのノート",
+    "最後の熊本弁"
+  ],
+  "cast": {
+    "ブルック": {
+      "g": "f",
+      "age": 30
+    }
+  },
+  "plan": {
+    "slot": "15:00",
+    "hot": "9/10",
+    "why": "Chủ đề owner chỉ định (30/11): Brooke Fletcher (phóng viên hiện trường CHSN của White Sox) × Murakami Munetaka. Trên YouTube Nhật, loạt video Murakami dẫn Brooke đi Kumamoto đang chạy mạnh, như Watson × Yamamoto. Tin thật làm nền: Brooke từng khen Murakami tiến bộ tiếng Anh, từng phỏng vấn anh sau trận. Góc mới (không chép sân bay hay basashi của đối thủ): ngày cuối ở thành Kumamoto, Murakami nhặt được cuốn sổ Brooke tự học tiếng Nhật; trang cuối là câu tiếng Kumamoto cô tập để nói lời tạm biệt. Tình cảm nhẹ, không gia đình.",
+    "ai": "Cho tôi hình ảnh Munetaka Murakami (áo khoác đen, mũ len) và nữ phóng viên Brooke Fletcher (tóc nâu vàng dài, áo khoác trắng, khăn len xanh) đứng trước thành Kumamoto vào chiều muộn mùa thu. Murakami cầm một cuốn sổ tay nhỏ màu hồng đang mở, ngạc nhiên rồi bật cười. Brooke đỏ mặt, đưa tay định lấy lại cuốn sổ. Nắng chiều vàng, rõ mặt hai người."
+  },
+  "beats": [
+    {
+      "ja": "「ムネ、|また来るけん」",
+      "emo": [
+        "joy",
+        "sad"
+      ],
+      "vi": "\"Mune, tớ sẽ lại tới đây mà.\" (giọng Kumamoto)",
+      "hl": [
+        "また来るけん"
+      ],
+      "img": "ai/01.jpg",
+      "speaker": "ブルック"
+    },
+    {
+      "ja": "熊本城の前で、|村上宗隆は思わず|足を止めた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Trước thành Kumamoto, Murakami Munetaka bất giác dừng chân.",
+      "hl": [
+        "熊本城"
+      ],
+      "q": "村上宗隆 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "今のは、熊本弁。|言ったのは、|アメリカから来たブルック記者だ。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Câu vừa rồi là giọng Kumamoto. Người nói là phóng viên Brooke đến từ Mỹ.",
+      "hl": [
+        "熊本弁"
+      ],
+      "q": "Brooke Fletcher White Sox",
+      "t": "year"
+    },
+    {
+      "ja": "シーズン中、ずっと|ムネを取材してきた人。",
+      "emo": [
+        "n",
+        "n"
+      ],
+      "vi": "Người suốt mùa giải luôn phỏng vấn Mune.",
+      "hl": [
+        "取材"
+      ],
+      "q": "村上宗隆 ホワイトソックス",
+      "t": "year"
+    },
+    {
+      "ja": "オフの今、ムネは約束どおり、|故郷を案内していた。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Giờ là mùa nghỉ, Mune giữ lời hứa dẫn cô đi thăm quê.",
+      "hl": [
+        "故郷"
+      ],
+      "q": "Munetaka Murakami smile",
+      "t": "year"
+    },
+    {
+      "ja": "でも、日本語は|「ありがとう」しか|言えなかったはずだ。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Nhưng lẽ ra cô chỉ nói được mỗi câu \"cảm ơn\" tiếng Nhật.",
+      "hl": [
+        "ありがとう"
+      ],
+      "q": "Brooke Fletcher reporter",
+      "t": "year"
+    },
+    {
+      "ja": "その理由は、|3日前にさかのぼる。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Lý do phải kể từ 3 ngày trước.",
+      "hl": [
+        "3日前"
+      ],
+      "q": "村上宗隆 インタビュー",
+      "t": "year"
+    },
+    {
+      "ja": "旅の初日。|ホテルのロビーで、|ムネはピンクのノートを拾った。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Ngày đầu chuyến đi, ở sảnh khách sạn, Mune nhặt được một cuốn sổ màu hồng.",
+      "hl": [
+        "ピンクのノート"
+      ],
+      "q": "Munetaka Murakami",
+      "t": "year"
+    },
+    {
+      "ja": "表紙には、|ブルックの名前。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Trên bìa là tên Brooke.",
+      "hl": [
+        "ブルック"
+      ],
+      "q": "Brooke Fletcher",
+      "t": "year"
+    },
+    {
+      "ja": "中には、ローマ字の日本語が|びっしり並んでいた。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Bên trong kín đặc tiếng Nhật viết bằng chữ La-tinh.",
+      "hl": [
+        "ローマ字"
+      ],
+      "q": "村上宗隆 ベンチ",
+      "t": "year"
+    },
+    {
+      "ja": "いただきます。|おいしか。|ムネ、ナイスバッティング。",
+      "emo": [
+        "joy",
+        "joy",
+        "joy"
+      ],
+      "vi": "Itadakimasu. Oishika (ngon quá, giọng Kumamoto). Mune, đánh hay lắm.",
+      "hl": [
+        "おいしか"
+      ],
+      "q": "Munetaka Murakami home run",
+      "t": "year"
+    },
+    {
+      "ja": "ムネは何も言わずに、|ノートをフロントに預けた。",
+      "emo": [
+        "n",
+        "n"
+      ],
+      "vi": "Mune không nói gì, gửi cuốn sổ lại quầy lễ tân.",
+      "hl": [
+        "何も言わずに"
+      ],
+      "q": "村上宗隆 真剣",
+      "t": "year"
+    },
+    {
+      "ja": "ただ、最後のページだけは、|目に入ってしまった。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Chỉ có trang cuối là lỡ lọt vào mắt anh.",
+      "hl": [
+        "最後のページ"
+      ],
+      "q": "Munetaka Murakami White Sox",
+      "t": "year"
+    },
+    {
+      "ja": "『また来るけん。|旅の最後に、ムネに言う』",
+      "emo": [
+        "n",
+        "sad"
+      ],
+      "vi": "\"Mata kuru ken. Sẽ nói với Mune vào cuối chuyến đi.\"",
+      "hl": [
+        "旅の最後に"
+      ],
+      "q": "村上宗隆 笑顔 2025",
+      "t": "year",
+      "sfx": "reveal"
+    },
+    {
+      "ja": "3日間、毎晩、|一人で練習していたのだ。",
+      "emo": [
+        "n",
+        "sad"
+      ],
+      "vi": "Suốt 3 ngày, tối nào cô cũng một mình tập nói.",
+      "hl": [
+        "毎晩"
+      ],
+      "q": "Brooke Fletcher CHSN",
+      "t": "year"
+    },
+    {
+      "ja": "ホテルの廊下まで、|小さな声が|聞こえていた夜もあった。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Có những đêm, tiếng tập nói nho nhỏ vọng ra tận hành lang khách sạn.",
+      "hl": [
+        "小さな声"
+      ],
+      "q": "Brooke Fletcher CHSN reporter",
+      "t": "year"
+    },
+    {
+      "ja": "ムネは、知らないふりをして|笑った。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Mune giả vờ như không biết, bật cười.",
+      "hl": [
+        "知らないふり"
+      ],
+      "q": "村上宗隆 照れ",
+      "t": "year"
+    },
+    {
+      "ja": "「熊本弁、上手すぎやろ」",
+      "emo": [
+        "joy"
+      ],
+      "vi": "\"Giọng Kumamoto giỏi quá rồi đấy.\"",
+      "hl": [
+        "上手すぎ"
+      ],
+      "q": "Munetaka Murakami laughing",
+      "t": "year"
+    },
+    {
+      "ja": "ブルックは顔を赤くして、|もう一度だけ言った。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Brooke đỏ mặt, nói thêm một lần nữa.",
+      "hl": [
+        "もう一度"
+      ],
+      "q": "Brooke Fletcher smile",
+      "t": "year"
+    },
+    {
+      "ja": "熊本の夕日の中で、|あの一言を。",
+      "emo": [
+        "n",
+        "sad"
+      ],
+      "vi": "Giữa nắng chiều Kumamoto, câu nói ấy.",
+      "hl": [
+        "あの一言"
+      ],
+      "q": "村上宗隆 熊本",
+      "t": "year"
+    }
+  ]
+}

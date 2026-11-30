@@ -1,0 +1,298 @@
+{
+  "subject": "大谷翔平",
+  "title": "「翔平、これ…まだ持ってたのか」パドレス入りの鈴木誠也に、大谷翔平から届いた“黄ばんだ新聞の切り抜き” #大谷翔平 #鈴木誠也 #shorts",
+  "description": "パドレス入りが決まった翌日、鈴木誠也に届いた1通の封筒。中には14年前の新聞の切り抜き。送り主は、同い年の大谷翔平だった。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #鈴木誠也 #パドレス #ドジャース #ドラフト #感動",
+  "tags": [
+    "大谷翔平",
+    "鈴木誠也",
+    "パドレス",
+    "ドジャース",
+    "ドラフト",
+    "1994年組",
+    "感動"
+  ],
+  "thumb_text": [
+    "14年前の新聞",
+    "裏に翔平の一言"
+  ],
+  "cast": {
+    "鈴木": {
+      "g": "m",
+      "age": 32
+    }
+  },
+  "plan": {
+    "slot": "11:00",
+    "hot": "9/10",
+    "why": "Tin nóng nhất 24h: 29/11 (giờ Mỹ) Suzuki Seiya đồng ý 5 năm 110 triệu USD với Padres, cùng khu với Dodgers (Hochi, Nikkan 30/11; fan bình luận \"được đấu với Yoshinobu, Roki, Ohtani nhiều hơn\"). Sự thật nền: cùng sinh năm 1994, cùng lứa draft 2012 (Ohtani vòng 1 Nippon-Ham, Suzuki vòng 2 Carp). Khoảnh khắc riêng hư cấu: Ohtani gửi mẩu báo draft năm ấy, mặt sau viết lời nhắn. Hai người + một vật, không tạo phát ngôn công khai.",
+    "ai": "Cho tôi hình ảnh Seiya Suzuki (áo hoodie xám, ngồi bên bàn gỗ trong phòng khách buổi tối) đang cầm một mẩu báo cũ đã ngả vàng bằng hai tay, phong bì trắng đã mở đặt trên bàn. Anh nhìn mẩu báo với nụ cười xúc động, mắt hơi đỏ. Trên bàn có chiếc mũ Padres màu nâu. Ánh đèn bàn vàng ấm, rõ mặt."
+  },
+  "beats": [
+    {
+      "ja": "「翔平、|これ…|まだ持ってたのか」",
+      "emo": [
+        "hot",
+        "n",
+        "sad"
+      ],
+      "vi": "\"Shohei, cái này… cậu vẫn còn giữ à?\"",
+      "hl": [
+        "まだ持ってた"
+      ],
+      "img": "ai/01.jpg",
+      "speaker": "鈴木"
+    },
+    {
+      "ja": "封筒を開けた鈴木誠也の手が、|そこで止まった。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Bàn tay Suzuki Seiya đang mở phong bì khựng lại.",
+      "hl": [
+        "止まった"
+      ],
+      "q": "鈴木誠也 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "中にあったのは、|黄ばんだ新聞の切り抜き。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Bên trong là một mẩu báo đã ngả vàng.",
+      "hl": [
+        "新聞の切り抜き"
+      ],
+      "q": "Seiya Suzuki",
+      "t": "year"
+    },
+    {
+      "ja": "パドレス入りが決まった、|翌日のことだった。",
+      "emo": [
+        "n",
+        "n"
+      ],
+      "vi": "Đó là ngày hôm sau khi anh chốt gia nhập Padres.",
+      "hl": [
+        "パドレス"
+      ],
+      "q": "鈴木誠也 パドレス",
+      "t": "month"
+    },
+    {
+      "ja": "日付は、2012年10月。|ドラフト会議の翌朝の紙面だ。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Ngày tháng 10/2012, trang báo sáng hôm sau buổi draft.",
+      "hl": [
+        "2012年"
+      ],
+      "q": "鈴木誠也 広島",
+      "t": "year"
+    },
+    {
+      "ja": "1位、大谷翔平。|その少し下に、|2位、鈴木誠也。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Vòng 1: Ohtani Shohei. Ngay bên dưới, vòng 2: Suzuki Seiya.",
+      "hl": [
+        "大谷翔平",
+        "鈴木誠也"
+      ],
+      "q": "大谷翔平 日本ハム 入団",
+      "t": "year"
+    },
+    {
+      "ja": "同じ1994年生まれ。|まだ18歳の、|高校生だった2人。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Cùng sinh năm 1994. Hai cậu học sinh cấp ba mới 18 tuổi.",
+      "hl": [
+        "1994年生まれ"
+      ],
+      "q": "大谷翔平 鈴木誠也",
+      "t": "year"
+    },
+    {
+      "ja": "送り主は、大谷翔平。|なぜ今、14年も前の新聞を――",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Người gửi là Ohtani Shohei. Vì sao bây giờ lại là tờ báo 14 năm trước…",
+      "hl": [
+        "14年"
+      ],
+      "q": "大谷翔平 ドジャース",
+      "t": "year"
+    },
+    {
+      "ja": "パドレスは、|ドジャースと同じ地区。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Padres cùng khu với Dodgers.",
+      "hl": [
+        "同じ地区"
+      ],
+      "q": "Shohei Ohtani Dodgers",
+      "t": "year"
+    },
+    {
+      "ja": "来年からは、|年に13回、|敵として向き合う。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Từ năm sau, mỗi năm 13 lần, họ sẽ đối đầu nhau.",
+      "hl": [
+        "敵として"
+      ],
+      "q": "鈴木誠也 ホームラン",
+      "t": "year"
+    },
+    {
+      "ja": "切り抜きを裏返すと、|小さな字が並んでいた。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Lật mẩu báo lại, có mấy dòng chữ nhỏ.",
+      "hl": [
+        "小さな字"
+      ],
+      "q": "Seiya Suzuki smile",
+      "t": "year"
+    },
+    {
+      "ja": "見覚えのある、|翔平の字だった。",
+      "emo": [
+        "n",
+        "sad"
+      ],
+      "vi": "Nét chữ quen thuộc của Shohei.",
+      "hl": [
+        "翔平の字"
+      ],
+      "q": "大谷翔平 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "『あの朝から、|同じ場所を目指してきたね』",
+      "emo": [
+        "n",
+        "sad"
+      ],
+      "vi": "\"Từ buổi sáng ấy, tụi mình cùng hướng về một nơi nhỉ.\"",
+      "hl": [
+        "同じ場所"
+      ],
+      "q": "Shohei Ohtani",
+      "t": "year"
+    },
+    {
+      "ja": "『来年は、同じグラウンドで。|手加減は、しないよ』",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "\"Năm sau, trên cùng một sân. Tớ không nương tay đâu.\"",
+      "hl": [
+        "手加減"
+      ],
+      "q": "大谷翔平 打席",
+      "t": "year",
+      "sfx": "reveal"
+    },
+    {
+      "ja": "誠也は、声を出して笑った。",
+      "emo": [
+        "joy"
+      ],
+      "vi": "Seiya bật cười thành tiếng.",
+      "hl": [
+        "笑った"
+      ],
+      "q": "鈴木誠也 笑顔 ベンチ",
+      "t": "year"
+    },
+    {
+      "ja": "「それは、|こっちのセリフだよ」",
+      "emo": [
+        "joy",
+        "hot"
+      ],
+      "vi": "\"Câu đó phải để tớ nói chứ.\"",
+      "hl": [
+        "こっちのセリフ"
+      ],
+      "q": "Seiya Suzuki laughing",
+      "t": "year",
+      "speaker": "鈴木"
+    },
+    {
+      "ja": "広島で9年、シカゴで5年。|次は、サンディエゴだ。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "9 năm ở Hiroshima, 5 năm ở Chicago. Tiếp theo là San Diego.",
+      "hl": [
+        "サンディエゴ"
+      ],
+      "q": "鈴木誠也 カブス",
+      "t": "year"
+    },
+    {
+      "ja": "切り抜きは、|新しい家の壁に貼った。",
+      "emo": [
+        "n",
+        "n"
+      ],
+      "vi": "Anh dán mẩu báo lên tường ngôi nhà mới.",
+      "hl": [
+        "壁に貼った"
+      ],
+      "q": "鈴木誠也 会見",
+      "t": "year"
+    },
+    {
+      "ja": "18歳の2人の名前が、|今も並んでいる。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Tên của hai cậu trai 18 tuổi vẫn nằm cạnh nhau.",
+      "hl": [
+        "2人の名前"
+      ],
+      "q": "大谷翔平 鈴木誠也 WBC",
+      "t": "year"
+    },
+    {
+      "ja": "あの朝の新聞を、|翔平は、まだ持っていた。",
+      "emo": [
+        "n",
+        "sad"
+      ],
+      "vi": "Tờ báo sáng hôm ấy, Shohei vẫn còn giữ.",
+      "hl": [
+        "まだ持っていた"
+      ],
+      "q": "大谷翔平",
+      "t": "year"
+    }
+  ]
+}

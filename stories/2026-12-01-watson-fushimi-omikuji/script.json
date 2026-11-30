@@ -1,0 +1,299 @@
+{
+  "subject": "山本由伸",
+  "title": "「由伸、なんて書いてあるの？」京都・伏見稲荷でワトソン記者が引いた大吉…山本由伸が訳さなかった“1行” #山本由伸 #ワトソン #shorts",
+  "description": "日本旅行で京都・伏見稲荷大社を訪れた山本由伸とワトソン記者。大吉のおみくじを、由伸はなぜか1行だけ訳さなかった。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #ワトソン #京都 #伏見稲荷 #おみくじ #日本旅行",
+  "tags": [
+    "山本由伸",
+    "ワトソン",
+    "京都",
+    "伏見稲荷",
+    "おみくじ",
+    "日本旅行",
+    "ドジャース"
+  ],
+  "thumb_text": [
+    "大吉のおみくじ",
+    "由伸が隠した1行"
+  ],
+  "cast": {
+    "ワトソン": {
+      "g": "f",
+      "age": 35
+    }
+  },
+  "plan": {
+    "slot": "13:00",
+    "hot": "9/10",
+    "why": "Watson × Yamamoto (chuyến đi Nhật, tình cảm nhẹ) là chủ đề hot hằng ngày của dòng kênh này (Kurashiki 23K/9h, Thanksgiving 73K); ở chính kênh 大谷あったか話, video dài Watson cũng là video được xem nhiều nhất gần đây (1.360 lượt ngày 27/11). Điểm đến mới chưa kênh nào kể: Kyoto, Fushimi Inari. Yamamoto dịch quẻ đại cát nhưng bỏ qua dòng tình duyên \"người chờ đợi đã ở ngay bên cạnh\"; tối đó Watson dùng app dịch. 1 Watson/ngày, không có gia đình.",
+    "ai": "Cho tôi hình ảnh Yoshinobu Yamamoto (áo khoác đen, khăn len xám) và nữ phóng viên Kirsten Watson (tóc vàng, áo khoác be, khăn len đỏ) đứng giữa đường hầm cổng torii đỏ cam Senbon Torii ở Fushimi Inari, Kyoto. Watson cầm một tờ giấy quẻ omikuji trắng, chìa về phía Yamamoto, cười háo hức. Yamamoto cúi nhìn tờ giấy, khựng lại, má hơi đỏ. Nắng chiều xuyên qua hàng torii, rõ mặt hai người."
+  },
+  "beats": [
+    {
+      "ja": "「由伸、|なんて書いてあるの？」",
+      "emo": [
+        "joy",
+        "hot"
+      ],
+      "vi": "\"Yoshinobu, trong này viết gì vậy?\"",
+      "hl": [
+        "なんて書いてある"
+      ],
+      "img": "ai/01.jpg",
+      "speaker": "ワトソン"
+    },
+    {
+      "ja": "京都・伏見稲荷大社。|山本由伸の隣で、|ワトソン記者がおみくじを広げた。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Đền Fushimi Inari, Kyoto. Bên cạnh Yamamoto Yoshinobu, phóng viên Watson mở quẻ omikuji.",
+      "hl": [
+        "おみくじ"
+      ],
+      "q": "Yoshinobu Yamamoto smile",
+      "t": "year"
+    },
+    {
+      "ja": "結果は、大吉。|でも、漢字が読めない。",
+      "emo": [
+        "joy",
+        "n"
+      ],
+      "vi": "Kết quả: đại cát. Nhưng cô không đọc được chữ Hán.",
+      "hl": [
+        "大吉"
+      ],
+      "q": "Kirsten Watson Dodgers",
+      "t": "year"
+    },
+    {
+      "ja": "日本を案内すると約束した、|オフの小さな旅。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Chuyến đi nhỏ mùa nghỉ, như anh đã hứa sẽ dẫn cô đi Nhật.",
+      "hl": [
+        "小さな旅"
+      ],
+      "q": "山本由伸 帰国",
+      "t": "year"
+    },
+    {
+      "ja": "朝から、千本鳥居を|2人で歩いてきた。",
+      "emo": [
+        "n",
+        "n"
+      ],
+      "vi": "Từ sáng, hai người đã đi qua hàng nghìn cổng torii.",
+      "hl": [
+        "千本鳥居"
+      ],
+      "q": "Yoshinobu Yamamoto Japan",
+      "t": "year"
+    },
+    {
+      "ja": "途中で鳥居を数えるのを|あきらめて、|2人で笑った。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Giữa đường, hai người bỏ cuộc đếm cổng torii, rồi cùng bật cười.",
+      "hl": [
+        "鳥居を数える"
+      ],
+      "q": "Yoshinobu Yamamoto laughing",
+      "t": "year"
+    },
+    {
+      "ja": "由伸は紙をのぞきこんで、|一瞬、黙った。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Yoshinobu ghé nhìn tờ giấy, rồi im lặng một thoáng.",
+      "hl": [
+        "黙った"
+      ],
+      "q": "山本由伸 真剣",
+      "t": "year"
+    },
+    {
+      "ja": "仕事がうまくいく、と|書いてある。|由伸は、そう訳した。",
+      "emo": [
+        "n",
+        "n",
+        "n"
+      ],
+      "vi": "\"Ghi là công việc sẽ suôn sẻ\", Yoshinobu dịch như vậy.",
+      "hl": [
+        "仕事"
+      ],
+      "q": "Yoshinobu Yamamoto interview",
+      "t": "year"
+    },
+    {
+      "ja": "ワトソンは大喜びで、|おみくじを財布にしまった。",
+      "emo": [
+        "joy",
+        "n"
+      ],
+      "vi": "Watson mừng rỡ, cất quẻ vào ví.",
+      "hl": [
+        "財布"
+      ],
+      "q": "Kirsten Watson reporter",
+      "t": "year"
+    },
+    {
+      "ja": "だが――|由伸が訳さなかった行が、|ひとつだけあった。",
+      "emo": [
+        "hot",
+        "n",
+        "hot"
+      ],
+      "vi": "Nhưng có đúng một dòng Yoshinobu không dịch.",
+      "hl": [
+        "訳さなかった"
+      ],
+      "q": "山本由伸 ワールドシリーズ",
+      "t": "year"
+    },
+    {
+      "ja": "その夜、ホテルの部屋。|ワトソンは、|翻訳アプリを開いた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Tối hôm đó, trong phòng khách sạn, Watson mở app dịch.",
+      "hl": [
+        "翻訳アプリ"
+      ],
+      "q": "Kirsten Watson SportsNet LA",
+      "t": "year"
+    },
+    {
+      "ja": "カメラを向けると、|画面に英語が浮かんだ。",
+      "emo": [
+        "n",
+        "n"
+      ],
+      "vi": "Hướng camera vào, tiếng Anh hiện lên màn hình.",
+      "hl": [
+        "英語"
+      ],
+      "q": "Kirsten Watson",
+      "t": "year"
+    },
+    {
+      "ja": "仕事運の、ずっと下。|恋愛の欄。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Phía dưới phần công việc, mục tình duyên.",
+      "hl": [
+        "恋愛"
+      ],
+      "q": "Yoshinobu Yamamoto dugout",
+      "t": "year"
+    },
+    {
+      "ja": "『待ち人、|すでにそばにいる』",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "\"Người bạn chờ đã ở ngay bên cạnh.\"",
+      "hl": [
+        "そばにいる"
+      ],
+      "q": "Yoshinobu Yamamoto celebration",
+      "t": "year",
+      "sfx": "reveal"
+    },
+    {
+      "ja": "ワトソンは、昼間の|由伸の顔を思い出した。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Watson nhớ lại gương mặt Yoshinobu ban ngày.",
+      "hl": [
+        "由伸の顔"
+      ],
+      "q": "山本由伸 照れ",
+      "t": "year"
+    },
+    {
+      "ja": "紙をのぞきこんで、|急に黙った、あの顔。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Gương mặt ghé nhìn tờ giấy rồi bỗng im bặt.",
+      "hl": [
+        "急に黙った"
+      ],
+      "q": "Yoshinobu Yamamoto",
+      "t": "year"
+    },
+    {
+      "ja": "翌朝、彼女は|わざと聞いてみた。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Sáng hôm sau, cô cố tình hỏi thử.",
+      "hl": [
+        "わざと"
+      ],
+      "q": "Kirsten Watson Dodgers interview",
+      "t": "year"
+    },
+    {
+      "ja": "「書いてあったのは、|仕事のことだけ？」",
+      "emo": [
+        "joy",
+        "joy"
+      ],
+      "vi": "\"Trong đó chỉ ghi chuyện công việc thôi hả?\"",
+      "hl": [
+        "だけ？"
+      ],
+      "q": "Kirsten Watson smile",
+      "t": "year",
+      "speaker": "ワトソン"
+    },
+    {
+      "ja": "由伸は目をそらして、|鳥居の数を数えはじめた。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Yoshinobu nhìn đi chỗ khác, bắt đầu đếm số cổng torii.",
+      "hl": [
+        "鳥居の数"
+      ],
+      "q": "山本由伸 笑顔 2025",
+      "t": "year"
+    },
+    {
+      "ja": "おみくじは今も、|彼女の財布の中にある。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Quẻ omikuji đến giờ vẫn nằm trong ví cô.",
+      "hl": [
+        "財布の中"
+      ],
+      "q": "Yoshinobu Yamamoto Kirsten Watson",
+      "t": "year"
+    }
+  ]
+}
