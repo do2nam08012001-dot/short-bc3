@@ -37,3 +37,4 @@ Remove a rule when newer numbers contradict it.
 - 2026-12-01 (大谷あったか話, first Shorts day): Decopin kotatsu 405 views/h, like 1.6% = 2x the next short; Decopin + Yamamoto + one object is the winning formula here too. Murakami×Brooke slowest (158/h, 0.7%): watch one more day. No retention / comments yet.
 - 2026-12-01 render length: Sadaltager read 5.4-6.3 chars/s across the 5 renders (440 ch = 81 s, 414 ch = 65 s). plan_md now checks the fast AND slow take (378-486 chars) so no script can come out under the 60 s render floor.
 - 2026-12-01 photos: Watson omikuji repeated one Yamamoto photo (beats 15/17) and Murakami Kumamoto repeated one (beats 5/14), copies from different URLs. make_short.py pick now refuses near-duplicate photos (8x8 average hash, <= 4 bits apart).
+- 2026-12-01 owner: 1 Decopin short per day (not 2); stop Murakami×Brooke; fill slots with Ohtani's Dodgers teammates or fresh MLB news (two named players + one object).

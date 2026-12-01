@@ -57,3 +57,4 @@ Updated 2026-11-29 18:35 VN (API views now).
 | Ohtani × named friend + object | 12-01 Suzuki clipping (11:00) | 1,211 (6.7 h) | 180 | 1.0 | good: 02/12 Ohtani × Yamamoto techo |
 | Murakami × Brooke Kumamoto | 12-01 Kumamoto (15:00) | 426 (2.7 h) | 158 | 0.7 | watch: 1 more (Aso postcard); stop if still last at 24 h |
 | Decopin solo (Ohtani) | 12-01 tree box (17:00) | 4 (0.7 h) | – | – | too early |
+- 2026-12-01 owner change for 02/12: only 1 Decopin per day, Murakami×Brooke dropped (stop), add Ohtani's teammates / MLB stories (02/12: Sato×PCA Cubs, Ohtani×Kershaw).
