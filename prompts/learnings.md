@@ -34,3 +34,6 @@ Remove a rule when newer numbers contradict it.
 - 2026-11-29 viewer feedback: 「AIって書けば、ありもしない話を勝手に創作いいわけじゃない」 (two caps) and 「このAIの喋りは気にいらん」 (Betts). Fix: keep the 創作 disclaimer as the FIRST line of the description (not after the story text) and avoid inventing statements tied to real public events (awards, press conferences) — invent only private moments.
 - 2026-11-29 owner: up to 2 Decopin shorts per day are fine (exception to 1 per topic); 2nd one can cross over with the Watson trip.
 - 2026-11-29 owner: Decopin is Ohtani's dog -> tell Decopin stories from Ohtani's side; only 1 Watson story per day; no real players' children as characters.
+- 2026-12-01 (大谷あったか話, first Shorts day): Decopin kotatsu 405 views/h, like 1.6% = 2x the next short; Decopin + Yamamoto + one object is the winning formula here too. Murakami×Brooke slowest (158/h, 0.7%): watch one more day. No retention / comments yet.
+- 2026-12-01 render length: Sadaltager read 5.4-6.3 chars/s across the 5 renders (440 ch = 81 s, 414 ch = 65 s). plan_md now checks the fast AND slow take (378-486 chars) so no script can come out under the 60 s render floor.
+- 2026-12-01 photos: Watson omikuji repeated one Yamamoto photo (beats 15/17) and Murakami Kumamoto repeated one (beats 5/14), copies from different URLs. make_short.py pick now refuses near-duplicate photos (8x8 average hash, <= 4 bits apart).

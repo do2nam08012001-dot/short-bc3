@@ -47,3 +47,13 @@ Updated 2026-11-29 18:35 VN (API views now).
 | Rojas | son / nameplate | 3K / 34K (99%) | HOT -> 30/11 with Yamamoto |
 | Ohtani generosity | NB gift / staff gift (3.5 h, like 2.7%) | 43K / 9.3K | HOT by like rate |
 | Matsui×Oda, Ichiro, Sato, Murakami, Lewis, Skubal, Freeman | | 1.8K-11.7K | STOP |
+
+## 大谷あったか話 (this channel) — updated 2026-12-01 17:45 JST (API views now, first day of Shorts)
+
+| Topic | Short (JST slot) | Views now (age) | Views/h | Like % | Verdict |
+|---|---|---|---|---|---|
+| Decopin × Yamamoto (Ohtani side) | 12-01 kotatsu (09:00) | 3,525 (8.7 h) | 405 | 1.6 | HOT #1: 2/day (02/12 nengajo 09:00 + sweater 17:00) |
+| Watson × Yamamoto trip | 12-01 Fushimi omikuji (13:00) | 991 (4.7 h) | 211 | 0.8 | HOT #2: 1/day (02/12 Shirakawa-go) |
+| Ohtani × named friend + object | 12-01 Suzuki clipping (11:00) | 1,211 (6.7 h) | 180 | 1.0 | good: 02/12 Ohtani × Yamamoto techo |
+| Murakami × Brooke Kumamoto | 12-01 Kumamoto (15:00) | 426 (2.7 h) | 158 | 0.7 | watch: 1 more (Aso postcard); stop if still last at 24 h |
+| Decopin solo (Ohtani) | 12-01 tree box (17:00) | 4 (0.7 h) | – | – | too early |

@@ -191,6 +191,16 @@ def pick():
         out[b] = int(v)
     need = {str(i) for i, b in enumerate(B) if not b.get("img")}
     assert need <= set(out), f"beats without a pick: {sorted(need - set(out), key=int)}"
+    # 2026-12-01: Watson omikuji showed one Yamamoto photo twice (copies from different URLs) -> refuse near-duplicates
+    def ahash(p):
+        g = Image.open(p).convert("L").resize((8, 8)); m = sum(g.getdata()) / 64
+        return sum(1 << i for i, px in enumerate(g.getdata()) if px > m)
+    seen = {}
+    for b, v in sorted(out.items(), key=lambda kv: int(kv[0])):
+        h = ahash(CAND / f"b{b}_{v}.jpg")
+        dup = next((sb for sb, sh in seen.items() if bin(h ^ sh).count("1") <= 4), None)
+        assert dup is None, f"beat {b} repeats the photo of beat {dup}: pick another"
+        seen[b] = h
     (OUT / "picks.json").write_text(json.dumps(out), encoding="utf-8"); print("picks ok", len(out))
 
 
