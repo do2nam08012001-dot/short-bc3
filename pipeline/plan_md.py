@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TAIL = ("Tỉ lệ 9:16 (dọc, cho Shorts)\nẢnh góc nhìn toàn cảnh, trực diện, bao quát, thực tế, ảnh chân thực không giả, không AI, "
         "như ảnh chụp thật, tự nhiên và cảm xúc, chính xác chi tiết mặt, rõ mặt nhân vật. Chừa khoảng trống phía trên cho chữ tiêu đề.")
-CPS, CPS_FAST, CPS_SLOW = 5.8, 6.3, 5.4  # Sadaltager 01/12 renders: 440 ch 81 s (5.4) ... 414 ch 65 s (6.3)
+CPS, CPS_FAST, CPS_SLOW = 5.8, 6.8, 5.4  # Sadaltager renders: 440 ch 81 s (5.4) ... 406 ch 60.3 s (6.7, 02/12 Kershaw)
 
 
 def vn(slot):
@@ -27,7 +27,7 @@ def check(slug, s):
     assert "※本動画は実際の出来事に着想を得た創作ストーリーです。" in s["description"], f"{slug}: disclaimer missing"
     ch = sum(len(b["ja"].replace("|", "")) for b in s["beats"]); sec = ch / CPS
     # a fast take must still pass render's 60 s floor, a slow one stay under 90 s
-    assert ch / CPS_FAST >= 60 and ch / CPS_SLOW <= 90, f"{slug}: {ch} chars = {ch/CPS_FAST:.0f}-{ch/CPS_SLOW:.0f}s, need 378-486 chars"
+    assert ch / CPS_FAST >= 60 and ch / CPS_SLOW <= 90, f"{slug}: {ch} chars = {ch/CPS_FAST:.0f}-{ch/CPS_SLOW:.0f}s, need 408-486 chars"
     return sec
 
 
@@ -35,6 +35,8 @@ def main(day):
     stories = sorted(((json.loads(p.read_text(encoding="utf-8")), p.parent.name) for p in ROOT.glob(f"stories/{day}-*/script.json")),
                      key=lambda x: x[0]["plan"]["slot"])
     assert stories, f"no stories/{day}-*/script.json"
+    slots = [s["plan"]["slot"] for s, _ in stories]  # 02/12: two stories shared 11:00
+    assert len(set(slots)) == len(slots), f"two stories share a slot: {slots}"
     md = [f"# Kế hoạch {day} — {len(stories)} Shorts\n", "| # | Giờ JST (VN) | Short | Hot | Lý do |", "|---|---|---|---|---|"]
     md += [f"| {k} | {s['plan']['slot']} ({vn(s['plan']['slot'])}) | {s['title'].split(' #')[0]} | {s['plan']['hot']} | {s['plan']['why']} |"
            for k, (s, _) in enumerate(stories, 1)]

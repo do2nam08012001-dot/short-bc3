@@ -215,9 +215,30 @@ def report(out_path, days=7):
     print(f"report {start}..{end}: {sum(r.get('views', 0) for r in per_day)} views, {len(per_video)} videos -> {out_path}")
 
 
+def export_day(day):
+    """owner 2026-12-01: upload/<day>/"HHhMM <slug>".mp4/.jpg/.txt (VN time = JST - 2 h) for manual upload; git-ignored."""
+    import shutil
+    out = Path("upload") / day; out.mkdir(parents=True, exist_ok=True)
+    for st in sorted(Path("stories").glob(f"{day}-*")):
+        s = json.loads((st / "script.json").read_text(encoding="utf-8"))
+        mp4, thumb = st / "out" / "short.mp4", st / "out" / "thumbnail.jpg"
+        assert mp4.exists() and thumb.exists(), f"render first: {st}"
+        hh, mm = map(int, s["plan"]["slot"].split(":"))
+        name = f"{(hh - 2) % 24:02d}h{mm:02d} {st.name[len(day) + 1:]}"
+        title = s["title"] if len(s["title"]) <= 100 else s["title"][:100].rsplit(" ", 1)[0]
+        tags, desc = seo(s)
+        shutil.copyfile(mp4, out / f"{name}.mp4"); shutil.copyfile(thumb, out / f"{name}.jpg")
+        hashes = " ".join(w for w in desc.split() if w.startswith("#"))
+        txt = "\n".join(["【タイトル】", title, "", "【説明】", desc, "", "【ハッシュタグ】", hashes, "",
+                         "【タグ】", ", ".join(tags), "", "※公開時: 「改変または合成されたコンテンツ」= はい", ""])
+        (out / f"{name}.txt").write_text(txt, encoding="utf-8")
+        print(out / name)
+
+
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "auth": auth(sys.argv[2])
     elif len(sys.argv) == 4 and sys.argv[1] == "upload": upload(sys.argv[2], sys.argv[3])
     elif len(sys.argv) == 3 and sys.argv[1] == "upload-day": upload_day(sys.argv[2])
     elif len(sys.argv) == 3 and sys.argv[1] == "report": report(sys.argv[2])
+    elif len(sys.argv) == 3 and sys.argv[1] == "export-day": export_day(sys.argv[2])
     else: sys.exit(__doc__)

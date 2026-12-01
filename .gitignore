@@ -11,3 +11,4 @@ stories/thumbs-*.jpg
 yt_token.json
 __pycache__/
 *.pyc
+upload/
