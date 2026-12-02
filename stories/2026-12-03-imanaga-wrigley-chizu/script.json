@@ -1,12 +1,13 @@
 {
   "subject": "今永昇太",
   "title": "「テル、ヒロミ。この地図、使ってくれ」カブスを去る今永昇太が、リグレーのロッカーに残した“手描きのシカゴ” #今永昇太 #佐藤輝明 #shorts",
-  "description": "鈴木誠也と今永昇太が去り、佐藤輝明と伊藤大海がやってくるカブス。会えずに去る今永が、ロッカーに残したのは1枚の手描きの地図だった。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#今永昇太 #佐藤輝明 #伊藤大海 #カブス #シカゴ #MLB",
+  "description": "鈴木誠也と今永昇太が去り、佐藤輝明と伊藤大海がやってくるカブス。会えずに去るレンジャーズへ移る今永が、ロッカーに残したのは1枚の手描きの地図だった。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#今永昇太 #佐藤輝明 #伊藤大海 #カブス #シカゴ #MLB",
   "tags": [
     "今永昇太",
     "佐藤輝明",
     "伊藤大海",
     "カブス",
+    "レンジャーズ",
     "シカゴ",
     "MLB",
     "感動"
@@ -24,7 +25,7 @@
   "plan": {
     "slot": "17:00",
     "hot": "8/10",
-    "why": "Tin 02/12 (6 giờ trước): cựu cầu thủ Cubs ví Cubs như 'cửa xoay' — Suzuki và Imanaga ra đi, Sato Teruaki và Ito Hiromi đến. Chủ đề MLB/Nhật theo yêu cầu owner (Sato × PCA 272 lượt/h). Ảnh: Imanaga mặc đồ Cubs (rõ người); beat về Sato/Ito dùng ảnh Imanaga (không dùng ảnh đội cũ Hanshin/Nippon-Ham). Twist là tấm bản đồ, không phải dòng chữ bí mật.",
+    "why": "Tin 02/12 (6 giờ trước): cựu cầu thủ Cubs ví Cubs như 'cửa xoay' — Suzuki và Imanaga ra đi, Sato Teruaki và Ito Hiromi đến. Chủ đề MLB/Nhật theo yêu cầu owner (Sato × PCA 272 lượt/h). Ảnh: Imanaga mặc đồ Cubs (rõ người); beat về Sato/Ito dùng ảnh Imanaga (không dùng ảnh đội cũ Hanshin/Nippon-Ham). Twist là tấm bản đồ, không phải dòng chữ bí mật. Ảnh mới (họp báo đội mũ cao bồi) xác nhận Imanaga đã sang Texas Rangers -> beat 2 nói đúng điều đó.",
     "ai": "Cho tôi hình ảnh Shota Imanaga (áo khoác Chicago Cubs xanh navy, mũ len) đứng trước tủ đồ trong phòng thay đồ sân Wrigley Field, đang dán một tấm bản đồ Chicago vẽ tay có nhiều vòng tròn đỏ và một ngôi sao lớn lên cửa tủ, mỉm cười. Ánh đèn ấm, ngoài cửa sổ có tuyết. Rõ mặt Imanaga."
   },
   "beats": [
@@ -57,14 +58,14 @@
       "t": "year"
     },
     {
-      "ja": "今永はこの冬、|カブスを離れる。",
+      "ja": "今永はこの冬、|レンジャーズへ移る。",
       "emo": [
         "n",
         "sad"
       ],
-      "vi": "Mùa đông này, Imanaga rời Cubs.",
+      "vi": "Mùa đông này, Imanaga chuyển sang Rangers.",
       "hl": [
-        "離れる"
+        "レンジャーズ"
       ],
       "q": "今永昇太 表情",
       "t": "month"

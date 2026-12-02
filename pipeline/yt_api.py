@@ -83,7 +83,7 @@ def publish_at(when):
 # broad tags put the short in the MLB/野球 cluster, long-tail "<name> エピソード/感動" matches what JP viewers type.
 EN = {"大谷翔平": ["Shohei Ohtani", "Ohtani", "大谷"], "山本由伸": ["Yoshinobu Yamamoto", "山本"], "ドジャース": ["Dodgers", "LAドジャース"],
       "ベッツ": ["Mookie Betts"], "デコピン": ["Decoy", "大谷 犬"], "村上宗隆": ["Munetaka Murakami"], "鈴木誠也": ["Seiya Suzuki"],
-      "今永昇太": ["Shota Imanaga"], "ダルビッシュ有": ["Yu Darvish"], "菊池雄星": ["Yusei Kikuchi"], "吉田正尚": ["Masataka Yoshida"],
+      "今永昇太": ["Shota Imanaga"], "レンジャーズ": ["Texas Rangers"], "ダルビッシュ有": ["Yu Darvish"], "菊池雄星": ["Yusei Kikuchi"], "吉田正尚": ["Masataka Yoshida"],
       "ワトソン": ["Kirsten Watson"], "ブルック": ["Brooke Fletcher"], "ロハス": ["Miguel Rojas"], "ジョー・ケリー": ["Joe Kelly"], "アイアトン": ["Will Ireton"], "フリーマン": ["Freddie Freeman"], "カーショウ": ["Clayton Kershaw"], "カーショー": ["Clayton Kershaw"], "佐藤輝明": ["Teruaki Sato"], "ピート・クロウ＝アームストロング": ["Pete Crow-Armstrong"], "PCA": ["Pete Crow-Armstrong"], "伊藤大海": ["Hiromi Ito"], "ムーキー・ベッツ": ["Mookie Betts"]}
 BASE_TAGS = ["MLB", "メジャーリーグ", "野球", "感動", "感動する話", "いい話", "エピソード", "大谷あったか話"]
 BASE_HASH = ["#MLB", "#メジャーリーグ", "#野球", "#感動", "#shorts"]
