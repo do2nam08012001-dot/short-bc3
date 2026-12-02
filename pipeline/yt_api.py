@@ -84,7 +84,7 @@ def publish_at(when):
 EN = {"大谷翔平": ["Shohei Ohtani", "Ohtani", "大谷"], "山本由伸": ["Yoshinobu Yamamoto", "山本"], "ドジャース": ["Dodgers", "LAドジャース"],
       "ベッツ": ["Mookie Betts"], "デコピン": ["Decoy", "大谷 犬"], "村上宗隆": ["Munetaka Murakami"], "鈴木誠也": ["Seiya Suzuki"],
       "今永昇太": ["Shota Imanaga"], "ダルビッシュ有": ["Yu Darvish"], "菊池雄星": ["Yusei Kikuchi"], "吉田正尚": ["Masataka Yoshida"],
-      "ワトソン": ["Kirsten Watson"], "ブルック": ["Brooke Fletcher"], "ロハス": ["Miguel Rojas"], "ジョー・ケリー": ["Joe Kelly"], "アイアトン": ["Will Ireton"], "フリーマン": ["Freddie Freeman"], "カーショウ": ["Clayton Kershaw"], "カーショー": ["Clayton Kershaw"], "佐藤輝明": ["Teruaki Sato"], "ピート・クロウ＝アームストロング": ["Pete Crow-Armstrong"], "PCA": ["Pete Crow-Armstrong"]}
+      "ワトソン": ["Kirsten Watson"], "ブルック": ["Brooke Fletcher"], "ロハス": ["Miguel Rojas"], "ジョー・ケリー": ["Joe Kelly"], "アイアトン": ["Will Ireton"], "フリーマン": ["Freddie Freeman"], "カーショウ": ["Clayton Kershaw"], "カーショー": ["Clayton Kershaw"], "佐藤輝明": ["Teruaki Sato"], "ピート・クロウ＝アームストロング": ["Pete Crow-Armstrong"], "PCA": ["Pete Crow-Armstrong"], "伊藤大海": ["Hiromi Ito"], "ムーキー・ベッツ": ["Mookie Betts"]}
 BASE_TAGS = ["MLB", "メジャーリーグ", "野球", "感動", "感動する話", "いい話", "エピソード", "大谷あったか話"]
 BASE_HASH = ["#MLB", "#メジャーリーグ", "#野球", "#感動", "#shorts"]
 
@@ -213,6 +213,13 @@ def report(out_path, days=7):
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     Path(out_path).write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"report {start}..{end}: {sum(r.get('views', 0) for r in per_day)} views, {len(per_video)} videos -> {out_path}")
+    # per-short table for the daily analysis (02/12: was ad-hoc code every day); age from published.json publishAt
+    now = datetime.now(timezone.utc)
+    for r in sorted(shorts, key=lambda r: r["slug"]):
+        pa = json.loads((Path("stories") / r["slug"] / "published.json").read_text(encoding="utf-8")).get("publishAt")
+        age = max((now - datetime.fromisoformat(pa.replace("Z", "+00:00"))).total_seconds() / 3600, 0.1) if pa else 0
+        print(f"  {r['slug']:<42} {r['views_now']:>7} views  {age:5.1f} h  {r['views_now'] / age if age else 0:6.0f}/h  "
+              f"like {100 * r['likes_now'] / max(r['views_now'], 1):.1f}%")
 
 
 def export_day(day):
@@ -239,6 +246,6 @@ if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "auth": auth(sys.argv[2])
     elif len(sys.argv) == 4 and sys.argv[1] == "upload": upload(sys.argv[2], sys.argv[3])
     elif len(sys.argv) == 3 and sys.argv[1] == "upload-day": upload_day(sys.argv[2])
-    elif len(sys.argv) == 3 and sys.argv[1] == "report": report(sys.argv[2])
+    elif sys.argv[1:2] == ["report"]: report(sys.argv[2] if len(sys.argv) > 2 else f"reports/{datetime.now(JST).date()}.json")
     elif len(sys.argv) == 3 and sys.argv[1] == "export-day": export_day(sys.argv[2])
     else: sys.exit(__doc__)

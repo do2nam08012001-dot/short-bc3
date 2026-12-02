@@ -1,0 +1,325 @@
+{
+  "subject": "大谷翔平",
+  "title": "「ショウヘイ、君、消えてるぞ」MLB公式から写真が消えた日、ベッツが大谷翔平に送り続けた“20枚の写真” #大谷翔平 #ベッツ #shorts",
+  "description": "ロックアウト突入と同時に、MLB公式サイトから選手の写真が消えた。その日、ムーキー・ベッツから大谷翔平のスマホに写真が次々と届き始める。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #ムーキーベッツ #ドジャース #ロックアウト #MLB #感動",
+  "tags": [
+    "大谷翔平",
+    "ムーキー・ベッツ",
+    "ベッツ",
+    "ドジャース",
+    "ロックアウト",
+    "MLB",
+    "感動"
+  ],
+  "thumb_text": [
+    "消えた大谷",
+    "ベッツのスマホ"
+  ],
+  "cast": {
+    "ベッツ": {
+      "g": "m",
+      "age": 34
+    }
+  },
+  "plan": {
+    "slot": "13:00",
+    "hot": "9/10",
+    "why": "Tin nóng nhất 02/12 (Tokyo Sports, Sanspo, Full-Count, THE ANSWER: 「大谷翔平が消えた！」): lockout làm MLB.com xoá ảnh toàn bộ cầu thủ. Đồng đội Dodgers (owner: thêm đồng đội của Ohtani / MLB). Hư cấu: Betts gửi Ohtani hơn 20 tấm ảnh chụp bằng điện thoại của mình. Twist là bộ ảnh, không phải dòng chữ bí mật.",
+    "ai": "Cho tôi hình ảnh Mookie Betts (áo hoodie Dodgers xanh) ngồi trên sofa cười lớn, giơ điện thoại về phía trước, màn hình hiện ảnh Shohei Ohtani đang cười trong dugout. Bên cạnh Shohei Ohtani (áo len trắng) đang nhìn vào điện thoại, bật cười. Phòng khách ấm, ánh đèn vàng, rõ mặt hai người."
+  },
+  "beats": [
+    {
+      "ja": "「ショウヘイ、|君、|消えてるぞ」",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "\"Shohei, cậu biến mất rồi kìa.\"",
+      "hl": [
+        "消えてる"
+      ],
+      "img": "ai/01.jpg",
+      "speaker": "ベッツ"
+    },
+    {
+      "ja": "ムーキー・ベッツから、|大谷翔平のスマホに、|メッセージが届いた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Mookie Betts nhắn tin vào điện thoại của Ohtani.",
+      "hl": [
+        "ベッツ"
+      ],
+      "q": "大谷翔平 ベッツ",
+      "t": "year"
+    },
+    {
+      "ja": "12月2日の午後。|メジャーは、|ロックアウトに入った。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Chiều 2/12. MLB vào lockout.",
+      "hl": [
+        "ロックアウト"
+      ],
+      "q": "大谷翔平 ドジャース",
+      "t": "month"
+    },
+    {
+      "ja": "その瞬間、|公式サイトから、|選手の写真が消えた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Ngay lúc đó, ảnh cầu thủ biến mất khỏi trang chính thức.",
+      "hl": [
+        "写真が消えた"
+      ],
+      "q": "大谷翔平 表情",
+      "t": "month"
+    },
+    {
+      "ja": "翔平のページも、|顔の部分が、|空っぽになった。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Trang của Shohei cũng trống trơn ở chỗ khuôn mặt.",
+      "hl": [
+        "空っぽ"
+      ],
+      "q": "Shohei Ohtani Dodgers",
+      "t": "year"
+    },
+    {
+      "ja": "日本のファンは、|ざわついた。|「大谷が消えた」と。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Người hâm mộ Nhật xôn xao: \"Ohtani biến mất rồi\".",
+      "hl": [
+        "大谷が消えた"
+      ],
+      "q": "大谷翔平 驚き",
+      "t": "year"
+    },
+    {
+      "ja": "翔平は苦笑いして、|「本当だ」と|だけ返した。",
+      "emo": [
+        "joy",
+        "n",
+        "n"
+      ],
+      "vi": "Shohei cười gượng, chỉ đáp \"Thật này\".",
+      "hl": [
+        "苦笑い"
+      ],
+      "q": "大谷翔平 苦笑い",
+      "t": "year"
+    },
+    {
+      "ja": "すると、|ベッツから、|写真が届き始めた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Thế rồi Betts bắt đầu gửi ảnh tới.",
+      "hl": [
+        "写真が届き始めた"
+      ],
+      "q": "Mookie Betts Dodgers",
+      "t": "year"
+    },
+    {
+      "ja": "1枚目は、|ベンチで笑う翔平。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Tấm đầu tiên: Shohei cười trong dugout.",
+      "hl": [
+        "ベンチで笑う"
+      ],
+      "q": "大谷翔平 ベンチ 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "2枚目は、|ホームランのあとの、|ハイタッチ。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Tấm thứ hai: cú đập tay sau cú home run.",
+      "hl": [
+        "ハイタッチ"
+      ],
+      "q": "大谷翔平 ベッツ ハイタッチ",
+      "t": "year"
+    },
+    {
+      "ja": "3枚目は、|移動の機内で、|ぐっすり眠る翔平。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Tấm thứ ba: Shohei ngủ say trên máy bay.",
+      "hl": [
+        "ぐっすり"
+      ],
+      "q": "Shohei Ohtani Mookie Betts",
+      "t": "year"
+    },
+    {
+      "ja": "4枚目は、|ワールドシリーズの、|シャンパンファイト。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Tấm thứ tư: tiệc phun sâm panh World Series.",
+      "hl": [
+        "シャンパンファイト"
+      ],
+      "q": "大谷翔平 ベッツ シャンパンファイト",
+      "t": "year"
+    },
+    {
+      "ja": "どれも、|公式カメラじゃない。|ベッツのスマホの写真だ。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Không tấm nào là của máy ảnh chính thức. Đều từ điện thoại của Betts.",
+      "hl": [
+        "ベッツのスマホ"
+      ],
+      "q": "ムーキー・ベッツ 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "気づけば、|20枚を|超えていた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Chẳng mấy chốc đã hơn 20 tấm.",
+      "hl": [
+        "20枚"
+      ],
+      "q": "大谷翔平 ベッツ 2025",
+      "t": "year"
+    },
+    {
+      "ja": "最後に、|短いメッセージが|届いた。",
+      "emo": [
+        "n",
+        "n",
+        "n"
+      ],
+      "vi": "Cuối cùng là một tin nhắn ngắn.",
+      "hl": [
+        "短いメッセージ"
+      ],
+      "q": "Mookie Betts smile",
+      "t": "year"
+    },
+    {
+      "ja": "「公式から消えても、|ぼくのスマホには、|全部残ってる」",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "\"Biến khỏi trang chính thức thì sao, điện thoại tôi vẫn giữ hết.\"",
+      "hl": [
+        "全部残ってる"
+      ],
+      "q": "ムーキー・ベッツ ドジャース",
+      "t": "year",
+      "speaker": "ベッツ",
+      "sfx": "reveal"
+    },
+    {
+      "ja": "翔平は、|しばらく画面を|スクロールした。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Shohei cuộn màn hình một lúc lâu.",
+      "hl": [
+        "スクロール"
+      ],
+      "q": "大谷翔平 真剣",
+      "t": "year"
+    },
+    {
+      "ja": "自分の知らない自分が、|そこにいた。",
+      "emo": [
+        "n",
+        "sad"
+      ],
+      "vi": "Ở đó có một Shohei mà chính anh chưa từng thấy.",
+      "hl": [
+        "知らない自分"
+      ],
+      "q": "Shohei Ohtani laughing",
+      "t": "year"
+    },
+    {
+      "ja": "翔平は、|1枚だけ、|送り返した。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Shohei gửi lại đúng một tấm.",
+      "hl": [
+        "送り返した"
+      ],
+      "q": "大谷翔平 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "ベンチで口をあけて、|昼寝するベッツ。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Betts há miệng ngủ trưa trên ghế dugout.",
+      "hl": [
+        "昼寝するベッツ"
+      ],
+      "q": "Mookie Betts laughing",
+      "t": "year"
+    },
+    {
+      "ja": "「おあいこ」。|春になったら、|また撮りあおう。",
+      "emo": [
+        "joy",
+        "n",
+        "joy"
+      ],
+      "vi": "\"Hòa nhé.\" Mùa xuân lại chụp cho nhau.",
+      "hl": [
+        "おあいこ"
+      ],
+      "q": "大谷翔平 ベッツ 笑顔",
+      "t": "year"
+    }
+  ]
+}

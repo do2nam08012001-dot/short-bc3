@@ -1,0 +1,352 @@
+{
+  "subject": "山本由伸",
+  "title": "「この傘は、ここに置いていきます」ロックアウト前夜、雨のドジャースタジアムで山本由伸が開いた“3本目の傘” #山本由伸 #大谷翔平 #shorts",
+  "description": "ロックアウト直前、雨のドジャースタジアムに山本由伸がひとり。SNSの傘の絵文字は、なぜ3つだったのか。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#山本由伸 #大谷翔平 #ドジャース #ドジャースタジアム #ロックアウト #感動",
+  "tags": [
+    "山本由伸",
+    "大谷翔平",
+    "ドジャース",
+    "ドジャースタジアム",
+    "ロックアウト",
+    "雨",
+    "感動"
+  ],
+  "thumb_text": [
+    "3本目の傘",
+    "マウンドの屋根"
+  ],
+  "cast": {
+    "山本": {
+      "g": "m",
+      "age": 28
+    }
+  },
+  "plan": {
+    "slot": "11:00",
+    "hot": "9/10",
+    "why": "Tin mới nhất 02/12 (NTV 48 phút trước, Daily, Chunichi 「こんな時でも可愛いな」): Yamamoto đăng ảnh một mình trên khán đài Dodger Stadium dưới mưa lớn, ngay trước lockout, kèm 3 emoji ô. Cặp Ohtani × Yamamoto (techo 262 lượt/h, like 1,9% cao nhất). Hư cấu: 3 emoji = 3 chiếc ô thật, một chiếc che gò ném; người chụp tấm ảnh 'quay đầu' là Ohtani.",
+    "ai": "Cho tôi hình ảnh Yoshinobu Yamamoto (áo khoác đen Dodgers, quần jeans) đứng trên khán đài trống của sân Dodger Stadium dưới mưa lớn, cầm một chiếc ô trong suốt, quay đầu lại mỉm cười. Phía xa trên gò ném bóng có một chiếc ô xanh dương đang mở. Trời xám, ánh đèn sân vàng nhạt, rõ mặt Yamamoto."
+  },
+  "beats": [
+    {
+      "ja": "「この傘は、|ここに|置いていきます」",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "\"Chiếc ô này, em để lại đây.\"",
+      "hl": [
+        "置いていきます"
+      ],
+      "img": "ai/01.jpg",
+      "speaker": "山本"
+    },
+    {
+      "ja": "雨の|ドジャースタジアムで、|山本由伸が、|青い傘を開いた。",
+      "emo": [
+        "n",
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Giữa mưa ở Dodger Stadium, Yamamoto mở một chiếc ô xanh.",
+      "hl": [
+        "青い傘"
+      ],
+      "q": "山本由伸 ドジャースタジアム",
+      "t": "month"
+    },
+    {
+      "ja": "スタンドには、|由伸ひとりだけ。",
+      "emo": [
+        "n",
+        "sad"
+      ],
+      "vi": "Trên khán đài chỉ có mình Yoshinobu.",
+      "hl": [
+        "ひとりだけ"
+      ],
+      "q": "山本由伸 ドジャース",
+      "t": "month"
+    },
+    {
+      "ja": "大粒の雨が、|空っぽの客席を|たたいていた。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Mưa nặng hạt quất lên những hàng ghế trống.",
+      "hl": [
+        "空っぽの客席"
+      ],
+      "q": "山本由伸 雨",
+      "t": "year"
+    },
+    {
+      "ja": "12月2日、|メジャーは|ロックアウトに入る。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Ngày 2/12, MLB vào lockout.",
+      "hl": [
+        "ロックアウト"
+      ],
+      "q": "山本由伸 表情",
+      "t": "month"
+    },
+    {
+      "ja": "そうなれば、|しばらく球場には|入れない。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Khi đó sẽ không được vào sân một thời gian.",
+      "hl": [
+        "入れない"
+      ],
+      "q": "Yoshinobu Yamamoto Dodgers",
+      "t": "year"
+    },
+    {
+      "ja": "その前に、|もう一度だけ、|ここに来たかった。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Trước đó, cậu muốn đến đây thêm một lần.",
+      "hl": [
+        "もう一度だけ"
+      ],
+      "q": "山本由伸 ドジャースタジアム",
+      "t": "year"
+    },
+    {
+      "ja": "SNSに上げた写真には、|傘の絵文字が、|3つ並んでいた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Ảnh đăng lên mạng có 3 emoji ô.",
+      "hl": [
+        "3つ"
+      ],
+      "q": "山本由伸 笑顔",
+      "t": "month"
+    },
+    {
+      "ja": "ファンは首をかしげた。|なぜ、3つなのか。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Người hâm mộ thắc mắc: sao lại là 3?",
+      "hl": [
+        "なぜ"
+      ],
+      "q": "Yoshinobu Yamamoto smile",
+      "t": "year"
+    },
+    {
+      "ja": "実はこの日、|由伸は本当に、|傘を3本持っていた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Thật ra hôm đó, cậu mang theo đúng 3 chiếc ô.",
+      "hl": [
+        "3本"
+      ],
+      "q": "山本由伸 マウンド",
+      "t": "year"
+    },
+    {
+      "ja": "1本目は、|自分がさす傘。",
+      "emo": [
+        "n",
+        "n"
+      ],
+      "vi": "Chiếc thứ nhất là ô của mình.",
+      "hl": [
+        "1本目"
+      ],
+      "q": "山本由伸 ベンチ",
+      "t": "year"
+    },
+    {
+      "ja": "2本目は、|あとから来る、|誰かのための傘。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Chiếc thứ hai cho một người sẽ đến sau.",
+      "hl": [
+        "誰かのため"
+      ],
+      "q": "Yoshinobu Yamamoto dugout",
+      "t": "year"
+    },
+    {
+      "ja": "由伸は、|入り口のほうを、|何度も振り返った。",
+      "emo": [
+        "n",
+        "n",
+        "n"
+      ],
+      "vi": "Yoshinobu nhiều lần ngoái nhìn về phía lối vào.",
+      "hl": [
+        "振り返った"
+      ],
+      "q": "山本由伸 振り向く",
+      "t": "year"
+    },
+    {
+      "ja": "そして3本目を、|由伸は、|マウンドの上で開いた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Và chiếc thứ ba, cậu mở trên gò ném.",
+      "hl": [
+        "マウンドの上"
+      ],
+      "q": "山本由伸 投球",
+      "t": "year",
+      "sfx": "reveal"
+    },
+    {
+      "ja": "投手板の上に、|小さな屋根が|できた。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Trên tấm ném bóng xuất hiện một mái nhà nhỏ.",
+      "hl": [
+        "小さな屋根"
+      ],
+      "q": "Yoshinobu Yamamoto pitching",
+      "t": "year"
+    },
+    {
+      "ja": "「春まで、|ぬれないように」",
+      "emo": [
+        "whisper",
+        "joy"
+      ],
+      "vi": "\"Để nó không bị ướt cho đến mùa xuân.\"",
+      "hl": [
+        "春まで"
+      ],
+      "q": "山本由伸 笑顔 2025",
+      "t": "year",
+      "speaker": "山本"
+    },
+    {
+      "ja": "そのとき、|階段のほうから、|足音がした。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Lúc đó, có tiếng bước chân phía sau.",
+      "hl": [
+        "足音"
+      ],
+      "q": "大谷翔平 山本由伸",
+      "t": "year"
+    },
+    {
+      "ja": "振り向くと、|大谷翔平が、|ずぶぬれで立っていた。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Quay lại, Ohtani Shohei đứng đó ướt sũng.",
+      "hl": [
+        "ずぶぬれ"
+      ],
+      "q": "大谷翔平 山本由伸 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "由伸は笑って、|2本目の傘を|差し出した。",
+      "emo": [
+        "joy",
+        "n",
+        "n"
+      ],
+      "vi": "Yoshinobu cười, đưa chiếc ô thứ hai.",
+      "hl": [
+        "2本目の傘"
+      ],
+      "q": "山本由伸 大谷翔平 ベンチ",
+      "t": "year"
+    },
+    {
+      "ja": "「やっぱり、|来ると思いました」",
+      "emo": [
+        "joy",
+        "joy"
+      ],
+      "vi": "\"Em biết anh sẽ đến mà.\"",
+      "hl": [
+        "やっぱり"
+      ],
+      "q": "Yoshinobu Yamamoto laughing",
+      "t": "year",
+      "speaker": "山本"
+    },
+    {
+      "ja": "翔平は、|マウンドの傘を見て、|声をあげて笑った。",
+      "emo": [
+        "n",
+        "joy",
+        "joy"
+      ],
+      "vi": "Shohei nhìn chiếc ô trên gò ném, bật cười thành tiếng.",
+      "hl": [
+        "声をあげて笑った"
+      ],
+      "q": "大谷翔平 笑い",
+      "t": "year"
+    },
+    {
+      "ja": "ネットで話題の、|振り向いた|由伸の写真。",
+      "emo": [
+        "n",
+        "n",
+        "n"
+      ],
+      "vi": "Tấm ảnh Yoshinobu quay đầu đang gây sốt trên mạng.",
+      "hl": [
+        "振り向いた"
+      ],
+      "q": "山本由伸 ドジャース 2025",
+      "t": "year"
+    },
+    {
+      "ja": "撮ったのは、|翔平だった。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Người chụp chính là Shohei.",
+      "hl": [
+        "翔平だった"
+      ],
+      "q": "大谷翔平 山本由伸 2025",
+      "t": "year"
+    }
+  ]
+}

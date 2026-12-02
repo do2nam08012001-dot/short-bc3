@@ -38,3 +38,6 @@ Remove a rule when newer numbers contradict it.
 - 2026-12-01 render length: Sadaltager read 5.4-6.3 chars/s across the 5 renders (440 ch = 81 s, 414 ch = 65 s). plan_md now checks the fast AND slow take (378-486 chars) so no script can come out under the 60 s render floor.
 - 2026-12-01 photos: Watson omikuji repeated one Yamamoto photo (beats 15/17) and Murakami Kumamoto repeated one (beats 5/14), copies from different URLs. make_short.py pick now refuses near-duplicate photos (8x8 average hash, <= 4 bits apart).
 - 2026-12-01 owner: 1 Decopin short per day (not 2); stop Murakami×Brooke; fill slots with Ohtani's Dodgers teammates or fresh MLB news (two named players + one object).
+- 2026-12-02: photos repeated across videos (each 01–02/12 short shared ~6/20 photos with another). `pick` now allows max 2 photos already used by another story (aHash ≤4) and `fetch` skips URLs picked before (owner: reuse a little, never so much that videos look alike).
+- 2026-12-02: `yt_api.py report` (no path -> reports/<today JST>.json) prints a per-short table: views, age, views/h, like %. Use it instead of ad-hoc code.
+- 2026-12-02: vary the payoff. 10/10 shorts of 01–02/12 used "a small object with one hidden line"; keep the object hook, change what the reveal is.

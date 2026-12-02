@@ -58,3 +58,19 @@ Updated 2026-11-29 18:35 VN (API views now).
 | Murakami × Brooke Kumamoto | 12-01 Kumamoto (15:00) | 426 (2.7 h) | 158 | 0.7 | watch: 1 more (Aso postcard); stop if still last at 24 h |
 | Decopin solo (Ohtani) | 12-01 tree box (17:00) | 4 (0.7 h) | – | – | too early |
 - 2026-12-01 owner change for 02/12: only 1 Decopin per day, Murakami×Brooke dropped (stop), add Ohtani's teammates / MLB stories (02/12: Sato×PCA Cubs, Ohtani×Kershaw).
+
+## 大谷あったか話 — updated 2026-12-02 16:05 VN (API views now)
+
+| Topic | Short (VN slot) | Views now (age) | Views/h | Like % | Verdict |
+|---|---|---|---|---|---|
+| Decopin (Ohtani side) | 01/12 kotatsu (07h) | 24,606 (33 h) | 744 | 1.4 | HOT #1, keep 1/day at 07h (owner cap) |
+| Decopin solo | 01/12 tree box (15h) | 8,611 (25 h) | 343 | 1.5 | HOT |
+| Decopin × Yamamoto | 02/12 nengajo (07h) | 5,364 (9 h) | 590 | 1.5 | HOT |
+| Watson × Yamamoto trip | 01/12 omikuji / 02/12 Shirakawa-go | 5,123 (29 h) / 834 (3 h) | 176 / 270 | 0.8 / 1.3 | good, 1/day |
+| Ohtani × Yamamoto | 02/12 techo (09h) | 1,854 (7 h) | 262 | 1.9 (best like) | good -> 03/12 rain umbrella |
+| Sato × PCA (Cubs) | 02/12 ticket (11h) | 1,384 (5 h) | 272 | 1.4 | good -> 03/12 Imanaga map |
+| Ohtani × Suzuki | 01/12 clipping | 3,003 (31 h) | 97 | 0.8 | weak |
+| Murakami × Brooke | 01/12 Kumamoto | 827 (27 h) | 31 | 0.8 | STOPPED (owner) |
+| Ohtani × Kershaw | 02/12 curve (15h) | 70 (1 h) | – | – | too early |
+- 02/12 learning: every short of 01–02/12 ended on a "hidden 1 line / small note" twist. 03/12 varies the payoff (an action, 3 umbrellas, a phone photo roll, a word in a notebook, a hand-drawn map) so the channel does not feel templated.
+- 02/12 news peg: MLB lockout (02/12 14:01 JST) + MLB.com removed every player photo -> 4 of 5 shorts on 03/12 hang on it from different angles.
