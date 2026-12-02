@@ -153,8 +153,23 @@ def search(query, n=6, timelimit="month", skip=()):
     return out
 
 
+def past_picks():
+    """(slug, beat, url, path) of every photo picked for this channel's other videos (owner 02/12: reuse only a few)."""
+    for pj in (Path(__file__).resolve().parents[1] / "stories").glob("*/out/picks.json"):
+        if pj.parents[1] == STORY: continue
+        cj = pj.parent / "cand.json"; meta = json.loads(cj.read_text(encoding="utf-8")) if cj.exists() else {}
+        for b, v in json.loads(pj.read_text(encoding="utf-8")).items():
+            m = meta.get(b, []); p = pj.parent / "cand" / f"b{b}_{v}.jpg"
+            if p.exists(): yield pj.parents[1].name, b, (m[v]["url"] if v < len(m) else None), p
+
+
+def ahash(p):
+    g = Image.open(p).convert("L").resize((8, 8)); m = sum(g.getdata()) / 64
+    return sum(1 << i for i, px in enumerate(g.getdata()) if px > m)
+
+
 def fetch():
-    meta, used = {}, set()  # used: no photo repeats across beats
+    meta, used = {}, {u for _, _, u, _ in past_picks() if u}  # used: no photo repeats across beats or past videos
     for i, b in enumerate(B):
         if b.get("img"): meta[str(i)] = [{"url": b["img"], "title": "user AI image"}]; continue
         q = b.get("q") or S["subject"]
@@ -192,15 +207,19 @@ def pick():
     need = {str(i) for i, b in enumerate(B) if not b.get("img")}
     assert need <= set(out), f"beats without a pick: {sorted(need - set(out), key=int)}"
     # 2026-12-01: Watson omikuji showed one Yamamoto photo twice (copies from different URLs) -> refuse near-duplicates
-    def ahash(p):
-        g = Image.open(p).convert("L").resize((8, 8)); m = sum(g.getdata()) / 64
-        return sum(1 << i for i, px in enumerate(g.getdata()) if px > m)
-    seen = {}
+    # 02/12 owner: a few photos from other videos are OK, but not so many that videos look alike -> max REUSE per video
+    REUSE = 2
+    past = {f"{slug} beat {b}": ahash(p) for slug, b, _, p in past_picks()}
+    seen, bad, reused = {}, [], []
     for b, v in sorted(out.items(), key=lambda kv: int(kv[0])):
         h = ahash(CAND / f"b{b}_{v}.jpg")
-        dup = next((sb for sb, sh in seen.items() if bin(h ^ sh).count("1") <= 4), None)
-        assert dup is None, f"beat {b} repeats the photo of beat {dup}: pick another"
-        seen[b] = h
+        near = lambda d: next((k for k, x in d.items() if bin(h ^ x).count("1") <= 4), None)
+        if (d := near(seen)): bad.append(f"beat {b} repeats the photo of {d}")
+        elif (d := near(past)): reused.append(f"beat {b} = {d}")
+        seen[f"beat {b}"] = h
+    if len(reused) > REUSE: bad += [f"{len(reused)} photos from other videos (max {REUSE}): " + ", ".join(reused)]
+    assert not bad, "pick another photo:\n  " + "\n  ".join(bad)
+    if reused: print("reused from other videos:", ", ".join(reused))
     (OUT / "picks.json").write_text(json.dumps(out), encoding="utf-8"); print("picks ok", len(out))
 
 
