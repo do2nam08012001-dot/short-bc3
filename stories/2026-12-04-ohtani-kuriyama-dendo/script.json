@@ -1,0 +1,336 @@
+{
+  "subject": "大谷翔平",
+  "title": "「これに満足することなく」恩師・栗山英樹の殿堂入りパーティーで、大谷翔平がビデオで返した“13年前の言葉” #大谷翔平 #栗山英樹 #shorts",
+  "description": "野球殿堂入りした栗山英樹さんの祝う会。スクリーンに映った大谷翔平は、お祝いの言葉のあと、恩師にこう続けた。「これに満足することなく」。\n\n※本動画は実際の出来事に着想を得た創作ストーリーです。\n\n#大谷翔平 #栗山英樹 #野球殿堂 #ドジャース #恩師 #感動",
+  "tags": [
+    "大谷翔平",
+    "栗山英樹",
+    "野球殿堂",
+    "ドジャース",
+    "恩師",
+    "いい話",
+    "感動"
+  ],
+  "thumb_text": [
+    "13年前の言葉",
+    "恩師への返事"
+  ],
+  "cast": {
+    "大谷": {
+      "g": "m",
+      "age": 32
+    }
+  },
+  "plan": {
+    "slot": "11:00",
+    "hot": "9/10",
+    "why": "Tin nóng 03/12 (Nikkan, Sponichi, Tokyo Sports, Doshin): tiệc mừng Kuriyama Hideki vào Đại sảnh Danh vọng, Ohtani gửi video chúc mừng: 「これに満足することなく、これからも野球界で一緒に頑張っていきたい」. Thầy – trò, hợp tệp khán giả lớn tuổi. Hư cấu: câu 'đừng thỏa mãn' từng là lời Kuriyama nói với Ohtani 18 tuổi, nay trò trả lại thầy. Twist là cái cúi đầu, không phải dòng chữ bí mật. Ảnh: Ohtani Dodgers + Kuriyama (WBC/殿堂), không dùng ảnh Nippon-Ham.",
+    "ai": "Cho tôi hình ảnh một phòng tiệc khách sạn sang trọng ở Tokyo, trên màn hình lớn là Shohei Ohtani (vest tối màu, sơ mi trắng) đang mỉm cười nói chuyện qua video. Phía trước màn hình, ông Kuriyama Hideki (65 tuổi, tóc bạc, vest đen) đứng vỗ tay xúc động. Khách mời mặc vest ngồi quanh bàn tròn. Ánh đèn vàng, rõ mặt Ohtani trên màn hình và Kuriyama."
+  },
+  "beats": [
+    {
+      "ja": "「これに|満足することなく」",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "\"Đừng thỏa mãn với điều này.\"",
+      "hl": [
+        "満足することなく"
+      ],
+      "img": "ai/01.jpg",
+      "speaker": "大谷"
+    },
+    {
+      "ja": "12月3日、|東京のホテルで、|祝う会が開かれた。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Ngày 3/12, một buổi tiệc mừng ở khách sạn Tokyo.",
+      "hl": [
+        "祝う会"
+      ],
+      "q": "栗山英樹 殿堂入り",
+      "t": "month"
+    },
+    {
+      "ja": "野球殿堂に入った、|栗山英樹さんの|パーティーだ。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Tiệc của ông Kuriyama Hideki, người vào Đại sảnh Danh vọng.",
+      "hl": [
+        "野球殿堂"
+      ],
+      "q": "栗山英樹 野球殿堂",
+      "t": "month"
+    },
+    {
+      "ja": "会場のスクリーンに、|大谷翔平が映った。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Ohtani hiện lên trên màn hình.",
+      "hl": [
+        "大谷翔平"
+      ],
+      "q": "大谷翔平 スーツ",
+      "t": "year"
+    },
+    {
+      "ja": "ビデオメッセージ|だった。",
+      "emo": [
+        "n",
+        "n"
+      ],
+      "vi": "Là một video chúc mừng.",
+      "hl": [
+        "ビデオメッセージ"
+      ],
+      "q": "大谷翔平 会見 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "「おめでとう|ございます」|翔平は、まず、|そう言った。",
+      "emo": [
+        "joy",
+        "joy",
+        "n",
+        "n"
+      ],
+      "vi": "\"Xin chúc mừng thầy.\" Shohei nói trước tiên.",
+      "hl": [
+        "おめでとう"
+      ],
+      "q": "Shohei Ohtani interview",
+      "t": "year",
+      "speaker": "大谷"
+    },
+    {
+      "ja": "そして、|恩師に、|こう続けた。",
+      "emo": [
+        "n",
+        "n",
+        "n"
+      ],
+      "vi": "Rồi nói tiếp với người thầy.",
+      "hl": [
+        "恩師"
+      ],
+      "q": "大谷翔平 真剣",
+      "t": "year"
+    },
+    {
+      "ja": "「これからも、|野球界で、|一緒に頑張りたい」",
+      "emo": [
+        "joy",
+        "n",
+        "joy"
+      ],
+      "vi": "\"Từ giờ vẫn muốn cùng thầy cố gắng cho bóng chày.\"",
+      "hl": [
+        "一緒に"
+      ],
+      "q": "大谷翔平 笑顔 2025",
+      "t": "year",
+      "speaker": "大谷"
+    },
+    {
+      "ja": "会場が、|少し笑った。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Hội trường khẽ cười.",
+      "hl": [
+        "笑った"
+      ],
+      "q": "栗山英樹 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "お祝いなのに、|まるで|宿題のようだったから。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Vì là tiệc mừng mà nghe như bài tập về nhà.",
+      "hl": [
+        "宿題"
+      ],
+      "q": "栗山英樹 笑い",
+      "t": "year"
+    },
+    {
+      "ja": "お祝いの席で、|「満足するな」と|言う教え子はいない。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Chẳng học trò nào ở tiệc mừng lại nói 'đừng thỏa mãn'.",
+      "hl": [
+        "満足するな"
+      ],
+      "q": "栗山英樹 WBC",
+      "t": "year"
+    },
+    {
+      "ja": "でも、|栗山さんだけは、|うなずいていた。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Nhưng riêng ông Kuriyama gật đầu.",
+      "hl": [
+        "うなずいていた"
+      ],
+      "q": "栗山英樹 監督",
+      "t": "year"
+    },
+    {
+      "ja": "それは、昔、|栗山さんが|翔平に言った言葉だった。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Đó là câu ông từng nói với Shohei năm xưa.",
+      "hl": [
+        "言った言葉"
+      ],
+      "q": "栗山英樹 侍ジャパン",
+      "t": "year"
+    },
+    {
+      "ja": "18歳の翔平に、|「二刀流」を|すすめたときのことだ。",
+      "emo": [
+        "n",
+        "n",
+        "n"
+      ],
+      "vi": "Khi ông khuyên Shohei 18 tuổi chơi cả hai vai.",
+      "hl": [
+        "二刀流"
+      ],
+      "q": "大谷翔平 二刀流",
+      "t": "year"
+    },
+    {
+      "ja": "満足したら、|そこで止まる。|だから、次へ行け、と。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "Thỏa mãn là dừng lại. Vì vậy hãy đi tiếp.",
+      "hl": [
+        "次へ行け"
+      ],
+      "q": "大谷翔平 ホームラン",
+      "t": "year"
+    },
+    {
+      "ja": "13年たって、|同じ言葉が、|返ってきた。",
+      "emo": [
+        "n",
+        "n",
+        "hot"
+      ],
+      "vi": "13 năm sau, chính câu đó quay về.",
+      "hl": [
+        "返ってきた"
+      ],
+      "q": "Shohei Ohtani Dodgers",
+      "t": "year"
+    },
+    {
+      "ja": "今度は、|教え子のほうから。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Lần này, từ phía học trò.",
+      "hl": [
+        "教え子"
+      ],
+      "q": "大谷翔平 ドジャース 笑顔",
+      "t": "year"
+    },
+    {
+      "ja": "メッセージの最後、|翔平は、|深く頭を下げた。",
+      "emo": [
+        "n",
+        "n",
+        "sad"
+      ],
+      "vi": "Cuối video, Shohei cúi đầu thật sâu.",
+      "hl": [
+        "頭を下げた"
+      ],
+      "q": "大谷翔平 お辞儀",
+      "t": "year"
+    },
+    {
+      "ja": "18歳のときと、|同じ角度だった。",
+      "emo": [
+        "n",
+        "joy"
+      ],
+      "vi": "Đúng góc cúi như năm 18 tuổi.",
+      "hl": [
+        "同じ角度"
+      ],
+      "q": "大谷翔平 礼",
+      "t": "year"
+    },
+    {
+      "ja": "画面が消えても、|栗山さんは、|拍手をやめなかった。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Màn hình tắt rồi, ông Kuriyama vẫn vỗ tay.",
+      "hl": [
+        "拍手"
+      ],
+      "q": "栗山英樹 拍手",
+      "t": "year"
+    },
+    {
+      "ja": "殿堂は、|ゴールじゃない。",
+      "emo": [
+        "n",
+        "hot"
+      ],
+      "vi": "Đại sảnh Danh vọng không phải đích đến.",
+      "hl": [
+        "ゴールじゃない"
+      ],
+      "q": "栗山英樹 殿堂",
+      "t": "year"
+    },
+    {
+      "ja": "先生と教え子は、|これからも、|同じ道の上にいる。",
+      "emo": [
+        "n",
+        "n",
+        "joy"
+      ],
+      "vi": "Thầy và trò vẫn đi trên cùng một con đường.",
+      "hl": [
+        "同じ道"
+      ],
+      "q": "大谷翔平 栗山英樹",
+      "t": "year"
+    }
+  ]
+}

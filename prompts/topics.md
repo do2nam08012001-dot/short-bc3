@@ -74,3 +74,18 @@ Updated 2026-11-29 18:35 VN (API views now).
 | Ohtani × Kershaw | 02/12 curve (15h) | 70 (1 h) | – | – | too early |
 - 02/12 learning: every short of 01–02/12 ended on a "hidden 1 line / small note" twist. 03/12 varies the payoff (an action, 3 umbrellas, a phone photo roll, a word in a notebook, a hand-drawn map) so the channel does not feel templated.
 - 02/12 news peg: MLB lockout (02/12 14:01 JST) + MLB.com removed every player photo -> 4 of 5 shorts on 03/12 hang on it from different angles.
+
+## 大谷あったか話 — updated 2026-12-03 20:25 VN (API views now)
+
+| Topic | Short (VN slot) | Views now (age) | Views/h | Like % | Verdict |
+|---|---|---|---|---|---|
+| Decopin (Ohtani side) | 01/12 kotatsu / 02/12 nengajo / 03/12 lockout ball | 45.7K (61 h) / 14.5K (37 h) / 5.8K (13 h) | 745 / 387 / 430 | 1.3 / 1.0 / 1.7 | HOT #1, keep 1/day at 07h |
+| Japanese newcomer in MLB (Sato × Cubs) | 02/12 PCA ticket | 17.0K (33 h) | 508 | 0.9 | HOT #2 (surprise) -> 04/12 Sato × Ito Cubs |
+| Ohtani × Yamamoto | 02/12 techo / 03/12 rain umbrella | 5.9K / 2.4K | 166 / 208 | 1.3 / 1.2 | good |
+| Dodgers teammate (non-Japanese) | 02/12 Kershaw / 03/12 Betts photos | 2.4K / 2.1K | 82 / 223 | 1.0 / 2.3 | Betts ok early; Kershaw weak -> only 1/day, last slot |
+| Watson × Yamamoto trip | Fushimi / Shirakawa-go / Kanazawa | 7.0K / 5.6K / 1.4K | 122 / 177 / 190 | 0.8 / 1.0 / 1.5 | good, 1/day |
+| Imanaga (Rangers) | 03/12 Wrigley map | 1.0K (5 h) | 189 | 2.6 (best) | watch |
+| Ohtani × Suzuki | 01/12 clipping | 4.4K | 75 | 1.0 | weak |
+| Murakami × Brooke | 01/12 Kumamoto | 1.0K | 18 | 1.1 | STOPPED |
+- 03/12 learning: the varied payoffs (action / object instead of "hidden 1 line") lifted like rate to 1.2–2.6 % (all 5 above the 01–02/12 average 1.1 %). Keep varying.
+- 04/12 news pegs: Kuriyama Hall of Fame party + Ohtani video message (03/12), Ohtani 2nd-year Famima MVOP (03/12), Ito Hiromi officially a Cub (03/12), Lux back to Reds (03/12).

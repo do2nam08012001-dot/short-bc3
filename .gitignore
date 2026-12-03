@@ -12,3 +12,4 @@ yt_token.json
 __pycache__/
 *.pyc
 upload/
+.chrome-profile/
