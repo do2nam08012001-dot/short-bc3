@@ -58,8 +58,9 @@ Gemini TTS, narrator **Sadaltager**: a calm, warm documentary read. BGM about 1/
 
 ## Shopping (YouTube Shopping affiliate)
 
-- Per short, 3 Rakuten products that fit **these viewers**: Japanese Ohtani/Dodgers/MLB fans, mostly men 35–65+, plus older women who love Decopin.
-- Good fits: Dodgers/Ohtani/player goods (match the story's player), Ohtani books, dog goods for Decopin, seasonal family items (おせち, カニ).
+- Per short, 3 Rakuten products that fit **these viewers** (Studio 28 days to 2026-12-03): 75% aged 65+, 17% 55–64, **59% women** — Ohtani-loving grandmothers.
+  Caps/hoodies got 138 clicks and 0 orders, so use them only as a gift item.
+- Good fits: Decopin gifts (dog polo shirt, charms), おせち, winter food (カニ), Ohtani 2027 calendar, Ohtani books, the story player's goods as a gift.
 - Prefer SALE/coupon, many reviews, good commission × realistic price.
 - Never cosmetics, idol goods, toys, games or contact lenses.
 - Sources: `search.rakuten.co.jp/search/mall/大谷翔平/?s=2`, `ranking.rakuten.co.jp/realtime/`.
